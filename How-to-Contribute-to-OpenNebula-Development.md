@@ -24,6 +24,7 @@ You can report a bug by opening a new issue [here](https://github.com/OpenNebula
 * Brief description of the new functionality
 * How are you going to use this new feature? Why do you need it?
 * Describe any changes to current interfaces including Sunstone, CLI and/or API
+
 The issue will be used to track the discussions about the new feature. You should also specify if you are planing to allocate resources to implement the new feature. Once the new issue is created, you can bring it up for discussion on the Community Forum.
 
 We will contact you as soon as possible to gather more information and to give you initial feedback about your Request issue. This may take some time, and is usually not done until the next release cycle, at the earliest. When we update the roadmap of the project and plan the features for the next release, we prioritize:
@@ -40,7 +41,7 @@ Backlog issues are long-medium term roadmap features to be implemented in OpenNe
 
 A backlog issue remains Accepted until:
 
-It * is assigned to a Milestone and so moved to the Feature list
+It is assigned to a Milestone and so moved to the Feature list
 * It is Closed because it is no longer interesting for the OpenNebula Community
 * Feature issues are short term Accepted features with an assigned milestone.
 
@@ -63,8 +64,8 @@ Before entering a new issue following the Feature Request process, first check i
 
 New features can be:
 
-### Enhancements in the OpenNebula core distribution. These should be contributed by following the process to contribute feature patches.
-### New interfaces and drivers that extend platform support. New tools, interfaces and drivers that broaden the platform technologies and services with which OpenNebula can interface are published on the Add-ons catalog. These may be incorporated into the main OpenNebula distribution after an incubation process. Visit our Add-on section for more information about how to contribute new Add-ons or contribute to an existing Add-on
+* Enhancements in the OpenNebula core distribution. These should be contributed by following the process to contribute feature patches.
+* New interfaces and drivers that extend platform support. New tools, interfaces and drivers that broaden the platform technologies and services with which OpenNebula can interface are published on the Add-ons catalog. These may be incorporated into the main OpenNebula distribution after an incubation process. Visit our Add-on section for more information about how to contribute new Add-ons or contribute to an existing Add-on
 
 ### What Are Our Design Principles?
 The OpenNebula technology is the result of many years of research and development in efficient and scalable management of virtual machines on large-scale distributed infrastructures. OpenNebula was designed to address the requirements of business use cases from leading companies and across multiple industries, such as Hosting, Telecom, eGovernment, Utility Computing… The main principles of OpenNebula’s design are:
