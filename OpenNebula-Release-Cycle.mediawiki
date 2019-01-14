@@ -1,0 +1,47 @@
+{| class="wikitable"
+! Version
+! Date
+! Release Notes
+! Type
+|-
+| 5.6.2
+| October 11, 2018
+| http://docs.opennebula.org/5.6/intro_release_notes/release_notes_hotfix/index.html
+| Hotfix
+|-
+| 5.6.1
+| September 20, 2018
+| http://docs.opennebula.org/5.6/intro_release_notes/release_notes/index.html
+| Maintenance
+|-
+| 5.6.0
+| July 16, 2018
+| http://docs.opennebula.org/5.6/intro_release_notes/release_notes/index.html
+| Upgrade
+|-
+| 5.5.90
+| June 28, 2018
+| http://docs.opennebula.org/5.5/intro_release_notes/release_notes_hotfix/index.html
+| Development
+|-
+| 5.4.15
+| June 19, 2018
+| http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html
+| Hotfix
+|-
+| 5.4.14
+| June 13, 2018
+| http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html
+| Hotfix
+|-
+| 5.4.13
+| June 7, 2018
+| http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html
+| Maintenance
+|-
+| 5.5.80
+| June 6, 2018
+| http://docs.opennebula.org/5.5/intro_release_notes/release_notes_hotfix/index.html
+| Development
+
+|}
