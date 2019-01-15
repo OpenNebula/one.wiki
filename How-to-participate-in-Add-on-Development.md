@@ -71,6 +71,7 @@ Regarding Development, you can use GitHub issue tracking system and wiki to mana
 [Top](#Top)
 
 <a name="how-to-contribute"></a>
+### How to Contribute to Add-on Development
 The Development section in the README file of the Add-on specifies how development is being managed. Typically, the GitHub issues system is used for issue tracking.
 
 The leaders of the project are the only members with commit privileges. To contribute bug patches or new features, you can use the github Pull Request model to the Add-on public Git repository:
@@ -87,6 +88,7 @@ You can contact the leader if you are interested in co-leading the Add-on.
 [Top](#Top)
 
 <a name="part-of-distribution"></a>
+### Are the Add-ons part of the OpenNebula distribution?
 Add-ons do not necessarily have to end as part of the OpenNebula distribution. New add-ons should go through an incubation phase and the quality assurance processes of the project before they can be part of the OpenNebula distribution. Prior to escalation to the OpenNebula distribution, the Add-ont needs to show that:
 
 * It perfectly fits within the OpenNebula project
