@@ -96,4 +96,5 @@ Add-ons do not necessarily have to end as part of the OpenNebula distribution. N
 * It has been developed to be thoroughly tested with the quality assurance processes of the project
 * The developers allocate resources for the maintenance and support of the new component to ensure long term stability to its development
 * The developers complete a Contributor License Agreement
+
 [Top](#Top)
