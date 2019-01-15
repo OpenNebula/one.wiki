@@ -7,5 +7,5 @@ Here are links to key information about Add-ons:
 * OpenNebula Add-on Catalog
 * How you can Participate
 
-[TitleofLink|# NameofAnchor] 
+### OpenNebula Add-on Architecture
 ![OpenNebula Add-on architecture](https://opennebula.org/wp-content/uploads/2019/01/add-ons-small.png) 
