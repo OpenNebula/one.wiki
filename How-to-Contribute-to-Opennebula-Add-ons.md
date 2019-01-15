@@ -8,4 +8,5 @@ You can find additional details below:
 * How to Contribute to Add-on Development
 * Are the Add-ons part of the OpenNebula distribution?
 
+ 
 ![OpenNebula Add-on architecture](https://opennebula.org/wp-content/uploads/2019/01/add-ons-small.png) 
