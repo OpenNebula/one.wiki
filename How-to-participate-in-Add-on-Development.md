@@ -1,0 +1,90 @@
+<a name="top"></a>
+### Add-on Development - Get involved!
+
+
+* [How to Make a New OpenNebula Add-on](#how-to-make)
+* [How to Run an OpenNebula Add-on](#how-to-run)
+* How to Contribute to Add-on Development
+* Are the Add-ons part of the OpenNebula distribution?
+
+<a name="how-to-make"></a>
+### How to Make an OpenNebula Add-on
+1. Check the Existing List of Add-ons
+
+Before starting the development of a new Add-on, consult the list of Add-ons above or at the OpenNebula github. You could instead focus your time in co-leading or contributing to an existing Add-on.
+
+2. Requirements for New Add-ons
+
+The basic requirements are:
+
+A codebase tested in the OpenNebula version you claim to support
+Documentation to install and use the add-on with OpenNebula
+An active development and support
+A potential user community
+Apache v2.0 license
+Moreover we applaud the following design and development principles in the components:
+
+Collaborative open-source software development
+High quality software
+Implementation of standards
+Security as a mandatory feature
+3. Share your Plans with the Community
+
+If you want to start a new Add-on, you should bring it up for discussion on the developers forum. Other developers may have suggestions, and this ensures that the new Add-on is aligned with the roadmap and other features being developed. It is important you’re not doing redundant work. You can also ask in the developers forum if there are other people also planning to start the same Add-on.
+
+4. Identify a Add-on Leader
+
+Add-ons leaders are responsible for coordinating the development of the add-ons and committing contributions from other developers.
+
+5. Group Infrastructure Set-up
+
+A new repository Addon-Name will be created at the OpenNebula project github. Leaders will be granted with commit access to the new repository. This new repository will have an Apache LICENSE file and a README file with the following sections:
+
+Description: What is the add-on about
+Development: Identify how to contribute and how support and issues are supported
+Authors: Identify leaders and rest of contributors with emails
+Compatibility: Tested OpenNebula versions
+Features: Summary of main functionalities
+Limitations: Known limitations if any
+Requirements: Hardware/software requirements for usage
+Installation: How to install the Add-on
+Configuration: How to confite and tune the Add-on
+Usage: How to use the Add-on
+References: External references to project site, etc
+License: Apache v2.0
+Other: You are free to add more sections
+You can have a look to one of the existing README files.
+
+Regarding Development, you can use GitHub issue tracking system and wiki to manage the project.
+
+6. Make the Add-on Public
+
+Once the leadership is identified and the Add-on infrastructure is ready, we will add the new Add-on to the Add-on Catalog.
+
+7. Announce the New Add-on
+
+To help you attract new developers and users, we will help you announce the creation of the new Add-on in our forum, social instruments, and blog. You can also use the OpenNebula logo in the promotion of the Add-on.
+
+8. Licensing
+
+OpenNebula requires contributions to be released under the Apache 2.0 license, and have licensing information in the header when uploaded to the github repository. This submission method makes all contributions immediately available to all community members under the Apache 2.0 license.
+
+[Top](#Top)
+
+<a name="how-to-run"></a>
+### How to Run an OpenNebula Add-on
+1. Support the Add-on - Add-ons are supported through the forum.
+
+2. Maintain the Add-on - Add-ons are maintained by their leaders. Typically they are also the main developers of the Add-on. Only leaders have commit access (Push & Pull) to the Add-on repository. Contributions from other developers are submitted by pull request on GitHub.
+
+3. Build Community - Attract users and developers.
+
+4. Keep Compatibility
+
+Add-ons do not necessarily have to follow the OpenNebula release cycle, but it is very important to test their compatibility with upcoming versions of OpenNebula. Once a new OpenNebula Beta version of OpenNebula is announced, leaders will have 10 days to test compatibility and release a new version of the Add-on.
+
+5. Promote your Work
+
+You can use the forum and the OpenNebula blog to announce new versions and enhancements, and the developer forum to discuss development.
+
+[Top](#Top)
