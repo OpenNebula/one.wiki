@@ -4,7 +4,7 @@ OpenNebula Add-ons are extensions (tools, interfaces or drivers) that broaden th
 
 Here are links to key information about Add-ons:
 
-* OpenNebula Add-on Catalog
+* [OpenNebula Add-on Catalog](https://github.com/OpenNebula/one/wiki/Add-on-Catalog)
 * [How you can Participate](https://github.com/OpenNebula/one/wiki/How-to-participate-in-Add-on-Development)
 
 ### OpenNebula Add-on Architecture
