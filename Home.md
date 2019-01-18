@@ -26,4 +26,4 @@ OpenNebula Add-ons are extensions (tools, interfaces or drivers) that broaden th
 
 You can help spread the word about OpenNebula and open source cloud computing.
 
-* Become an OpenNebula Champion
+* [Become an OpenNebula Champion](https://github.com/OpenNebula/one/wiki/Champions-Program)
