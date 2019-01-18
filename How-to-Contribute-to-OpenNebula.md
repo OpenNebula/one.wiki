@@ -1,4 +1,4 @@
-The contribution and feedback from our **User Community** is fundamental to the OpenNebula project. There are several ways to contribute to OpenNebula.
+The contribution and feedback from our **User Community** is fundamental to the OpenNebula project. There are several ways that you can get involved and contribute to the community from giving advice and technical support to other users, to developing components and tools around the OpenNebula core, so check it out and get started!
 
 **A. Use OpenNebula**
 
@@ -21,3 +21,9 @@ OpenNebula Add-ons are extensions (tools, interfaces or drivers) that broaden th
 
 * Add-ons Catalog
 * Lead and Contribute to Add-ons
+
+**D. Spread our Word**
+
+You can help spread the word about OpenNebula and open source cloud computing.
+
+* Become an OpenNebula Champion
