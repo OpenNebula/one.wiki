@@ -16,7 +16,7 @@
 |-
 | 5.6.1
 | September 20, 2018
-| [http://docs.opennebula.org/5.6/intro_release_notes/release_notes/index.html Release Notes link]
+| [http://docs.opennebula.org/5.6/intro_release_notes/release_notes/index.html Release Notes]
 | Maintenance
 |-
 | 5.6.0
