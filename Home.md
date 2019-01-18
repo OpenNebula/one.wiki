@@ -20,7 +20,7 @@ You can help with the development of the technology by using and testing the dev
 OpenNebula Add-ons are extensions (tools, interfaces or drivers) that broaden the capabilities and platform technologies and services with which OpenNebula can interface, from support for new hypervisors, monitoring tools, authentication services, networking devices or storage subsystems to access to cloud commercial offerings for cloud bursting.
 
 * [Add-ons Catalog](https://github.com/OpenNebula/one/wiki/Add-ons-Catalog)
-* Lead and Contribute to Add-ons
+* [Lead and Contribute to Add-ons](https://github.com/OpenNebula/one/wiki/How-to-participate-in-Add-on-Development)
 
 **D. Spread our Word**
 
