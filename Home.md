@@ -18,6 +18,7 @@ You can help with the development of the technology by using and testing the dev
 
 * [Using and testing the development version of the technology](https://github.com/OpenNebula/one)
 * [Providing patches for bugfixes, minor enhancements, new features and documentation](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-OpenNebula-Development)
+* [Helping us translate our web-based user interfaces](https://www.transifex.com/opennebula/one/)
 
 **C. OpenNebula Add-ons**
 
