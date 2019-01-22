@@ -7,8 +7,8 @@ By using the last stable release of the technology, asking questions, providing 
 * [OpenNebula Roadmap](https://github.com/OpenNebula/one/wiki/Roadmap)
 * [OpenNebula Packages and Release Cycle](https://github.com/OpenNebula/one/wiki/Release-Cycle/)
 * [QA & Testing](https://github.com/OpenNebula/one/wiki/Quality-Assurance)
-* [Design, installation and operation guides] (http://docs.opennebula.org)
-* Get community support from [Community Forum] (http://forum.opennebula.org) or [IRC](https://github.com/OpenNebula/one/wiki/IRC/)
+* [Design, installation and operation guides](http://docs.opennebula.org)
+* Get community support from [Community Forum](http://forum.opennebula.org) or [IRC](https://github.com/OpenNebula/one/wiki/IRC/)
 
 **B. Code OpenNebula**
 
