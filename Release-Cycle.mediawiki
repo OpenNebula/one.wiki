@@ -1,3 +1,5 @@
+You can download the software packets from our [http://downloads.opennebula.org/packages repository].
+
 {| class="wikitable"
 ! Version
 ! Date
