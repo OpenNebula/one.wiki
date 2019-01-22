@@ -10,12 +10,14 @@ By using the last stable release of the technology, asking questions, providing 
 * [Design, installation and operation guides](http://docs.opennebula.org)
 * Get community support from [Community Forum](http://forum.opennebula.org) or [IRC](https://github.com/OpenNebula/one/wiki/IRC/)
 
+We look forward to your feedback, [reporting code and documentation bugs, and making feature requests are critical parts of the project](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-OpenNebula-Development)
+
 **B. Code OpenNebula**
 
 You can help with the development of the technology by using and testing the development version of the technology, and:
 
-* [Reporting code and documentation bugs, and making feature requests are critical parts of the project](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-OpenNebula-Development)
-* [Using and testing the development version of the technology and providing patches for bugfixes, minor enhancements, new features and documentation](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-OpenNebula-Development)
+* [Using and testing the development version of the technology](https://github.com/OpenNebula/one)
+* [Providing patches for bugfixes, minor enhancements, new features and documentation](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-OpenNebula-Development)
 
 **C. OpenNebula Add-ons**
 
@@ -29,3 +31,4 @@ OpenNebula Add-ons are extensions (tools, interfaces or drivers) that broaden th
 You can help spread the word about OpenNebula and open source cloud computing.
 
 * [Become an OpenNebula Champion](https://github.com/OpenNebula/one/wiki/Champions-Program)
+* Participate in our [TechDays](https://opennebula.org/techdays/) and [Conferences](http://OpenNebulaConf.com)
