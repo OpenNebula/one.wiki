@@ -11,7 +11,7 @@ By using the last stable release of the technology, asking questions, providing 
 * Get community support from [Community Forum](http://forum.opennebula.org) or [IRC](https://github.com/OpenNebula/one/wiki/IRC/)
 * [Documentation](https://github.com/OpenNebula/one/wiki/docs/) 
 
-We look forward to your feedback, [reporting code and documentation bugs, and making feature requests are critical parts of the project](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-OpenNebula-Development)
+We look forward to your feedback - [reporting code and documentation bugs, and making feature requests](./How-to-Contribute-to-OpenNebula-Development) are critical parts of the project.
 
 **B. Code OpenNebula**
 
