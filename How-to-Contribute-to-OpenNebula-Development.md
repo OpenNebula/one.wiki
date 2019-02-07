@@ -1,8 +1,9 @@
 The contribution and feedback from our User Community is fundamental to the OpenNebula project. There are several ways to contribute to OpenNebula.
 
 Please read the Add-ons Catalog page if you are interested in creating a new Add-on or contributing to one of the Add-ons.
-[OpenNebula source code is available.](https://github.com/OpenNebula/one). We use GitHub [issues](https://github.com/OpenNebula/one/issues) to track bugs and feature requests coming from the community. If you haven’t already, create a GitHub account and subscribe to the Community Forum. It is assumed that you’re willing to contribute new code or documentation under the Apache License 2.0.
-Thanks for making OpenNebula a better project!
+[OpenNebula source code](https://github.com/OpenNebula/one) is available at GitHub.
+<br>We use GitHub [issues](https://github.com/OpenNebula/one/issues) to track bugs and feature requests coming from the community. If you haven’t already, create a GitHub account and subscribe to the Community Forum. It is assumed that you’re willing to contribute new code or documentation under the Apache License 2.0.
+<br><br>Thanks for making OpenNebula a better project!
 
 ### How Do I Report a Bug?
 You can report a bug by opening a new issue [here](https://github.com/OpenNebula/one/issues/new). You have to complete the template section for bug reports. Be sure to specify all sections:
@@ -12,12 +13,13 @@ You can report a bug by opening a new issue [here](https://github.com/OpenNebula
 * Brief description
 * Expected behavior
 * How to reproduce
+
 After an internal analysis, a bug issue will be set to one of the following statuses:
 
-* Pending: needs to be verified
-* Accepted: the bug has been verified and a priority assigned based on its severity (Low, Normal, High)
-* Planned: (Accepted with a specific milestone)
-* Closed: the issue is fixed, could not be reproduced (worksforme) or duplicates another one
+* **Pending**: needs to be verified
+* **Accepted**: the bug has been verified and a priority assigned based on its severity (Low, Normal, High)
+* **Planned**: (Accepted with a specific milestone)
+* **Closed**: the issue is fixed, could not be reproduced (worksforme) or duplicates another one
 ### How Do I Make a Feature Request?
 You can report a bug by opening a new issue [here](https://github.com/OpenNebula/one/issues/new). Be sure to specify all sections in the template:
 
@@ -25,9 +27,9 @@ You can report a bug by opening a new issue [here](https://github.com/OpenNebula
 * How are you going to use this new feature? Why do you need it?
 * Describe any changes to current interfaces including Sunstone, CLI and/or API
 
-The issue will be used to track the discussions about the new feature. You should also specify if you are planing to allocate resources to implement the new feature. Once the new issue is created, you can bring it up for discussion on the Community Forum.
+The issue will be used to track the discussions about the new feature. You should also specify if you are planing to allocate resources to implement the new feature. Once the new issue is created, you can bring it up for discussion on the [Community Forum](https://forum.opennebula.org/).
 
-We will contact you as soon as possible to gather more information and to give you initial feedback about your Request issue. This may take some time, and is usually not done until the next release cycle, at the earliest. When we update the roadmap of the project and plan the features for the next release, we prioritize:
+We will contact you as soon as possible to gather more information and to give you initial feedback about your Request issue. This may take some time, and is usually not done until the next release cycle, at the earliest. When we update the [roadmap of the project](../roadmap) and plan the features for the next release, we prioritize:
 
 * The features demanded by the projects and organizations sponsoring the open-source project
 * The most demanded features by the community.
