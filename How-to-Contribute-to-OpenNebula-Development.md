@@ -67,7 +67,7 @@ Before entering a new issue following the Feature Request process, first check i
 New features can be:
 
 * Enhancements in the OpenNebula core distribution. These should be contributed by following the process to contribute feature patches.
-* New interfaces and drivers that extend platform support. New tools, interfaces and drivers that broaden the platform technologies and services with which OpenNebula can interface are published on the [Add-ons catalog](../Add_ons-Catalog). These may be incorporated into the main OpenNebula distribution after an incubation process. Visit our [Add-on section](../How-to-participate-in-Add_on-Development) for more information about how to contribute new Add-ons or contribute to an existing Add-on
+* New interfaces and drivers that extend platform support. New tools, interfaces and drivers that broaden the platform technologies and services with which OpenNebula can interface are published on the [Add-ons catalog](./Add_ons-Catalog). These may be incorporated into the main OpenNebula distribution after an incubation process. Visit our [Add-on section](./How-to-participate-in-Add_on-Development) for more information about how to contribute new Add-ons or contribute to an existing Add-on
 
 ### What Are Our Design Principles?
 The OpenNebula technology is the result of many years of research and development in efficient and scalable management of virtual machines on large-scale distributed infrastructures. OpenNebula was designed to address the requirements of business use cases from leading companies and across multiple industries, such as Hosting, Telecom, eGovernment, Utility Computing… The main principles of OpenNebula’s design are:
