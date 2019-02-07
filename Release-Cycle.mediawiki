@@ -58,77 +58,77 @@ You can download the software packets from our [http://downloads.opennebula.org/
 |-
 | 5.4.12
 | April 25, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.11
 | April 18, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.10
 | April 4, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.9
 | March 7, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.8
 | February 26, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.7
 | February 15, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.6
 | January 26, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Maintenance
 |-
 | 5.4.5
 | December 12, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.4
 | December 4, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.3
 | November 6, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.2
 | October 10, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.1
 | September 19, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Maintenance
 |-
 | 5.4.0
 | July 20, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Upgrade
 |-
 | 5.3.90
 | July 10, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
 | 5.3.85
 | June 26, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html]
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 
 
