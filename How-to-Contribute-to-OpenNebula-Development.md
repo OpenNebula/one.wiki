@@ -48,7 +48,7 @@ It is assigned to a Milestone and so moved to the Feature list
 * Feature issues are short term Accepted features with an assigned milestone.
 
 ### How Can I Contribute Bug and Feature Patches?
-You can use the GitHub Pull Request model to submit a bug or feature patch.
+You can use the [GitHub Pull Request model](https://github.com/OpenNebula/one/pulls) to submit a bug or feature patch.
 
 * Fork it
 * Create a branch (git checkout -b my_markup)
@@ -56,18 +56,18 @@ You can use the GitHub Pull Request model to submit a bug or feature patch.
 * Push to the branch (git push origin my_markup)
 * Create a Pull Request to this repository from your new branch
 
-It is understood that your patch addresses an open issue in GitHub. Update the issue with a full description of what you have done, describe your tests, and include a link to the Pull Request. When your patch is reviewed, it may be accepted “as-is” or you may be asked to make changes. Code commits (after review) will be implemented as named commits.
+It is understood that your patch addresses an **open issue** in GitHub. Update the issue with a full description of what you have done, describe your tests, and include a link to the Pull Request. When your patch is reviewed, it may be accepted “as-is” or you may be asked to make changes. Code commits (after review) will be implemented as named commits.
 
 ### Important Notice about Licensing
 Patches that fix a bug or provide a minor enhancement might be accepted without a Contributor License Agreement being completed. Major enhancements require a valid Contributor License Agreement. 
 
 ### How Can I Contribute New Functional Components?
-Before entering a new issue following the Feature Request process, first check if there is already an open issue addressing a similar feature. Describe your work plan and the resources you are planning to allocate in the issue. Then you should bring it up for discussion on the Community Forum. Other developers may have suggestions, and this ensures that the new feature is aligned with the roadmap and other features being developed. It is important to be sure that you’re not doing redundant work.
+Before entering a new issue following the Feature Request process, first check if there is already an open issue addressing a similar feature. Describe your work plan and the resources you are planning to allocate in the issue. Then you should bring it up for discussion on the [Community Forum](https://forum.opennebula.org/). Other developers may have suggestions, and this ensures that the new feature is aligned with the roadmap and other features being developed. It is important to be sure that you’re not doing redundant work.
 
 New features can be:
 
 * Enhancements in the OpenNebula core distribution. These should be contributed by following the process to contribute feature patches.
-* New interfaces and drivers that extend platform support. New tools, interfaces and drivers that broaden the platform technologies and services with which OpenNebula can interface are published on the Add-ons catalog. These may be incorporated into the main OpenNebula distribution after an incubation process. Visit our Add-on section for more information about how to contribute new Add-ons or contribute to an existing Add-on
+* New interfaces and drivers that extend platform support. New tools, interfaces and drivers that broaden the platform technologies and services with which OpenNebula can interface are published on the [Add-ons catalog](../Add_ons-Catalog). These may be incorporated into the main OpenNebula distribution after an incubation process. Visit our [Add-on section](../How-to-participate-in-Add_on-Development) for more information about how to contribute new Add-ons or contribute to an existing Add-on
 
 ### What Are Our Design Principles?
 The OpenNebula technology is the result of many years of research and development in efficient and scalable management of virtual machines on large-scale distributed infrastructures. OpenNebula was designed to address the requirements of business use cases from leading companies and across multiple industries, such as Hosting, Telecom, eGovernment, Utility Computing… The main principles of OpenNebula’s design are:
@@ -82,6 +82,6 @@ The OpenNebula technology is the result of many years of research and developmen
 * Lightness for high efficiency
 
 ### Licensing and Copyright
-Small patches which fix a bug or provide a minor enhancement might be accepted without a Contributor License Agreement being completed. These contributions do not add functionality or new intellectual property in its generally accepted sense, and so are too insubstantial to be protected by copyright. These patches need not have any copyright or license attached to them.
+**Small patches** which fix a bug or provide a minor enhancement might be accepted without a Contributor License Agreement being completed. These contributions do not add functionality or new intellectual property in its generally accepted sense, and so are too insubstantial to be protected by copyright. These patches need not have any copyright or license attached to them.
 
-Significant patches which provide a major enhancement, and Add-ons incorporated into the OpenNebula distribution require the completion of a Contributor License Agreement. These contributions add functionality or new intellectual property in its generally accepted sense, and so have to be protected by copyright. These contributions must have a copyright attached to them. Before we can merge these contributions, you will need to read and agree to our Individual Contributor License Agreement. If you are contributing on behalf of a company, an authorized representative of your company should sign a Corporate Contributor License Agreement. You can send us a PDF version of the completed and signed agreement, or contact us to send you simple electronic forms through Echosign. All accepted contributions will be released as part of OpenNebula under the Apache v2.0 license.
+**Significant patches** which provide a major enhancement, and Add-ons incorporated into the OpenNebula distribution require the completion of a Contributor License Agreement. These contributions add functionality or new intellectual property in its generally accepted sense, and so have to be protected by copyright. These contributions must have a copyright attached to them. Before we can merge these contributions, you will need to read and agree to our [Individual Contributor License Agreement](http://opennebula.org/wp-content/uploads/2016/02/iCLA.pdf). If you are contributing on behalf of a company, an authorized representative of your company should sign a [Corporate Contributor License Agreement](http://opennebula.org/wp-content/uploads/2016/02/cCLA.pdf). You can [send us](https://opennebula.org/contact/) a PDF version of the completed and signed agreement, or [contact us](https://opennebula.org/contact/) to send you simple electronic forms through Echosign. All accepted contributions will be released as part of OpenNebula under the Apache v2.0 license.
