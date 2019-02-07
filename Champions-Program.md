@@ -1,5 +1,5 @@
 
-The OpenNebula Champions are an exclusive group of passionate technology and community leaders that represent OpenNebula, help sustain and grow its user base, and act as a liaison between other open-source projects and their community.
+The OpenNebula Champions are an exclusive group of passionate technology and community leaders that represent OpenNebula, help sustain and grow its user base, and act as a liaison between other open-source projects and their communities.
 
 ### What is the Role of a Champion?
 Champions are passionate volunteers who work to connect, teach and spread OpenNebula globally. Some of the roles that a Champion can play are:
@@ -19,7 +19,6 @@ Champions are passionate volunteers who work to connect, teach and spread OpenNe
 
 ### How the Project Supports its Champions?
 The project provides the following support to its Champions:
-* Visibility in the Community Champions section at OpenNebula.org
 * Participation in the exclusive Champions mailing list where you get the opportunity to provide feedback, ideas, and direction that will help grow OpenNebula
 * Free pass to OpenNebula Conferences and Events
 * Marketing and training material for your community events
