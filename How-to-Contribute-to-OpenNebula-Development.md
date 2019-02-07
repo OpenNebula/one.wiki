@@ -29,7 +29,7 @@ You can report a bug by opening a new issue [here](https://github.com/OpenNebula
 
 The issue will be used to track the discussions about the new feature. You should also specify if you are planing to allocate resources to implement the new feature. Once the new issue is created, you can bring it up for discussion on the [Community Forum](https://forum.opennebula.org/).
 
-We will contact you as soon as possible to gather more information and to give you initial feedback about your Request issue. This may take some time, and is usually not done until the next release cycle, at the earliest. When we update the [roadmap of the project](../roadmap) and plan the features for the next release, we prioritize:
+We will contact you as soon as possible to gather more information and to give you initial feedback about your Request issue. This may take some time, and is usually not done until the next release cycle, at the earliest. When we update the [roadmap of the project](./roadmap) and plan the features for the next release, we prioritize:
 
 * The features demanded by the projects and organizations sponsoring the open-source project
 * The most demanded features by the community.
