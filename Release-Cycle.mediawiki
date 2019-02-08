@@ -540,5 +540,19 @@ You can download the software packets from our [http://downloads.opennebula.org/
 | November 30, 2008
 |  
 | Development
-
+|-
+| 1.0
+| July 24, 2008
+| [http://opennebula.org/software:rnotes:rn-rel1.0 Release Notes]
+| Upgrade
+|-
+| TP 2
+| June 17, 2008
+| [http://opennebula.org/software:rnotes:irntp2 Incremental Release Notes]
+| Development 
+|-
+| TP 1
+| March 26, 2008
+| [http://opennebula.org/software:rnotes:rntp1 Release Notes]
+| Development
 |}
