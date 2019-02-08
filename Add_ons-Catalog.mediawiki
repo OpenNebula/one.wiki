@@ -1,0 +1,79 @@
+The Add-ons listed here have been created by developers from the OpenNebula community, ranging from individual developers and research centers to corporations. Check their compatibility with the versions of OpenNebula and their level of maturity. Some of them are experimental and have not been reviewed.
+
+{| class="wikitable"
+! Name
+! Type
+! Repository
+! Guides
+! Description
+|-
+| Pyone
+| Library
+| [https://github.com/OpenNebula/addon-pyone GitHub]
+| [https://github.com/OpenNebula/addon-pyone/blob/master/README.rst Doc]
+| Python binding for XMLRPC
+|-
+| iSCSI
+| Storage Driver
+| [https://github.com/OpenNebula/Addon-iSCSI GitHub]
+| [https://github.com/OpenNebula/addon-iscsi/blob/master/README.md Doc]
+| Datastore driver for iSCSI
+|-
+| AppMarket
+| Tool
+| [https://github.com/OpenNebula/Addon-AppMarket GitHub]
+| [https://github.com/OpenNebula/addon-appmarket/blob/master/README.md Doc]
+| Build a marketplace to share appliances between OpenNebula instances
+|-
+| KVM SR-IOV	
+| Network Driver
+| [https://github.com/OpenNebula/addon-kvm-sr-iov GitHub]
+| [https://github.com/OpenNebula/addon-kvm-sr-iov/blob/master/README.md Doc]
+| Networking drivers to support SR-IOV devices, including Infiniband, in KVM virtual machines
+|-
+| oneInsight	
+| Tool
+| [https://github.com/OpenNebula/addon-oneinsight GitHub]
+| [https://github.com/OpenNebula/addon-oneinsight/blob/master/README.md Doc]
+| Visualization add-on that allows users to have at a glance, an insight on the load of managed hosts
+|-
+| Windows Contextualization	
+| Tool
+| [https://github.com/OpenNebula/addon-context-windows GitHub]
+| [http://docs.opennebula.org/4.6/user/virtual_machine_setup/windows_context.html Doc]
+| Contextualization Scripts for Windows VMs
+|-
+| Metadata	
+| Tool
+| [https://github.com/OpenNebula/addon-metadata GitHub]
+| [https://github.com/OpenNebula/addon-metadata/blob/master/README.md Doc]
+| Metadata server for OpenNebula
+|-
+| iSCSI V7000	
+| Storage Driver
+| [https://github.com/OpenNebula/addon-iscsi-v7000 GitHub]
+| [https://github.com/OpenNebula/addon-iscsi-v7000/blob/master/README.md Doc]
+| iSCSI Storage Driver for IBM Storwize V7000 SAN
+|-
+| StorPool	
+| Storage Driver
+| [https://github.com/OpenNebula/addon-storpool GitHub]
+| [https://github.com/OpenNebula/addon-storpool/blob/master/README.md Doc]
+| StorPool Storage Driver
+|-
+| EYWA	
+| Network Driver
+| [https://github.com/OpenNebula/addon-eywa GitHub]
+| [https://github.com/OpenNebula/addon-eywa/blob/master/README.md Doc]
+| Virtual Network Driver for HA/LB
+|-
+| ZFS Storage Driver	
+| Storage Driver
+| [https://github.com/OpenNebula/addon-zfs GitHub]
+| [https://github.com/OpenNebula/addon-zfs/blob/master/README.md Doc]
+| The ZFS datastore driver provides OpenNebula with the possibility of using ZVOL volumes instead of plain files to hold the Virtual Images.
+
+
+
+
+|}
