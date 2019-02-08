@@ -72,8 +72,46 @@ The Add-ons listed here have been created by developers from the OpenNebula comm
 | [https://github.com/OpenNebula/addon-zfs GitHub]
 | [https://github.com/OpenNebula/addon-zfs/blob/master/README.md Doc]
 | The ZFS datastore driver provides OpenNebula with the possibility of using ZVOL volumes instead of plain files to hold the Virtual Images.
-
-
-
-
+|-
+| LXCoNe		
+| VMM Driver
+| [https://github.com/OpenNebula/addon-lxcone GitHub]
+| [https://github.com/OpenNebula/addon-lxcone/blob/master/README.md Doc]
+| VMM Driver to manage LXC containers
+|-
+| DRBD		
+| Storage Driver
+| [https://github.com/OpenNebula/addon-drbdmanage GitHub]
+| [https://github.com/OpenNebula/addon-drbdmanage/blob/master/README.md Doc]
+| DRBD Manage Storage Driver
+|-
+| vCloud Driver			
+| VMM Driver
+| [https://github.com/OpenNebula/addon-vcloud-driver GitHub]
+| [https://github.com/OpenNebula/addon-vcloud-driver/blob/master/README.md Doc]
+| Driver to manage resources in VMware vCloud infrastructures. It includes virtualization and monitoring drivers.
+|-
+| LXDoNe			
+| VMM Driver
+| [https://github.com/OpenNebula/addon-lxdone GitHub]
+| [https://github.com/OpenNebula/addon-lxdone/blob/master/README.md Doc]
+| VMM Driver to manage LXD containers
+|-
+| nodejs			
+| Library
+| [https://github.com/OpenNebula-unmaintained/addon-nodejs GitHub]
+| [https://github.com/OpenNebula-unmaintained/addon-nodejs/blob/master/README.md Doc]
+| OpenNebula XMLRPC Nodejs client
+|-
+| Image Backup			
+| Tool
+| [https://github.com/OpenNebula/addon-image-backup GitHub]
+| [https://github.com/OpenNebula/addon-image-backup/blob/master/README.md Doc]
+| OpenNebula backup script for QCOW2 datastores
+|-
+| Zabbix			
+| Tool
+| [https://github.com/OpenNebula/addon-zabbix GitHub]
+| [https://github.com/OpenNebula/addon-zabbix/blob/master/README.md Doc]
+| Zabbix template for monitoring OpenNebula cloud
 |}
