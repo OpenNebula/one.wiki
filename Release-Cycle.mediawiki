@@ -127,9 +127,170 @@ You can download the software packets from our [http://downloads.opennebula.org/
 | Development
 |-
 | 5.3.85
-| June 26, 2017
+| June 27, 2017
 | [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Development
+|-
+| 5.3.80
+| June 6, 2017
+| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
+| Development
+|-
+| 5.2.1
+| January 9, 2017
+| [http://docs.opennebula.org/5.2/intro_release_notes/release_notes/index.html Release Notes]
+| Maintenance
+|-
+| 5.2.0
+| October 18, 2016
+| [http://docs.opennebula.org/5.2/intro_release_notes/release_notes/index.html Release Notes]
+| Upgrade
+|-
+| 5.1.80
+| September 16, 2016
+| [http://docs.opennebula.org/5.2/intro_release_notes/release_notes/index.html Release Notes]
+| Development
+|-
+| 5.0.2
+| July 22, 2016
+| [http://docs.opennebula.org/5.0/intro_release_notes/release_notes/index.html Release Notes]
+| Maintenance
+|-
+| 5.0.1
+| June 27, 2016
+| [http://docs.opennebula.org/5.0/intro_release_notes/release_notes/index.html Release Notes]
+| Maintenance
+|-
+| 5.0.0
+| June 15, 2016
+| [http://docs.opennebula.org/5.0/intro_release_notes/release_notes/index.html Release Notes]
+| Upgrade
+|-
+| 4.90.0
+| May 18, 2016
+| [http://docs.opennebula.org/5.0/intro_release_notes/release_notes/index.html Release Notes]
+| Development
+|-
+| 4.14.2
+| November 25, 2015
+| [http://docs.opennebula.org/4.14/release_notes/ Release Notes]
+| Maintenance
+|-
+| 4.14.0
+| September 28, 2015
+| [http://docs.opennebula.org/4.14/release_notes/ Release Notes]
+| Update
+|-
+| 4.13.85
+| September 9, 2015
+| [http://docs.opennebula.org/4.14/release_notes/ Release Notes]
+| Development
+|-
+| 4.13.80
+| July 29, 2015
+| [http://docs.opennebula.org/4.14/release_notes/ Release Notes]
+| Development
+|-
+| 4.12.1
+| April 8, 2015
+| [http://docs.opennebula.org/4.12/release_notes/ Release Notes]
+| Maintenance
+|-
+| 4.12
+| March 11, 2015
+| [http://docs.opennebula.org/4.12/release_notes/ Release Notes]
+| Update
+|-
+| 4.11.80
+| March 2, 2015
+| [http://docs.opennebula.org/4.12/release_notes/ Release Notes]
+| Development
+|-
+| 4.10.2
+| January 16, 2015
+| [http://docs.opennebula.org/4.10/release_notes/ Release Notes]
+| Maintenance
+|-
+| 4.10.1
+| November 20, 2014
+| [http://docs.opennebula.org/4.10/release_notes/ Release Notes]
+| Maintenance
+|-
+| 4.10.0
+| November 3, 2014
+| [http://docs.opennebula.org/4.10/release_notes/ Release Notes]
+| Update
+|-
+| 4.9.80
+| October 15, 2014
+| [http://docs.opennebula.org/4.10/release_notes/ Release Notes]
+| Development
+|-
+| 4.8.0
+| August 12, 2014
+| [http://docs.opennebula.org/4.8/release_notes/ Release Notes]
+| Update
+|-
+| 4.7.80
+| July 21, 2014
+| [http://docs.opennebula.org/4.8/release_notes/ Release Notes]
+| Development
+|-
+| 4.6.2
+| June 12, 2014
+| [http://docs.opennebula.org/4.6/release_notes/ Release Notes]
+| Maintenance
+|-
+| 4.6.1
+| May 21, 2014
+| [http://docs.opennebula.org/4.6/release_notes/ Release Notes]
+| Maintenance
+|-
+| 4.6.0
+| April 29, 2014
+| [http://docs.opennebula.org/4.6/release_notes/ Release Notes]
+| Update
+|-
+| 4.6 RC
+| April 11, 2014
+| [http://docs.opennebula.org/4.6/release_notes/ Release Notes]
+| Development
+|-
+| 4.6 Beta
+| March 17, 2014
+| [http://docs.opennebula.org/4.6/release_notes/ Release Notes]
+| Development
+|-
+| 4.4.1
+| February 4, 2014
+| [http://docs.opennebula.org/4.4/release_notes44/index.html Release Notes]
+| Maintenance
+|-
+| 4.4.0
+| December 3, 2013
+| [http://docs.opennebula.org/4.4/release_notes44/index.html Release Notes]
+| Update
+|-
+| 4.4.0
+| December 3, 2013
+| [http://docs.opennebula.org/4.4/release_notes44/index.html Release Notes]
+| Update
+|-
+| 4.3.90
+| November 22, 2013
+| [https://archives.opennebula.org/software:rnotes:rn-rel4.4rc Incremental Release Notes]
+| Development
+|-
+| 4.3.85
+| November 18, 2013
+| [https://archives.opennebula.org/software:rnotes:rn-rel4.4beta2 Incremental Release Notes]
+| Development
+|-
+| 4.3.80
+| November 7, 2013
+| [https://archives.opennebula.org/software:rnotes:rn-rel4.4beta Release Notes]
+| Development
+
 
 
 |}
