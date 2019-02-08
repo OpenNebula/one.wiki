@@ -378,8 +378,167 @@ You can download the software packets from our [http://downloads.opennebula.org/
 |-
 | 3.4.4
 | July 13, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.6beta Release Notes]
+| [http://opennebula.org/software:rnotes:rn-rel3.4.4 Incremental Release Notes]
+| Maintenance(*)
+|-
+| 3.4.3
+| June 11, 2012
+| [http://opennebula.org/software:rnotes:rn-rel3.4.3 Incremental Release Notes]
+| Maintenance(*)
+|-
+| 3.4.2
+| May 7, 2012
+| [http://opennebula.org/software:rnotes:rn-rel3.4.2 Incremental Release Notes]
+| Maintenance(*)
+|-
+| 3.4.1
+| May 3, 2012
+| [http://opennebula.org/software:rnotes:rn-rel3.4.1 Incremental Release Notes]
+| Maintenance
+|-
+| 3.4
+| April 11, 2012
+| [http://opennebula.org/software:rnotes:rn-rel3.4 Release Notes]
+| Update
+|-
+| 3.4 Beta
+| March 30, 2012
+| [http://opennebula.org/software:rnotes:rn-rel3.4beta Release Notes]
 | Development
-
+|-
+| 3.4 - S0
+| February 21, 2012
+| [http://opennebula.org/software:rnotes:rn-rel3.4s0 Release Notes]
+| Development
+|-
+| 3.2.2
+| April 12, 2012
+| [http://opennebula.org/software:rnotes:rn-rel3.2.2 Incremental Release Notes]
+| Maintenance(*)
+|-
+| 3.2.1
+| January 30, 2012
+| [http://opennebula.org/software:rnotes:rn-rel3.2.1 Incremental Release Notes]
+| Maintenance
+|-
+| 3.2
+| January 17, 2012
+| [http://opennebula.org/software:rnotes:rn-rel3.2 Release Notes]
+| Update
+|-
+| 3.2 RC
+| December 23, 2011
+| [http://opennebula.org/software:rnotes:rn-rel3.2rc1 Release Notes]
+| Development
+|-
+| 3.2 Beta
+| December 16, 2011
+| [http://opennebula.org/software:rnotes:rn-rel3.2beta Incremental Release Notes]
+| Development
+|-
+| 3.2 - S0 + S1
+| November 18, 2011
+| [http://opennebula.org/software:rnotes:rn-rel3.2s1 Release Notes]
+| Development
+|-
+| 3.0 
+| October 3, 2011
+| [http://opennebula.org/software:rnotes:rn-rel3.0 Release Notes]
+| Upgrade
+|-
+| 3.0 RC1
+| September 23, 2011
+| [http://opennebula.org/software:rnotes:rn-rel3.0rc1 Incremental Release Notes]
+| Development
+|-
+| 3.0 Beta2
+| September 8, 2011
+| [http://opennebula.org/software:rnotes:rn-rel3.0b2 Incremental Release Notes]
+| Development
+|-
+| 3.0 Beta
+| July 20, 2011
+| [http://opennebula.org/software:rnotes:rn-rel3.0b1 Release Notes]
+| Development
+|-
+| 2.2.1
+| June 9, 2011
+| [http://opennebula.org/software:rnotes:rn-rel2.2.1 Incremenetal Release Notes]
+| Maintenence
+|-
+| 2.2
+| March 29, 2011
+| [http://opennebula.org/software:rnotes:rn-rel2.2.0 Release Notes]
+| Update
+|-
+| 2.2 RC1
+| March 20, 2011
+| [http://opennebula.org/software:rnotes:rn-rel2.2rc1 Incremenetal Release Notes]
+| Development
+|-
+| 2.2 Beta
+| March 2, 2011
+| [http://opennebula.org/software:rnotes:rn-rel2.2b1 Release Notes]
+| Development
+|-
+| 2.0.1
+| December 3, 2010
+| [http://opennebula.org/software:rnotes:rn-rel2.0.1 Incremental Release Notes]
+| Maintenance
+|-
+| 2.0
+| October 25, 2010
+| [http://opennebula.org/software:rnotes:rn-rel2.0 Release Notes]
+| Upgrade
+|-
+| 2.0 RC1
+| September 23, 2010
+| [http://opennebula.org/software:rnotes:rn-rel2.0rc1 Release Notes]
+| Development
+|-
+| 2.0 Beta
+| July 17, 2010
+| [http://opennebula.org/software:rnotes:rn-rel2.0b1 Release Notes]
+| Development
+|-
+| 1.4
+| December 16, 2009
+| [http://opennebula.org/software:rnotes:rn-rel1.4 Release Notes]
+| Update
+|-
+| 1.4 RC
+| November 18, 2009
+| [http://opennebula.org/software:rnotes:rn-rel1.4c Release Notes]
+| Development
+|-
+| 1.4 Beta2
+| October 30, 2009
+| [http://opennebula.org/software:rnotes:rn-rel1.4b Release Notes]
+| Development
+|-
+| 1.2.1
+| July 29, 2009
+| [http://opennebula.org/software:rnotes:rn-rel1.2.1 Incremental Release Notes]
+| Maintenance
+|-
+| 1.4 Beta
+| July 23, 2009
+| [http://opennebula.org/software:rnotes:rn-rel1.4b Release Notes]
+| Development
+|-
+| 1.2
+| February 6, 2009
+| [http://opennebula.org/software:rnotes:rn-rel1.2 Release Notes]
+| Update
+|-
+| 1.2 Beta 2
+| January 12, 2009
+| 
+| Development
+|-
+| 1.2 Beta 
+| November 30, 2008
+|  
+| Development
 
 |}
