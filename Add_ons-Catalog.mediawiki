@@ -115,3 +115,35 @@ The Add-ons listed here have been created by developers from the OpenNebula comm
 | [https://github.com/OpenNebula/addon-zabbix/blob/master/README.md Doc]
 | Zabbix template for monitoring OpenNebula cloud
 |}
+
+The following repositories are no longer maintained:
+
+{| class="wikitable"
+! Name
+! Type
+! Description
+|-
+| Ganglia
+| Monitoring Driver
+| Information Manager drivers for Ganglia
+|-
+| jclouds4one
+| Cloudbursting Driver
+| Cloud bursting driver to access remote cloud providers using jclouds
+|-
+| storage-vdc
+| Storage Driver
+| Storage for virtual machines providing a shared platform with support for caching, replication, live migration, snapshots and compression.
+|-
+| iSCSI Equallogic
+| Storage Driver
+| iSCSI Storage Driver for Equallogic PS series SAN
+|-
+| Sheepdog
+| Storage Driver
+| Sheepdog Storage Driver
+|-
+| Saturnring SCSI
+| Storage Driver
+| Saturn SCSI storage backend for a persistent block device datastore
+|}
