@@ -1,0 +1,32 @@
+This page contains documentation for previous releases of OpenNebula.
+
+{| class="wikitable"
+! Version
+! Introduction and RN's
+! Deployment
+! Operations
+! Advanced Components
+! Integration
+|-
+| 
+| Start here. Read this introduction before proceeding to the other guides.
+| Cloud Design and Installation guides for Cloud Admins deploying Open Cloud (KVM) and VMware.
+| For Cloud Users to setup and manage the virtual resources running on an OpenNebula cloud.
+| For Experienced Cloud Administrators to setup and manage advanced deployments.
+| For Cloud Integrators and Developers to integrate OpenNebula with your product or platform.
+|-
+| v.5.4
+| [http://docs.opennebula.org/5.4/intro_release_notes/index.html HTML] or [http://docs.opennebula.org/pdf/5.4/opennebula_5.4_intro_release_notes.pdf PDF] 
+| [http://docs.opennebula.org/5.4/deployment/index.html HTML] or [http://docs.opennebula.org/pdf/5.4/opennebula_5.4_deployment_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.4/operation/index.html HTML] or [http://docs.opennebula.org/pdf/5.4/opennebula_5.4_operation_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.4/advanced_components/index.html HTML] or [http://docs.opennebula.org/pdf/5.4/opennebula_5.4_advanced_components_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.4/integration/index.html HTML] or [http://docs.opennebula.org/pdf/5.4/opennebula_5.4_integration_guide.pdf PDF] 
+|-
+| v.5.2
+| [http://docs.opennebula.org/5.2/intro_release_notes/index.html HTML] or [http://docs.opennebula.org/pdf/5.2/opennebula_5.2_intro_release_notes.pdf PDF] 
+| [http://docs.opennebula.org/5.2/deployment/index.html HTML] or [http://docs.opennebula.org/pdf/5.2/opennebula_5.2_deployment_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.2/operation/index.html HTML] or [http://docs.opennebula.org/pdf/5.2/opennebula_5.2_operation_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.2/advanced_components/index.html HTML] or [http://docs.opennebula.org/pdf/5.2/opennebula_5.2_advanced_components_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.2/integration/index.html HTML] or [http://docs.opennebula.org/pdf/5.2/opennebula_5.2_integration_guide.pdf PDF] 
+
+|}
