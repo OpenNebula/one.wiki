@@ -28,5 +28,98 @@ This page contains documentation for previous releases of OpenNebula.
 | [http://docs.opennebula.org/5.2/operation/index.html HTML] or [http://docs.opennebula.org/pdf/5.2/opennebula_5.2_operation_guide.pdf PDF] 
 | [http://docs.opennebula.org/5.2/advanced_components/index.html HTML] or [http://docs.opennebula.org/pdf/5.2/opennebula_5.2_advanced_components_guide.pdf PDF] 
 | [http://docs.opennebula.org/5.2/integration/index.html HTML] or [http://docs.opennebula.org/pdf/5.2/opennebula_5.2_integration_guide.pdf PDF] 
-
+|-
+| v.5.0
+| [http://docs.opennebula.org/5.0/intro_release_notes/index.html HTML] or [http://docs.opennebula.org/pdf/5.0/opennebula_5.0_intro_release_notes.pdf PDF] 
+| [http://docs.opennebula.org/5.0/deployment/index.html HTML] or [http://docs.opennebula.org/pdf/5.0/opennebula_5.0_deployment_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.0/operation/index.html HTML] or [http://docs.opennebula.org/pdf/5.0/opennebula_5.0_operation_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.0/advanced_components/index.html HTML] or [http://docs.opennebula.org/pdf/5.0/opennebula_5.0_advanced_components_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.0/integration/index.html HTML] or [http://docs.opennebula.org/pdf/5.0/opennebula_5.0_integration_guide.pdf PDF]
 |}
+
+ 
+{| class="wikitable"
+! Version
+! Design and Installation
+! Administration
+! User
+! Advanced Admin
+! Integration
+|-
+| 
+| For Cloud Administrators to plan and install an OpenNebula cloud infrastructure.
+| For Cloud Administrators to configure and operate an OpenNebula cloud infrastructure.
+| For Cloud Users to setup and manage the virtual resources running on an OpenNebula cloud.
+| For Experienced Cloud Administrators to setup and manage advanced deployments.
+| For Cloud Integrators and Developers to integrate OpenNebula with your product or platform.
+|-
+| v.4.14
+| [http://docs.opennebula.org/4.14/design_and_installation HTML] or [http://docs.opennebula.org/pdf/4.14/opennebula_4.14_design_and_installation_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.14/administration HTML] or [http://docs.opennebula.org/pdf/4.14/opennebula_4.14_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.14/user HTML] or [http://docs.opennebula.org/pdf/4.14/opennebula_4.14_user_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.14/advanced_administration HTML] or [http://docs.opennebula.org/pdf/4.14/opennebula_4.14_advanced_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.14/integration HTML] or [http://docs.opennebula.org/pdf/4.14/opennebula_4.14_integration_guide.pdf PDF] 
+|-
+| v.4.12
+| [http://docs.opennebula.org/4.12/design_and_installation HTML] or [http://docs.opennebula.org/pdf/4.12/opennebula_4.12_design_and_installation_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.12/administration HTML] or [http://docs.opennebula.org/pdf/4.12/opennebula_4.12_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.12/user HTML] or [http://docs.opennebula.org/pdf/4.12/opennebula_4.12_user_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.12/advanced_administration HTML] or [http://docs.opennebula.org/pdf/4.12/opennebula_4.12_advanced_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.12/integration HTML] or [http://docs.opennebula.org/pdf/4.12/opennebula_4.12_integration_guide.pdf PDF] 
+|-
+| v.4.10
+| [http://docs.opennebula.org/4.10/design_and_installation HTML] or [http://docs.opennebula.org/pdf/4.10/opennebula_4.10_design_and_installation_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.10/administration HTML] or [http://docs.opennebula.org/pdf/4.10/opennebula_4.10_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.10/user HTML] or [http://docs.opennebula.org/pdf/4.10/opennebula_4.10_user_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.10/advanced_administration HTML] or [http://docs.opennebula.org/pdf/4.10/opennebula_4.10_advanced_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.10/integration HTML] or [http://docs.opennebula.org/pdf/4.10/opennebula_4.10_integration_guide.pdf PDF] 
+|-
+| v.4.8
+| [http://docs.opennebula.org/4.8/design_and_installation HTML] or [http://docs.opennebula.org/pdf/4.8/opennebula_4.8_design_and_installation_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.8/administration HTML] or [http://docs.opennebula.org/pdf/4.8/opennebula_4.8_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.8/user HTML] or [http://docs.opennebula.org/pdf/4.8/opennebula_4.8_user_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.8/advanced_administration HTML] or [http://docs.opennebula.org/pdf/4.8/opennebula_4.8_advanced_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.8/integration HTML] or [http://docs.opennebula.org/pdf/4.8/opennebula_4.8_integration_guide.pdf PDF] 
+|-
+| v.4.6
+| [http://docs.opennebula.org/4.6/design_and_installation HTML] or [http://docs.opennebula.org/pdf/4.6/opennebula_4.6_design_and_installation_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.6/administration HTML] or [http://docs.opennebula.org/pdf/4.6/opennebula_4.6_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.6/user HTML] or [http://docs.opennebula.org/pdf/4.6/opennebula_4.6_user_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.6/advanced_administration HTML] or [http://docs.opennebula.org/pdf/4.6/opennebula_4.6_advanced_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.6/integration HTML] or [http://docs.opennebula.org/pdf/4.6/opennebula_4.6_integration_guide.pdf PDF] 
+|-
+| v.4.4
+| [http://docs.opennebula.org/4.4/design_and_installation HTML] or [http://docs.opennebula.org/pdf/4.4/opennebula_4.4_design_and_installation_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.4/administration HTML] or [http://docs.opennebula.org/pdf/4.4/opennebula_4.4_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.4/user HTML] or [http://docs.opennebula.org/pdf/4.4/opennebula_4.4_user_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.4/advanced_administration HTML] or [http://docs.opennebula.org/pdf/4.4/opennebula_4.4_advanced_administration_guide.pdf PDF] 
+| [http://docs.opennebula.org/4.4/integration HTML] or [http://docs.opennebula.org/pdf/4.4/opennebula_4.4_integration_guide.pdf PDF] 
+|}
+
+Previous Versions
+
+[https://opennebula.org/documentation:archives:rel4.2 OpenNebula 4.2 Guides] (Jul 13)
+
+[https://opennebula.org/documentation:archives:rel4.0 OpenNebula 4.0 Guides] (May 13)
+
+[https://opennebula.org/documentation:archives:rel3.8 OpenNebula 3.8 Guides] (Oct 12)
+
+[https://opennebula.org/documentation:archives:rel3.6 OpenNebula 3.6 Guides] (Jun 12)
+
+[https://opennebula.org/documentation:archives:rel3.4 OpenNebula 3.4 Guides] (Apr 12)
+
+[https://opennebula.org/documentation:archives:rel3.2 OpenNebula 3.2 Guides] (Jan 12)
+
+[https://opennebula.org/documentation:archives:rel3.0 OpenNebula 3.0 Guides] (Oct 11)
+
+[https://opennebula.org/documentation:archives:rel2.2 OpenNebula 2.2 Guides] (Mar 11)
+
+[https://opennebula.org/documentation:archives:rel2.0 OpenNebula 2.0 Guides] (Oct 10)
+
+[https://opennebula.org/documentation:archives:rel1.4 OpenNebula 1.4 Guides] (Dec 09)
+
+[https://opennebula.org/documentation:archives:rel1.2 OpenNebula 1.2 Guides] (Jun 09)
+
+[https://opennebula.org/documentation:archives:rel1.0 OpenNebula 1.0 Guides] (Jul 08)
+
+[https://opennebula.org/documentation:archives:tp2 ONE TP2 Guides] (Mar 08)
