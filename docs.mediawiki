@@ -41,7 +41,7 @@ This page contains documentation for previous releases of OpenNebula.
 {| class="wikitable"
 ! Version
 ! Design and Installation
-! Administration
+! Admin
 ! User
 ! Advanced Admin
 ! Integration
