@@ -15,6 +15,20 @@ This page contains documentation for previous releases of OpenNebula.
 | For Experienced Cloud Administrators to setup and manage advanced deployments.
 | For Cloud Integrators and Developers to integrate OpenNebula with your product or platform.
 |-
+| v.5.8 Beta 2
+| [http://docs.opennebula.org/5.7/intro_release_notes/index.html HTML] 
+| [http://docs.opennebula.org/5.7/deployment/index.html HTML] 
+| [http://docs.opennebula.org/5.7/operation/index.html HTML] 
+| [http://docs.opennebula.org/5.7/advanced_components/index.html HTML]  
+| [http://docs.opennebula.org/5.7/integration/index.html HTML] 
+|-
+| v.5.6
+| [http://docs.opennebula.org/5.6/intro_release_notes/index.html HTML] or [http://docs.opennebula.org/pdf/5.6/opennebula_5.6_intro_release_notes.pdf PDF] 
+| [http://docs.opennebula.org/5.6/deployment/index.html HTML] or [http://docs.opennebula.org/pdf/5.6/opennebula_5.6_deployment_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.6/operation/index.html HTML] or [http://docs.opennebula.org/pdf/5.6/opennebula_5.6_operation_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.6/advanced_components/index.html HTML] or [http://docs.opennebula.org/pdf/5.6/opennebula_5.6_advanced_components_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.6/integration/index.html HTML] or [http://docs.opennebula.org/pdf/5.6/opennebula_5.6_integration_guide.pdf PDF] 
+|-
 | v.5.4
 | [http://docs.opennebula.org/5.4/intro_release_notes/index.html HTML] or [http://docs.opennebula.org/pdf/5.4/opennebula_5.4_intro_release_notes.pdf PDF] 
 | [http://docs.opennebula.org/5.4/deployment/index.html HTML] or [http://docs.opennebula.org/pdf/5.4/opennebula_5.4_deployment_guide.pdf PDF] 
