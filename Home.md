@@ -2,15 +2,13 @@ The contribution and feedback from our **User Community** is fundamental to the 
 
 **A. Use OpenNebula**
 
-By using the [last stable release of the technology](https://opennebula.org/use/), and being active within the discussions in the [Community Forum](http://forum.opennebula.org) or [IRC](https://github.com/OpenNebula/one/wiki/IRC/) to ask questions, provide suggestions or criticism, or answer other user questions, you **become part of the growing OpenNebula community**. 
+By using the [last stable release of the technology](https://opennebula.org/use/), following its [design, installation and operation guides](http://docs.opennebula.org), and being active within the discussions in the [Community Forum](http://forum.opennebula.org) or [IRC](https://github.com/OpenNebula/one/wiki/IRC/) to ask questions, provide suggestions or criticism, or answer other user questions, you **become part of the growing OpenNebula community**. 
 
 * [Release Schedule and Packages](https://github.com/OpenNebula/one/wiki/Release-Schedule/)
 * [Release Policy](https://github.com/OpenNebula/one/wiki/Release-Policy/)
 * [Product Roadmap](https://github.com/OpenNebula/one/wiki/Roadmap)
 * [QA & Testing](https://github.com/OpenNebula/one/wiki/Quality-Assurance)
-* [Design, installation and operation guides](http://docs.opennebula.org)
-* Get community support from [Community Forum](http://forum.opennebula.org) or [IRC](https://github.com/OpenNebula/one/wiki/IRC/)
-* [Documentation](https://github.com/OpenNebula/one/wiki/docs/) 
+* [Documentation Archives](https://github.com/OpenNebula/one/wiki/Documentation-Archives/) 
 
 We look forward to your feedback - [reporting code and documentation bugs, and making feature requests](./How-to-Contribute-to-OpenNebula-Development) are critical parts of the project.
 
