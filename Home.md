@@ -2,7 +2,7 @@ The contribution and feedback from our **User Community** is fundamental to the 
 
 **A. Use OpenNebula**
 
-By using the [last stable release of the technology](https://opennebula.org/use/), and being active within the discussions in the[Community Forum](http://forum.opennebula.org) or [IRC] (https://github.com/OpenNebula/one/wiki/IRC/) to ask questions, provide suggestions or criticism, or answer other user questions, you **become part of the growing OpenNebula community**. 
+By using the [last stable release of the technology](https://opennebula.org/use/), and being active within the discussions in the [Community Forum](http://forum.opennebula.org) or [IRC](https://github.com/OpenNebula/one/wiki/IRC/) to ask questions, provide suggestions or criticism, or answer other user questions, you **become part of the growing OpenNebula community**. 
 
 * [Release Schedule and Packages](https://github.com/OpenNebula/one/wiki/Release-Schedule/)
 * [Release Policy](https://github.com/OpenNebula/one/wiki/Release-Policy/)
