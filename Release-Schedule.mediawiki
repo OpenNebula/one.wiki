@@ -1,4 +1,4 @@
-You can download the software packets from our [http://downloads.opennebula.org/packages repository].
+The following table shows the release date of past and future versions of OpenNebula. You can download the software packets from our [http://downloads.opennebula.org/packages repository].
 
 {| class="wikitable"
 ! Version
