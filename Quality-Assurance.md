@@ -23,17 +23,19 @@ This section outlines the general policy that guides the Project to decide on th
 ### Certified Linux Distributions
 OpenNebula is supported in distributions widely adopted in production environments and in popular community distributions in the available versions at the time of the release of the update:
 
-* RedHat Enterprise Linux: Last service packs of the two major releases
-* Ubuntu: LTS release and last Ubuntu Server release
-* CentOS: Corresponding version of the Redhat supported versions if available
-* Debian: Latest stable release
+* **RedHat Enterprise Linux**: Last service packs of the two major releases
+* **Ubuntu**: LTS release and last Ubuntu Server release
+* **CentOS**: Corresponding version of the Redhat supported versions if available
+* **Debian**: Latest stable release
+
 ### Certified Hypervisors
 OpenNebula supports different hypervisors:
 
-* KVM: Because the support for KVM is included in the Linux kernel, the operation will be supported with the default kernel provided by the Linux distribution used in the nodes. No other kernel packages or kernel compilations will be supported
-* VMware: Latest stable versions of ESX and Server products
+* **KVM**: Because the support for KVM is included in the Linux kernel, the operation will be supported with the default kernel provided by the Linux distribution used in the nodes. No other kernel packages or kernel compilations will be supported
+* **LXD**: Because the support for LXD is included in the Linux kernel, the operation will be supported with the default kernel provided by the Linux distribution used in the nodes. No other kernel packages or kernel compilations will be supported
+* **VMware**: Latest stable versions of ESX and Server products
 ### Public Clouds
 OpenNebula supports different public clouds:
 
-* Amazon Web Service
-* Microsoft Azure
+* **Amazon Web Servic**e
+* **Microsoft Azure**
