@@ -1,0 +1,33 @@
+### How Can I Contribute Bug and Feature Patches?
+You can use the [GitHub Pull Request model](https://github.com/OpenNebula/one/pulls) to submit a bug or feature patch.
+
+* Fork it
+* Create a branch (`git checkout -b my_markup`)
+* Commit your changes (`git commit -am “My changes”`)
+* Push to the branch (`git push origin my_markup`)
+* Create a Pull Request to this repository from your new branch
+
+It is understood that your patch addresses an **open issue** in GitHub. Update the issue with a full description of what you have done, describe your tests, and include a link to the Pull Request. When your patch is reviewed, it may be accepted “as-is” or you may be asked to make changes. Code commits (after review) will be implemented as named commits.
+
+### How Can I Contribute New Functional Components?
+Before entering a new issue following the Feature Request process, first check if there is already an open issue addressing a similar feature. Describe your work plan and the resources you are planning to allocate in the issue. Then you should bring it up for discussion on the [Community Forum](https://forum.opennebula.org/). Other developers may have suggestions, and this ensures that the new feature is aligned with the roadmap and other features being developed. It is important to be sure that you’re not doing redundant work.
+
+New features can be:
+
+* Enhancements in the OpenNebula core distribution. These should be contributed by following the process to contribute feature patches.
+* New interfaces and drivers that extend platform support. New tools, interfaces and drivers that broaden the platform technologies and services with which OpenNebula can interface are published on the [Add-ons catalog](./Add_ons-Catalog). These may be incorporated into the main OpenNebula distribution after an incubation process. Visit our [Add-on section](./How-to-participate-in-Add_on-Development) for more information about how to contribute new Add-ons or contribute to an existing Add-on
+
+### What Are Our Design Principles?
+The OpenNebula technology is the result of many years of research and development in efficient and scalable management of virtual machines on large-scale distributed infrastructures. OpenNebula was designed to address the requirements of business use cases from leading companies and across multiple industries, such as Hosting, Telecom, eGovernment, Utility Computing… The main principles of OpenNebula’s design are:
+
+* Openness of the architecture, interfaces, and code
+* Flexibility to fit into any data center
+* Interoperability and portability to prevent vendor lock-in
+* Stability for use in production enterprise-class environments
+* Scalability for large scale infrastructures
+* SysAdmin-focus with complete control over the cloud
+* Simplicity, easy to deploy, operate and use
+* Lightness for high efficiency
+
+### Important Notice about Licensing
+Patches that fix a bug or provide a minor enhancement might be accepted without a Contributor License Agreement being completed. Major enhancements require a valid Contributor License Agreement. 
