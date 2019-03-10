@@ -20,14 +20,14 @@ New features can be:
 ### What Are Our Design Principles?
 The OpenNebula technology is the result of many years of research and development in efficient and scalable management of virtual machines on large-scale distributed infrastructures. OpenNebula was designed to address the requirements of business use cases from leading companies and across multiple industries, such as Hosting, Telecom, eGovernment, Utility Computing… The main principles of OpenNebula’s design are:
 
-* Openness of the architecture, interfaces, and code
-* Flexibility to fit into any data center
-* Interoperability and portability to prevent vendor lock-in
-* Stability for use in production enterprise-class environments
-* Scalability for large scale infrastructures
-* SysAdmin-focus with complete control over the cloud
-* Simplicity, easy to deploy, operate and use
-* Lightness for high efficiency
+* **Openness** of the architecture, interfaces, and code
+* **Flexibility** to fit into any data center
+* **Interoperability** and portability to prevent vendor lock-in
+* **Stability** for use in production enterprise-class environments
+* **Scalability** for large scale infrastructures
+* **SysAdmin-focus** with complete control over the cloud
+* **Simplicity**, easy to deploy, operate and use
+* **Lightness** for high efficiency
 
 ### Important Notice about Licensing
-Patches that fix a bug or provide a minor enhancement might be accepted without a Contributor License Agreement being completed. Major enhancements require a valid Contributor License Agreement. 
+OpenNebula is **fully open-source software distributed and licensed for use under the terms of the Apache License**, [Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). You need to [sign your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before we can contribute it to OpenNebula.
