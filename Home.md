@@ -24,7 +24,7 @@ You can help with the development of the technology by:
 * [Reviewing software guides](https://github.com/OpenNebula/docs/tree/master/source)
 * [Helping us translate our web-based user interfaces](https://www.transifex.com/opennebula/one/)
 
-OpenNebula is **fully open-source software distributed and licensed for use under the terms of the Apache License**, [Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). You need to (sing your work)(https://github.com/OpenNebula/one/wiki/Sign-your-Work) before we can contribute it to OpenNebula.
+OpenNebula is **fully open-source software distributed and licensed for use under the terms of the Apache License**, [Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). You need to [sing your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before we can contribute it to OpenNebula.
 
 * [Providing patches for bugfixes, minor enhancements, new features and documentation](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-OpenNebula-Development)
 
