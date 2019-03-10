@@ -40,13 +40,3 @@ It is assigned to a Milestone and so moved to the Feature list
 * It is Closed because it is no longer interesting for the OpenNebula Community
 * Feature issues are short term Accepted features with an assigned milestone.
 
-### How Can I Contribute Bug and Feature Patches?
-You can use the [GitHub Pull Request model](https://github.com/OpenNebula/one/pulls) to submit a bug or feature patch.
-
-* Fork it
-* Create a branch (`git checkout -b my_markup`)
-* Commit your changes (`git commit -am “My changes”`)
-* Push to the branch (`git push origin my_markup`)
-* Create a Pull Request to this repository from your new branch
-
-It is understood that your patch addresses an **open issue** in GitHub. Update the issue with a full description of what you have done, describe your tests, and include a link to the Pull Request. When your patch is reviewed, it may be accepted “as-is” or you may be asked to make changes. Code commits (after review) will be implemented as named commits.
