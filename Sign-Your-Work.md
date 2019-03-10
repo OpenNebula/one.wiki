@@ -1,6 +1,6 @@
 Before we can merge your contribution into OpenNebula, you need to give us permission to do so. Since you're an author of a creative work (a piece of code, or some documentation), you automatically own the copyright for that work. OpenNebula can't legally use that contribution unless you give us permission to do so.
 
-The OpenNebula project uses a mechanism known as a **Developer Certificate of Origin (DCO)** to manage this process. The DCO is a legally binding statement that asserts that you are the creator of your contribution, and that you wish to allow OpenNebula to use your work and distribute it under the Apache license.
+The OpenNebula project uses a mechanism known as a **Developer Certificate of Origin (DCO)** to manage this process. The DCO is a legally binding statement that asserts that you are the creator of your contribution, and that you wish to allow OpenNebula to use your work.
 
 The text of the DCO is fairly simple (from developercertificate.org):
 
