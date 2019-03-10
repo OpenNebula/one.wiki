@@ -32,7 +32,7 @@ OpenNebula is supported in distributions widely adopted in production environmen
 OpenNebula supports different hypervisors:
 
 * **KVM**: Because the support for KVM is included in the Linux kernel, the operation will be supported with the default kernel provided by the Linux distribution used in the nodes. No other kernel packages or kernel compilations will be supported
-* **LXD**: Because the support for LXD is included in the Linux kernel, the operation will be supported with the default kernel provided by the Linux distribution used in the nodes. No other kernel packages or kernel compilations will be supported
+* **LXD**: Latest stable versions of Ubuntu Server
 * **VMware**: Latest stable versions of ESX and Server products
 ### Public Clouds
 OpenNebula supports different public clouds:
