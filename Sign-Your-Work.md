@@ -49,4 +49,4 @@ If you set your `user.name` and `user.email` as part of your git configuration, 
 
 **You have to use your real name** (i.e., pseudonyms or anonymous contributions cannot be made). This is because the DCO is a legally binding document, granting the OpenNebula project to use your work.
 
-If you have more questions about Developer Certificates of Origin, why they are required, what they mean, and how to configure your system to use them, get in touch with the OpenNebula community manager at community-manage@opennebula.org.
+If you have more questions about Developer Certificates of Origin, why they are required, what they mean, and how to configure your system to use them, get in touch with the OpenNebula community manager at community-manager@opennebula.org.
