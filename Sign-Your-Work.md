@@ -7,4 +7,6 @@ To indicate that you agree to the terms of the DCO, you just add a line to every
 `Signed-off-by: Joe Smith <joe.smith@email.com>`
 If you set your `user.name` and `user.email` as part of your git configuration, you can sign your commit automatically with `git commit -s`.
 
+**You have to use your real name** (i.e., pseudonyms or anonymous contributions cannot be made). This is because the DCO is a legally binding document, granting the OpenNebula project to use your work.
+
 If you have more questions about Developer Certificates of Origin, why they are required, what they mean, and how to configure your system to use them, see The Beginners Guide to DCOs, or get in touch with the core team.
