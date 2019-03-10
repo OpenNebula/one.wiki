@@ -14,11 +14,15 @@ We look forward to your feedback - [reporting code and documentation bugs, and m
 
 **B. Code OpenNebula**
 
-You can help with the development of the technology by using and testing the development version of the technology, and:
+You can help with the development of the technology by:
 
 * [Using and testing the development version of the technology](https://github.com/OpenNebula/one)
 * [Providing patches for bugfixes, minor enhancements, new features and documentation](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-OpenNebula-Development)
 * [Helping us translate our web-based user interfaces](https://www.transifex.com/opennebula/one/)
+
+
+* [Providing patches for bugfixes, minor enhancements, new features and documentation](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-OpenNebula-Development)
+
 
 **C. OpenNebula Add-ons**
 
