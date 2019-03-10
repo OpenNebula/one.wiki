@@ -11,10 +11,10 @@ As part of OpenNebula QA we perform the following activities:
 ### Test Cases
 OpenNebula QA uses Jenkins as a tool for continuous integration with automated test execution. The following test cases are considered:
 
-* Unit Tests for the daemon core component (C++) using [CPPunit](http://cpunit.sourceforge.net/), and the OpenNebula Cloud API with [RSpec](http://rspec.info/) and [JUnit](http://www.junit.org/). For the Open Control Architecture (OCA) bindings, unit tests are carried out for Ruby, Java, and GO.  Unit tests for Python will be included starting in the upcoming v.5.8.
-* System Tests that check the integration of the OpenNebula core, driver subsystem and OpenNebula APIs.
-* System Integration Tests exercise complex use-cases on a complete cloud stack that includes contextualization, networking and image management. These tests combine multiple hypervisors (KVM and VMware), storage configurations (shared and non-shared FS), and network configurations (VLAN, VXLAN, OVS).
-* Scalability Tests to assess the robustness and scalability of the core components when dealing with tens of thousands of VMs and hosts.
+* **Unit Tests** for the daemon core component (C++) using [CPPunit](http://cpunit.sourceforge.net/), and the OpenNebula Cloud API with [RSpec](http://rspec.info/) and [JUnit](http://www.junit.org/). For the Open Control Architecture (OCA) bindings, unit tests are carried out for Ruby, Java, and GO.  Unit tests for Python will be included starting in the upcoming v.5.8.
+* **System Tests** that check the integration of the OpenNebula core, driver subsystem and OpenNebula APIs.
+* **System Integration Tests** exercise complex use-cases on a complete cloud stack that includes contextualization, networking and image management. These tests combine multiple hypervisors (KVM and VMware), storage configurations (shared and non-shared FS), and network configurations (VLAN, VXLAN, OVS).
+* **Scalability Tests** to assess the robustness and scalability of the core components when dealing with tens of thousands of VMs and hosts.
 ### Certification Policy
 OpenNebula emphasizes interoperability and portability, providing cloud users and administrators with options across most popular cloud interfaces, hypervisors and public clouds for hybrid cloud computing deployments, and with a portable software that can be installed in most hardware and software combinations.
 
