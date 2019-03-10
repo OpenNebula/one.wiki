@@ -12,22 +12,16 @@ By using the [last stable release of the technology](https://opennebula.org/use/
 
 **We look forward to your feedback** - [reporting code and documentation bugs, and making feature requests](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests) are critical parts of the project.
 
-
-* [Providing patches for bugfixes, minor enhancements, new features and documentation](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-OpenNebula-Development)
-
 **B. Code OpenNebula**
 
 We use [GitHub](https://github.com/OpenNebula/one/issues) for coordinating the software development. If you haven’t already, create a GitHub account and subscribe to the [Community Forum](http://forum.opennebula.org). You can help with the development of the technology by:
 
-* [Using and testing the development version of the software](https://github.com/OpenNebula/one)
 * [Providing patches for bugfixes, minor enhancements, and new features](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-Development)
-* [Reviewing software guides](https://github.com/OpenNebula/docs/tree/master/source)
+* [Using and testing the development version of the software](https://github.com/OpenNebula/one)
+* [Reviewing the software documentation](https://github.com/OpenNebula/docs/tree/master/source)
 * [Helping us translate our web-based user interfaces](https://www.transifex.com/opennebula/one/)
 
 OpenNebula is **fully open-source software distributed and licensed for use under the terms of the Apache License**, [Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). You need to [sign your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before we can contribute it to OpenNebula.
-
-* [Providing patches for bugfixes, minor enhancements, new features and documentation](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-OpenNebula-Development)
-
 
 **C. OpenNebula Add-ons**
 
