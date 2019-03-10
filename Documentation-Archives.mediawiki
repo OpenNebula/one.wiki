@@ -8,13 +8,6 @@ This page contains documentation for previous releases of OpenNebula.
 ! Advanced Components
 ! Integration
 |-
-| 
-| Start here. Read this introduction before proceeding to the other guides.
-| Cloud Design and Installation guides for Cloud Admins deploying Open Cloud (KVM) and VMware.
-| For Cloud Users to setup and manage the virtual resources running on an OpenNebula cloud.
-| For Experienced Cloud Administrators to setup and manage advanced deployments.
-| For Cloud Integrators and Developers to integrate OpenNebula with your product or platform.
-|-
 | v.5.8 Beta 2
 | [http://docs.opennebula.org/5.7/intro_release_notes/index.html HTML] 
 | [http://docs.opennebula.org/5.7/deployment/index.html HTML] 
@@ -59,13 +52,6 @@ This page contains documentation for previous releases of OpenNebula.
 ! User
 ! Advanced Admin
 ! Integration
-|-
-| 
-| For Cloud Administrators to plan and install an OpenNebula cloud infrastructure.
-| For Cloud Administrators to configure and operate an OpenNebula cloud infrastructure.
-| For Cloud Users to setup and manage the virtual resources running on an OpenNebula cloud.
-| For Experienced Cloud Administrators to setup and manage advanced deployments.
-| For Cloud Integrators and Developers to integrate OpenNebula with your product or platform.
 |-
 | v.4.14
 | [http://docs.opennebula.org/4.14/design_and_installation HTML] or [http://docs.opennebula.org/pdf/4.14/opennebula_4.14_design_and_installation_guide.pdf PDF] 
