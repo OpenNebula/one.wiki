@@ -4,6 +4,9 @@ The contribution and feedback from our **User Community** is fundamental to the 
 
 By using the last stable release of the technology, asking questions, providing suggestions or criticism, being active within the discussions in the community, or answering other user questions, you become part of the growing OpenNebula community. 
 
+* [Release Schedule](https://github.com/OpenNebula/one/wiki/Release-Cycle/)
+* [Release Schedule](https://github.com/OpenNebula/one/wiki/Release-Schedule/)
+
 * [OpenNebula Packages and Release Cycle](https://github.com/OpenNebula/one/wiki/Release-Cycle/)
 * [OpenNebula Roadmap](https://github.com/OpenNebula/one/wiki/Roadmap)
 * [QA & Testing](https://github.com/OpenNebula/one/wiki/Quality-Assurance)
