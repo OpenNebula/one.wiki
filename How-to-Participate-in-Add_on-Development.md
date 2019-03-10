@@ -8,7 +8,7 @@
 
 <a name="how-to-make"></a>
 ### How to Make an OpenNebula Add-on
-1. **Check the Existing List of Add-ons** - Before starting the development of a new Add-on, consult the list of Add-ons above or at the [OpenNebula project GitHub](https://github.com/OpenNebula). You could instead focus your time in co-leading or contributing to an existing Add-on.
+1. **Check the Existing List of Add-ons** - Before starting the development of a new Add-on, [consult the list of Add-ons](https://github.com/OpenNebula/one/wiki/Add_ons-Catalog) or at the [OpenNebula project GitHub](https://github.com/OpenNebula). You could instead focus your time in co-leading or contributing to an existing Add-on.
 
 2. **Requirements for New Add-ons** - The basic requirements are:
 * A codebase tested in the OpenNebula version you claim to support
