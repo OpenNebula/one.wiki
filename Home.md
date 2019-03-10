@@ -10,7 +10,7 @@ By using the [last stable release of the technology](https://opennebula.org/use/
 * [QA & Testing](https://github.com/OpenNebula/one/wiki/Quality-Assurance)
 * [Documentation Archives](https://github.com/OpenNebula/one/wiki/Documentation-Archives/) 
 
-We look forward to your feedback - [reporting code and documentation bugs, and making feature requests](./How-to-Contribute-to-OpenNebula-Development) are critical parts of the project.
+**We look forward to your feedback** - [reporting code and documentation bugs, and making feature requests](./How-to-Report-Bugs-and-Make-Feature-Requests) are critical parts of the project.
 
 **B. Code OpenNebula**
 
