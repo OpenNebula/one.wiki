@@ -23,7 +23,7 @@ We use [GitHub](https://github.com/OpenNebula/one/issues) for coordinating the s
 
 OpenNebula is **fully open-source software distributed and licensed for use under the terms of the Apache License**, [Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). You need to [sign your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before we can contribute it to OpenNebula.
 
-**C. OpenNebula Add-ons**
+**C. Create an Add-on**
 
 OpenNebula Add-ons are **extensions (tools, interfaces or drivers) contributed by the community that broaden the capabilities and platform technologies and services with which OpenNebula can interface**, from support for new hypervisors, monitoring tools, authentication services, networking devices or storage subsystems to access to cloud commercial offerings for cloud bursting.
 * [Add-ons Catalog](https://github.com/OpenNebula/one/wiki/Add_ons-Catalog)
