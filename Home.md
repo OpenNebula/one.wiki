@@ -17,7 +17,7 @@ By using the [last stable release of the technology](https://opennebula.org/use/
 
 **B. Code OpenNebula**
 
-You can help with the development of the technology by:
+We use GitHub [issues](https://github.com/OpenNebula/one/issues) for coordinating the software development. If you haven’t already, create a GitHub account and subscribe to the [Community Forum](http://forum.opennebula.org). You can help with the development of the technology by:
 
 * [Using and testing the development version of the software](https://github.com/OpenNebula/one)
 * [Providing patches for bugfixes, minor enhancements, and new features](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-Development)
