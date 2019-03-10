@@ -25,8 +25,7 @@ OpenNebula is **fully open-source software distributed and licensed for use unde
 
 **C. OpenNebula Add-ons**
 
-OpenNebula Add-ons are extensions (tools, interfaces or drivers) that broaden the capabilities and platform technologies and services with which OpenNebula can interface, from support for new hypervisors, monitoring tools, authentication services, networking devices or storage subsystems to access to cloud commercial offerings for cloud bursting.
-
+OpenNebula Add-ons are **extensions (tools, interfaces or drivers) contributed by the community that broaden the capabilities and platform technologies and services with which OpenNebula can interface**, from support for new hypervisors, monitoring tools, authentication services, networking devices or storage subsystems to access to cloud commercial offerings for cloud bursting.
 * [Add-ons Catalog](https://github.com/OpenNebula/one/wiki/Add_ons-Catalog)
 * [Lead and Contribute to Add-ons](https://github.com/OpenNebula/one/wiki/How-to-participate-in-Add_on-Development)
 
