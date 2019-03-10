@@ -1,6 +1,4 @@
-<a name="top"></a>
 ### Add-on Development - Get involved!
-
 
 * [How to Make a New OpenNebula Add-on](#how-to-make)
 * [How to Run an OpenNebula Add-on](#how-to-run)
