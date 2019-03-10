@@ -1,3 +1,5 @@
+OpenNebula uses the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0) (as found in the LICENSE file in the project’s [GitHub repo](https://github.com/OpenNebula/one)) to strike a balance between open contribution and allowing you to use the software however you would like to. The Apache 2.0 license is a permisive open source license that allows you to freely use, modify, distribute and sell your own products that include Apache 2.0 licensed software.
+
 Before we can merge your contribution into OpenNebula, you need to give us permission to do so. Since you're an author of a creative work (a piece of code, or some documentation), you automatically own the copyright for that work. OpenNebula can't legally use that contribution unless you give us permission to do so.
 
 The OpenNebula project uses a mechanism known as a **Developer Certificate of Origin (DCO)** to manage this process. The DCO is a legally binding statement that asserts that you are the creator of your contribution, and that you wish to allow OpenNebula to use your work.
