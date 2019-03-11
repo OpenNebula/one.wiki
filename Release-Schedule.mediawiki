@@ -6,13 +6,18 @@ The following table shows the release date of past and future versions of OpenNe
 ! Release Notes
 ! Type
 |-
+| 5.8.0
+| February 26, 2019
+| [http://docs.opennebula.org/5.8/intro_release_notes/release_notes/index.html Release Notes]
+| Upgrade
+|-
 | 5.7.85
 | February 6,2019
 | [http://docs.opennebula.org/5.7/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
 | 5.7.80
-| January 16,2019
+| January 16, 2019
 | [http://docs.opennebula.org/5.7/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
