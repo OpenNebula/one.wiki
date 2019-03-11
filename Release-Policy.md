@@ -1,1 +1,13 @@
-TBD
+### Release Cycle Policy
+
+The OpenNebula project publishes this Release Cycle Policy in an effort to provide as much transparency as possible and may make exceptions as necessary.
+
+OpenNebula follows a rapid release cycle to improve user satisfaction by rapidly delivering features and innovations based on user requirements and feedback. In other words, giving customers what they want more quickly, in smaller increments, while additionally increasing technical quality.
+
+* Each **upgrade** or **major release** of ONE is denoted by a single major number, i.e.: ONE 2. A new major release typically means significant changes that may involve changes in the interfaces, core and data base and so may require a complex upgrade process for production environments.
+* Each **update** or **minor release** of ONE is denoted by a major and a minor number, i.e.: ONE 2.2. A new minor release typically signifies enhancements, optimizations and bug fixes that may involve small changes in the core and data base and so allow a seamless upgrade process for production environments following a pre-defined migration path.
+* Each **incremental release** of ONE is denoted by a major, a minor and an incremental number, i.e.: ONE 2.2.1. A new incremental release typically only includes bug fixes and minor enhancements.
+
+Incremental releases can be **maintenance public** or **hotfix private** releases.
+* **Hotfix private** – Incremental update to fix specific issues. Although all code in OpenNebula is fully open, packages from hotfix incremental versions are not publicly released, and are only available for users with an active commercial subscription.
+* **Maintenance public** – Incremental update between minor/major releases to fix multiple outstanding issues. Both code and packages are publicly available.
