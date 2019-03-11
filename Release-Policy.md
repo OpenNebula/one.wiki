@@ -11,3 +11,18 @@ OpenNebula follows a rapid release cycle to improve user satisfaction by rapidly
 Incremental releases can be **maintenance public** or **hotfix private** releases.
 * **Hotfix private** – Incremental update to fix specific issues. Although all code in OpenNebula is fully open, packages from hotfix incremental versions are not publicly released, and are only available for users with an active commercial subscription.
 * **Maintenance public** – Incremental update between minor/major releases to fix multiple outstanding issues. Both code and packages are publicly available.
+
+![ReleaseCycle](http://opennebula.org/wp-content/uploads/2013/12/opennebulareleases.png "")
+
+The OpenNebula project plans to release:
+
+* A new **upgrade** (major release) of OpenNebula approximately every year and to provide two or three updates (minor release) for each major version. This means that there is an OpenNebula release every three or four months.
+* Additionally there are four **maintenance incremental** releases every year, one between two consecutive major or minor releases. The Project will asynchronously distribute **hotfix incremental** releases for critical impact issues.
+* After its first year, and for two additional years, the Project distributes a **service pack** (SP) for each major release that combines all the patches to easily install or deploy its last update.
+* Prior to an official major or minor release date there is a **beta release** two weeks before. This beta release marks the feature-freeze for the release and development efforts are then mainly devoted to bug fixing and polishing.
+
+![ReleaseCycle2](http://opennebula.org/wp-content/uploads/2013/12/opennebulareleases2.png "")
+
+The software is thoroughly tested through a internal [quality assurance process](../Quality-Assurance) before its release. The OpenNebula project prepares packages of all releases for the most common linux distributions. During the entire life cycle, the Project makes reasonable efforts to maintain compatibility for the core and data base across all minor and maintenance releases. The Project may elect to make exceptions to the compatibility goal for critical impact or other significant issues.
+
+The OpenNebula project can only provide community support and maintenance for the last minor (update) version. If you want a longer time support, OpenNebula Systems provides support and maintenance during 5 year periods for each of the major releases of OpenNebula.
