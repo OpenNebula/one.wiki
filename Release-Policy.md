@@ -23,6 +23,6 @@ The OpenNebula project plans to release:
 
 ![ReleaseCycle2](http://opennebula.org/wp-content/uploads/2013/12/opennebulareleases2.png "")
 
-The software is thoroughly tested through a internal [quality assurance process](../Quality-Assurance) before its release. The OpenNebula project prepares packages of all releases for the most common linux distributions. During the entire life cycle, the Project makes reasonable efforts to maintain compatibility for the core and data base across all minor and maintenance releases. The Project may elect to make exceptions to the compatibility goal for critical impact or other significant issues.
+The software is thoroughly tested through a internal [quality assurance process](Quality-Assurance) before its release. The OpenNebula project prepares packages of all releases for the most common linux distributions. During the entire life cycle, the Project makes reasonable efforts to maintain compatibility for the core and data base across all minor and maintenance releases. The Project may elect to make exceptions to the compatibility goal for critical impact or other significant issues.
 
 The OpenNebula project can only provide community support and maintenance for the last minor (update) version. If you want a longer time support, OpenNebula Systems provides support and maintenance during 5 year periods for each of the major releases of OpenNebula.
