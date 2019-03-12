@@ -1,3 +1,9 @@
+<a name="top"></a>
+
+* [How Do I Report a Bug](#ReportBug)
+* [How Do I Make a Feature Request?](#FeatureRequest)
+
+<a name="ReportBug"></a>
 ### How Do I Report a Bug?
 You can report a bug by opening a new issue [here](https://github.com/OpenNebula/one/issues/new). You have to complete the template section for bug reports. Be sure to specify all sections:
 
@@ -13,6 +19,10 @@ After an internal analysis, a bug issue will be set to one of the following stat
 * **Accepted**: the bug has been verified and a priority assigned based on its severity (Low, Normal, High)
 * **Planned**: (Accepted with a specific milestone)
 * **Closed**: the issue is fixed, could not be reproduced (worksforme) or duplicates another one
+
+[Top](#Top)
+
+<a name="FeatureRequest"></a>
 ### How Do I Make a Feature Request?
 You can report a bug by opening a new issue [here](https://github.com/OpenNebula/one/issues/new). Be sure to specify all sections in the template:
 
@@ -40,3 +50,4 @@ It is assigned to a Milestone and so moved to the Feature list
 * It is Closed because it is no longer interesting for the OpenNebula Community
 * Feature issues are short term Accepted features with an assigned milestone.
 
+[Top](#Top)
