@@ -1,4 +1,4 @@
-This page contains documentation for previous releases of OpenNebula.
+This page contains documentation for all releases of OpenNebula.
 
 {| class="wikitable"
 ! Version
@@ -7,6 +7,13 @@ This page contains documentation for previous releases of OpenNebula.
 ! Operations
 ! Advanced Components
 ! Integration
+|-
+| v.5.8
+| [http://docs.opennebula.org/5.8/intro_release_notes/index.html HTML] or [http://docs.opennebula.org/pdf/5.8/opennebula_5.8_intro_release_notes.pdf PDF] 
+| [http://docs.opennebula.org/5.8/deployment/index.html HTML] or [http://docs.opennebula.org/pdf/5.8/opennebula_5.8_deployment_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.8/operation/index.html HTML] or [http://docs.opennebula.org/pdf/5.8/opennebula_5.8_operation_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.8/advanced_components/index.html HTML] or [http://docs.opennebula.org/pdf/5.8/opennebula_5.8_advanced_components_guide.pdf PDF] 
+| [http://docs.opennebula.org/5.8/integration/index.html HTML] or [http://docs.opennebula.org/pdf/5.8/opennebula_5.8_integration_guide.pdf PDF] 
 |-
 | v.5.6
 | [http://docs.opennebula.org/5.6/intro_release_notes/index.html HTML] or [http://docs.opennebula.org/pdf/5.6/opennebula_5.6_intro_release_notes.pdf PDF] 
