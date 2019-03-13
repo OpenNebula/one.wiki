@@ -1,6 +1,4 @@
 <a name="top"></a>
-## Contribute to Development
-
 * [How Can I Contribute Bug and Feature Patches?](#FeaturePatches)
 * [How Can I Contribute New Functional Components?](#Components)
 * [What Are Our Design Principles?](#Design)
