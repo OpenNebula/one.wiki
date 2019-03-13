@@ -11,9 +11,5 @@ When we create the short-term roadmap and plan the features for the next release
 ### How Do We Receive Feedback from the Community?
 You may use the [GitHub OpenNebula/one](https://github.com/OpenNebula/one) to file a bug report or an enhancement request. The issue will be used to track the discussions about the new feature. We try to contact you as soon as possible to have more information and to give you a first feedback about your request. Your Issue Request will be pending until it is decided either that it is not in the scope of the project and closed, or it is interesting for the OpenNebula community and will be added as a Backlog item or a Feature. Please consider that this can take some time, and it is usually not done until the next release cycle at the earliest.
 
-At the beginning of each release cycle we organize an IRC meeting or start a [forum thread](http://forum.opennebula.org/) to discuss the requests for new features and for extending existing features. This valuable input to the planning meeting is used to create the short-term roadmap with the features that will be part of the release cycle. The final roadmap is described in a blog post after the planning meeting.
-
-We will be also happy to discuss any ideas for next releases in the forum.
-
 ### What is the Roadmap for the Next Release?
 A detailed list of planed features for the upcoming release of OpenNebula is available in the [GitHub OpenNebula/One issues page](https://github.com/OpenNebula/one/issues).
