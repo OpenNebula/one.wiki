@@ -48,4 +48,6 @@ The OpenNebula technology is the result of many years of research and developmen
 ### Important Notice about Licensing
 OpenNebula is **fully open-source software distributed and licensed for use under the terms of the Apache License**, [Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). You need to [sign your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before we can contribute it to OpenNebula.
 
+**Pull Requests with commits that do not contain a signed-off by the author won't be accepted**
+
 [Top](#top)
