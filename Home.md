@@ -1,6 +1,6 @@
 The contribution and feedback from our **User Community** is fundamental to the OpenNebula project. There are several ways that you can get involved and contribute to the open-source project - from giving advice and technical support to other users, to developing components and tools around the OpenNebula core, so check it out and get started!
-
-**A. Use OpenNebula**
+ 
+** A. Use OpenNebula**
 
 By using the [last stable release of the technology](https://opennebula.org/use/), following its [design, installation and operation guides](http://docs.opennebula.org), and being active within the discussions in the [Community Forum](http://forum.opennebula.org) or [IRC](https://github.com/OpenNebula/one/wiki/IRC/) to ask questions, provide suggestions or criticism, or answer other user questions, you **become part of the growing OpenNebula community**. 
 
