@@ -92,6 +92,6 @@ Add-ons do not necessarily have to end as part of the OpenNebula distribution. N
 * Its features are highly demanded by the community
 * It has been developed to be thoroughly tested with the [quality assurance](./Quality-Assurance) processes of the project
 * The developers allocate resources for the maintenance and support of the new component to ensure long term stability to its development
-* The developers must "[sign off](./Quality-Assurance)" their work.
+* The developers must "[sign off](./Sign-Your-Work)" their work.
 
 [Top](#Top)
