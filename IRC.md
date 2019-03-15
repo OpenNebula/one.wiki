@@ -1,17 +1,14 @@
-These sessions are held from time to time and announced beforehand in the mailing list and other social tools. The channel #opennebula from irc.freenode.net is always open to talk or ask questions about the project.
+Developers from the OpenNebula team usually hang out in the #opennebula channel from irc.freenode.net. This channel is always open to talk or ask questions about the project.
 
-In these sessions the OpenNebula developers will be available for questions in the #opennebula IRC channel on irc.freenode.net. The developers will answer questions about the new features or development and configuration issues that cannot be found in the [Developers' Forum](https://forum.opennebula.org/).
+We'll do our best to answer questions about new features or development and configuration issues that cannot be found in the [Developers' Forum](https://forum.opennebula.org/). However, the Forum is the preferred medium to solve configuration and operation issues.
 
 ## IRC Rules
 
 Follow these rules to ask questions:
 
-* Join #opennebula-questions
-* Type your question and a moderator will register it.
-* You will be able to see a list of pending questions in a pastebin link in the channel’s topic.
-* Wait for your question to be active in the main #opennebula channel.
-* If you have any question regarding this Q&A session feel free to ask in #opennebula-questions
+* Register your nick in [Freenode](https://www.wikihow.com/Register-a-Nickname-on-Freenode). Channel is moderated.
+* Join #opennebula in irc.freenode.net.
+* Questions about OpenNebula usage, issues with the software or the OpenNebula roadmap are welcome.
+* Please be specific. Reporting a problem needs as much context as possible.
 
 Thanks for joining us!
-
-**Warning**: The meeting in #opennebula will be logged and published publicly.
