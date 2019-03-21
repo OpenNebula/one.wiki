@@ -44,8 +44,8 @@ This section outlines the general policy that guides the Project to decide on th
 ### Certified Linux Distributions
 OpenNebula is supported in distributions widely adopted in production environments and in popular community distributions in the available versions at the time of the release of the update:
 
-* **RedHat Enterprise Linux**: Last service packs of the two major releases
-* **Ubuntu**: LTS release and last Ubuntu Server release
+* **RedHat Enterprise Linux**: Latest service packs of the two major releases
+* **Ubuntu**: Latest LTS release and Ubuntu Server release
 * **CentOS**: Corresponding version of the Redhat supported versions if available
 * **Debian**: Latest stable release
 
