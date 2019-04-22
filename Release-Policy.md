@@ -15,7 +15,7 @@ Incremental releases can be **maintenance public** or **hotfix private** release
 * **Maintenance public** – Incremental update between minor/major releases to fix multiple outstanding issues. Both code and packages are publicly available.
 
 
-![ReleaseCycle](https://github.com/OpenNebula/one.wiki.git/ONE_Release_Cycle.png "")
+![ReleaseCycle](https://github.com/OpenNebula/one/wiki/ONE_Release_Cycle.png "")
 
 The OpenNebula project plans to release approximately:
 * A new **upgrade** (major) version of OpenNebula approximately every 3-5 years. 
