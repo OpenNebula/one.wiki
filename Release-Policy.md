@@ -10,7 +10,9 @@ OpenNebula follows a rapid release cycle to improve user satisfaction by rapidly
 * Each **update** or **minor release** of ONE is denoted by a major and a minor number, i.e.: ONE 5.8. A new minor release typically signifies enhancements, optimizations and bug fixes that may involve small changes in the core and data base and so allow a seamless update process for production environments following a pre-defined migration path.
 * Each **incremental release** of ONE is denoted by a major, a minor and an incremental number, i.e.: ONE 5.8.1. A new incremental release typically only includes bug fixes and minor enhancements.
 
-<img src="https://github.com/OpenNebula/one/wiki/ONE_Release_Cycle.png" width="400">
+<p align="center">
+<img src="https://github.com/OpenNebula/one/wiki/ONE_Release_Cycle.png" width="550">
+</p>
 
 Incremental releases can be **maintenance public** or **hotfix private** releases.
 * **Hotfix private** – Incremental update to fix specific issues. Although all code in OpenNebula is fully open, packages from hotfix incremental versions are not publicly released, and are only available for users with an active commercial subscription.
