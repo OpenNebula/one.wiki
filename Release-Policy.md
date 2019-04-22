@@ -14,6 +14,7 @@ Incremental releases can be **maintenance public** or **hotfix private** release
 * **Hotfix private** – Incremental update to fix specific issues. Although all code in OpenNebula is fully open, packages from hotfix incremental versions are not publicly released, and are only available for users with an active commercial subscription.
 * **Maintenance public** – Incremental update between minor/major releases to fix multiple outstanding issues. Both code and packages are publicly available.
 
+
 ![ReleaseCycle](http://opennebula.org/wp-content/uploads/2013/12/opennebulareleases.png "")
 
 The OpenNebula project plans to release approximately:
