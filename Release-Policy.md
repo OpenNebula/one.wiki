@@ -22,7 +22,7 @@ The OpenNebula project plans to release approximately:
 * 1 **maintenance** (incremental) version for each minor version. There is at least one maintenance release between two consecutive minor releases. 
 * Several **hotfix** (incremental) versions for critical impact issues with a frequency of weeks for each minor version.
 
-<img src="https://github.com/OpenNebula/one/wiki/ONE_Dev_Cycle.png" width="400">
+<img src="https://github.com/OpenNebula/one/wiki/ONE_Dev_Cycle.png" width="550" align="center">
 
 After the release of a new update (minor release) and during three months, the Project asynchronously releases hotfixes with critical bug fixes for the previous update version to allow time to update to the latest version. This period is extended to six months when the new version is an upgrade (major version). 
 
