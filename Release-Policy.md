@@ -1,6 +1,6 @@
 ### Release Cycle Policy
 
-Updated on 22 April 2019
+Updated on 22 April 2019 (This is a draft of the new Release Policy)
 
 The OpenNebula project publishes this Release Cycle Policy in an effort to provide as much transparency as possible and may make exceptions as necessary.
 
