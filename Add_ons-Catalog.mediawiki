@@ -11,6 +11,12 @@ The Add-ons listed here have been created by developers from the OpenNebula comm
 ! Guides
 ! Description
 |-
+| Linstor
+| Storage Driver
+| [https://github.com/OpenNebula/addon-linstor_un GitHub]
+| [https://github.com/OpenNebula/addon-linstor_un/blob/master/README.md Doc]
+| Full-feature Linstor storage driver for OpenNebula
+|-
 | Pyone
 | Library
 | [https://github.com/OpenNebula/addon-pyone GitHub]
