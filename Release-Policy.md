@@ -1,7 +1,5 @@
 ### Release Cycle Policy
 
-Updated on 22 April 2019 (**This is a draft of the new Release Policy**)
-
 The OpenNebula project publishes this Release Cycle Policy in an effort to provide as much transparency as possible and may make exceptions as necessary.
 
 OpenNebula follows a rapid release cycle to improve user satisfaction by rapidly delivering features and innovations based on user requirements and feedback. In other words, giving customers what they want more quickly, in smaller increments, while additionally increasing technical quality.
