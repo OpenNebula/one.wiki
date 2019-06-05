@@ -8,7 +8,7 @@ By using the [last stable release of the technology](https://opennebula.org/use/
 * [Release Policy](https://github.com/OpenNebula/one/wiki/Release-Policy/)
 * [Product Roadmap](https://github.com/OpenNebula/one/wiki/Roadmap)
 * [QA & Testing](https://github.com/OpenNebula/one/wiki/Quality-Assurance)
-* [Documentation Archives](https://github.com/OpenNebula/one/wiki/Documentation-Archives/) 
+* [Documentation Archives](https://github.com/OpenNebula/one/wiki/Documentation) 
 
 **We look forward to your feedback** - [reporting code and documentation bugs, and making feature requests](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests) are critical parts of the project.
 
