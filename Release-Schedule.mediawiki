@@ -1,6 +1,6 @@
 The following table shows the release date of past and future versions of OpenNebula. You can download the software packets from our [http://downloads.opennebula.org/packages repository].
 
-[Release Policy](https://github.com/OpenNebula/one/wiki/Release-Policy/)
+You can also review the details of our [https://github.com/OpenNebula/one/wiki/Release-Policy/ Release Repository].
 
 {| class="wikitable"
 ! Version
