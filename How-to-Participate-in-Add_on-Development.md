@@ -51,7 +51,7 @@ Regarding Development, you can use GitHub issue tracking system and wiki to mana
 
 8. **Licensing** - OpenNebula requires contributions to be released under the Apache 2.0 license, and have licensing information in the header when uploaded to the github repository. This submission method makes all contributions immediately available to all community members under the Apache 2.0 license.
 
-9. **Add-on Catalog** - Once the previous requirements are completed, OpenNebula Systems will update the [Add-On Catalog]((./Add_ons-Catalog) with the new entry.
+9. **Add-on Catalog** - Once the previous requirements are completed, OpenNebula Systems will update the [Add-On Catalog](./Add_ons-Catalog) with the new entry.
 
 [Top](#Top)
 
