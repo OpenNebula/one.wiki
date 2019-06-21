@@ -2,7 +2,7 @@
 
 **A. Use OpenNebula**
 
-[Release Packages](http://opennebula.org/use)
+* [Release Packages](http://opennebula.org/use)
 * [Release Schedule](Release-Schedule)
 * [Release Policy](Release-Policy)
 * [Product Roadmap](Roadmap)
