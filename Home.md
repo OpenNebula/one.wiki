@@ -31,7 +31,7 @@ OpenNebula Add-ons are **extensions (tools, interfaces or drivers) contributed b
 
 **D. Spread our Word**
 
-You can [help spread the word about OpenNebula](https://opennebula.org/community/) and open source cloud computing.
+You can [help spread the word about OpenNebula](https://opennebula.org/engage/) and open source cloud computing.
 
 * [Become an OpenNebula Champion](https://github.com/OpenNebula/one/wiki/Champions-Program)
 * Participate in our [TechDays](https://opennebula.org/techdays/) and [Conferences](http://OpenNebulaConf.com)
