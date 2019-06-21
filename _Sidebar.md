@@ -1,4 +1,4 @@
-[Main OpenNebula Site](http://opennebula.org)
+[OpenNebula.org](http://opennebula.org)
 
 **A. Use OpenNebula**
 
