@@ -22,7 +22,7 @@
 
 **C. Create an Add-on**
 
-* [Add-ons Catalog](dd_ons-Catalog)
+* [Add-ons Catalog](Add_ons-Catalog)
 * [Contribute to Add-on](How-to-participate-in-Add_on-Development)
 
 **D. Spread our Word**
