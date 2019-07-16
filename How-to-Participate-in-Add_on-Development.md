@@ -26,7 +26,9 @@ Moreover we applaud the following design and development principles in the compo
 
 4. **Identify a Add-on Leader** - Add-ons leaders are responsible for coordinating the development of the add-ons and committing contributions from other developers.
 
-5. **Group Infrastructure Set-up** - A new repository Addon-Name will be created at the [OpenNebula project GitHub](https://github.com/OpenNebula). Leaders will be granted with commit access to the new repository. This new repository will have an Apache LICENSE file and a README file with the following sections:
+5. **Licensing** - OpenNebula requires contributions to be released under the Apache 2.0 license, and have licensing information in the header when uploaded to the github repository. This submission method makes all contributions immediately available to all community members under the Apache 2.0 license.
+
+6. **Group Infrastructure Set-up** - A new repository Addon-Name will be created at the [OpenNebula project GitHub](https://github.com/OpenNebula). Leaders will be granted with commit access to the new repository. This new repository will have an Apache LICENSE file and a README file with the following sections:
 
 * Description: What is the add-on about
 * Development: Identify how to contribute and how support and issues are supported
@@ -45,13 +47,10 @@ You can have a look to one of the existing [README](https://github.com/OpenNebul
 
 Regarding Development, you can use GitHub issue tracking system and wiki to manage the project.
 
-6. **Make the Add-on Public** - Once the leadership is identified and the Add-on infrastructure is ready, we will add the new Add-on to the Add-on Catalog.
+7. **Make the Add-on Public** - Once the leadership is identified and the Add-on infrastructure is ready, we will add the new Add-on to the [Add-On Catalog](./Add_ons-Catalog).
 
-7. **Announce the New Add-on** - To help you attract new developers and users, we will help you announce the creation of the new Add-on in our forum, social instruments, and blog. You can also use the OpenNebula logo in the promotion of the Add-on.
+8. **Announce the New Add-on** - To help you attract new developers and users, we will help you announce the creation of the new Add-on in our forum, social instruments, and blog. You can also use the OpenNebula logo in the promotion of the Add-on.
 
-8. **Licensing** - OpenNebula requires contributions to be released under the Apache 2.0 license, and have licensing information in the header when uploaded to the github repository. This submission method makes all contributions immediately available to all community members under the Apache 2.0 license.
-
-9. **Add-on Catalog** - Once the previous requirements are completed, OpenNebula Systems will update the [Add-On Catalog](./Add_ons-Catalog) with the new entry.
 
 [Top](#Top)
 
