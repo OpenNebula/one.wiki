@@ -15,7 +15,7 @@ The Add-ons listed here have been created by developers from the OpenNebula comm
 | Integration Plugin
 | [https://github.com/OpenNebula/addon-terraform GitHub]
 | [https://github.com/OpenNebula/addon-terraform/blob/master/README.md Doc]
-| OpenNebula provider for Terrafomr
+| OpenNebula provider for Terraform
 |-
 | Linstor
 | Storage Driver
