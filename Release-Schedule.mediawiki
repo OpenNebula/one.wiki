@@ -11,7 +11,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 5.9.80
 | October 15, 2019
 | [http://docs.opennebula.org/5.9/intro_release_notes/release_notes/index.html Release Notes]
-| Maintenance
+| Development
 |-
 | 5.8.5
 | September 25, 2019
