@@ -27,14 +27,6 @@ The project provides the following support to its Champions:
 * Promotion of your community events and presentations
 * Funding for all expenses incurred while representing the project
 
-### How the Project Supports its Champions?
-The project provides the following support to its Champions:
-* Participation in the exclusive Champions mailing list where you get the opportunity to provide feedback, ideas, and direction that will help grow OpenNebula
-* Discounts to OpenNebula Conferences and Events
-* Marketing and training material for your community events
-* Promotion of your community events and presentations
-* Funding for all expenses incurred while representing the project
-
 Champions are selected through a peer review process based on their (1) exemplary contributions to, and outstanding engagement with, the OpenNebula community, and their (2) geographic location.
 
 You can check our [project team page](https://opennebula.org/team/) to see the select group of OpenNebula Champions. 
