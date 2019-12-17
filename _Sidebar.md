@@ -29,4 +29,4 @@
 
 * [Champion Program](Champions-Program)
 * [TechDays](https://opennebula.org/techdays/)
-* [Annual Conference](http://OpenNebulaConf.com)
+* [OpenNebulaConf](http://OpenNebulaConf.com)
