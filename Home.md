@@ -1,8 +1,8 @@
-The contribution and feedback from our **User Community** is fundamental to the OpenNebula project. There are several ways that you can get involved and contribute to the open-source project - from giving advice and technical support to other users, to developing components and tools around the OpenNebula core, so check it out and get started!
+Contributions and feedback from our **User Community** are essential to maintain and expand the OpenNebula project. There are several ways in which you can get involved and contribute to this open source project—from giving advice and technical support to fellow users, to developing components and tools around the OpenNebula core, so check it out and get started!
  
 **A. Use OpenNebula**
 
-By using the [last stable release of the technology](https://opennebula.org/use/), following its [design, installation and operation guides](http://docs.opennebula.org), and being active within the discussions in the [Community Forum](http://forum.opennebula.org) or [IRC](https://github.com/OpenNebula/one/wiki/IRC/) to ask questions, provide feedback, suggestions or criticism, or answer other user questions, you **become part of the growing OpenNebula community**. 
+We appreciate when our users not only download the [latest stable release of the technology](https://opennebula.org/use/) and use the associated [design, installation and operation guides](http://docs.opennebula.org), but also when they take an active role in the discussions and conversations that take place at the [Community Forum](http://forum.opennebula.org) or via [IRC](https://github.com/OpenNebula/one/wiki/IRC/). By asking questions, by providing feedback, suggestions or criticism, or simply by answering other users' questions, you **become part of the ever-growing, global OpenNebula Community**. 
 
 * [Release Schedule and Packages](https://github.com/OpenNebula/one/wiki/Release-Schedule/)
 * [Release Policy](https://github.com/OpenNebula/one/wiki/Release-Policy/)
@@ -10,30 +10,30 @@ By using the [last stable release of the technology](https://opennebula.org/use/
 * [QA & Testing](https://github.com/OpenNebula/one/wiki/Quality-Assurance)
 * [Documentation Archives](https://github.com/OpenNebula/one/wiki/Documentation) 
 
-**We look forward to your feedback** - [reporting code and documentation bugs, and making feature requests](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests) are critical parts of the project.
+**We look forward to your feedback!** - [reporting code and documentation bugs, or submitting new feature requests](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests), are critical aspects of any open source project, and OpenNebula is no exception to the rule.
 
-You can check our [Vulnerability Management Process](https://github.com/OpenNebula/one/wiki/Vulnerability-Management-Process) to know how to privately report a vulnerability and the process that we follow to fix and communicate the security problem.
+You can check our [Vulnerability Management Process](https://github.com/OpenNebula/one/wiki/Vulnerability-Management-Process) to know how to report a vulnerability privately to the OpenNebula developers and the process that we follow to 1) fix it, and 2) to communicate security issues to our users.
 
 **B. Code OpenNebula**
 
-We use [GitHub](https://github.com/OpenNebula/one/issues) for coordinating the software development. If you haven’t already, create a GitHub account and subscribe to the [Community Forum](http://forum.opennebula.org). You can help with the development of the technology by:
+We use [GitHub](https://github.com/OpenNebula/one/issues) for coordinating the software development. If you haven’t done it yet, you can always create a GitHub account and subscribe to the [Community Forum](http://forum.opennebula.org). There are several ways in which you can help with the development of OpenNebula:
 
-* [Providing patches for bugfixes, minor enhancements, and new features](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-Development)
-* [Using and testing the development version of the software](https://github.com/OpenNebula/one)
+* [Providing minor enhancements, new features, and patches for bugfixes](https://github.com/OpenNebula/one/wiki/How-to-Contribute-to-Development)
+* [Testing and reviewing the development version of the software](https://github.com/OpenNebula/one)
 * [Reviewing the software documentation](https://github.com/OpenNebula/docs/tree/master/source)
-* [Helping us translate our web-based user interfaces](https://www.transifex.com/opennebula/one/)
+* [Helping us translate Sunstone, our graphical user interface](https://www.transifex.com/opennebula/one/)
 
-OpenNebula is **fully open-source software distributed and licensed for use under the terms of the Apache License**, [Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). You need to [sign your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before we can contribute it to OpenNebula.
+OpenNebula is **fully open-source software distributed and licensed for use under the terms of the Apache License**, [Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). You need to [sign your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before we can incorporate it into OpenNebula.
 
 **C. Create an Add-on**
 
-OpenNebula Add-ons are **extensions (tools, interfaces or drivers) contributed by the community that broaden the capabilities and platform technologies and services with which OpenNebula can interface**, from support for new hypervisors, monitoring tools, authentication services, networking devices or storage subsystems to access to cloud commercial offerings for cloud bursting.
+OpenNebula Add-ons are **third-party, community extensions (tools, interfaces or drivers) that broaden the capabilities and platform technologies and services with which OpenNebula can interact** (e.g. support for new hypervisors, monitoring tools, authentication services, networking devices or storage subsystems to access cloud commercial offerings for cloud bursting, etc.).
 * [Add-ons Catalog](https://github.com/OpenNebula/one/wiki/Add_ons-Catalog)
-* [Lead and Contribute to Add-ons](https://github.com/OpenNebula/one/wiki/How-to-participate-in-Add_on-Development)
+* [Contribute to Add-ons](https://github.com/OpenNebula/one/wiki/How-to-participate-in-Add_on-Development)
 
-**D. Spread our Word**
+**D. Spread the word**
 
 You can [help spread the word about OpenNebula](https://opennebula.org/engage/) and open source cloud computing.
 
-* [Become an OpenNebula Champion](https://github.com/OpenNebula/one/wiki/Champions-Program)
+* [Become an OpenNebula Champion](https://github.com/OpenNebula/one/wiki/Champion-Program)
 * Participate in our [TechDays](https://opennebula.org/techdays/) and [Conferences](http://OpenNebulaConf.com)
