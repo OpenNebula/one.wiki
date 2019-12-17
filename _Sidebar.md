@@ -27,6 +27,6 @@
 
 **D. Spread our Word**
 
-* [Champions](Champions-Program)
+* [Champion Program](Champions-Program)
 * [TechDays](https://opennebula.org/techdays/)
-* [Conferences](http://OpenNebulaConf.com)
+* [Annual Conference](http://OpenNebulaConf.com)
