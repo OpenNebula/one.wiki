@@ -20,6 +20,8 @@ After an internal analysis, a bug issue will be set to one of the following stat
 * **Planned**: (Accepted with a specific milestone)
 * **Closed**: the issue is fixed, could not be reproduced (worksforme) or duplicates another one
 
+You can check our [Vulnerability Management Process](https://github.com/OpenNebula/one/wiki/Vulnerability-Management-Process) to know how to **report a vulnerability privately** to the OpenNebula developers and the process that we follow to 1) fix it, and 2) to communicate security issues to our users.
+
 [Top](#Top)
 
 <a name="FeatureRequest"></a>
