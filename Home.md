@@ -12,7 +12,7 @@ We appreciate when our users not only download the [latest stable release of the
 
 **We look forward to your feedback!** - [reporting code and documentation bugs, or submitting new feature requests](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests) are all critical aspects of any open source project, and OpenNebula is no exception to the rule.
 
-You can check our [Vulnerability Management Process](https://github.com/OpenNebula/one/wiki/Vulnerability-Management-Process) to know how to **report a vulnerability privately** to the OpenNebula developers and the process that we follow to 1) fix it, and 2) to communicate security issues to our users.
+You can check our [Vulnerability Management Process](https://github.com/OpenNebula/one/wiki/Vulnerability-Management-Process) to know how to **report a vulnerability privately** to the OpenNebula developers and the process that we follow to 1) fix it, and 2) communicate security issues to our users.
 
 **B. Code OpenNebula**
 
