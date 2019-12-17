@@ -1,4 +1,4 @@
-Contributions and feedback from our **User Community** are essential to maintain and expand the OpenNebula project. There are several ways in which you can get involved and contribute to this open source project—from giving advice and technical support to fellow users, to developing components and tools around the OpenNebula core, so check it out and get started!
+Contributions and feedback from our **User Community** are essential to maintain and expand OpenNebula. There are several ways in which you can get involved and contribute to this open source project—from giving advice and technical support to fellow users, to developing components and tools around the OpenNebula core—so check it out and get started!
  
 **A. Use OpenNebula**
 
