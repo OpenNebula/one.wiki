@@ -16,7 +16,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 5.10.0
 | November 26, 2019
 | [http://docs.opennebula.org/5.10/intro_release_notes/release_notes/index.html Release Notes]
-| Upgrade
+| Minor
 |-
 | 5.9.90
 | November 11, 2019
@@ -56,7 +56,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 5.8.0
 | February 26, 2019
 | [http://docs.opennebula.org/5.8/intro_release_notes/release_notes/index.html Release Notes]
-| Upgrade
+| Minor
 |-
 | 5.7.85
 | February 6,2019
@@ -81,7 +81,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 5.6.0
 | July 16, 2018
 | [http://docs.opennebula.org/5.6/intro_release_notes/release_notes/index.html Release Notes]
-| Upgrade
+| Minor
 |-
 | 5.5.90
 | June 28, 2018
@@ -171,7 +171,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 5.4.0
 | July 20, 2017
 | [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
-| Upgrade
+| Minor
 |-
 | 5.3.90
 | July 10, 2017
@@ -196,7 +196,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 5.2.0
 | October 18, 2016
 | [http://docs.opennebula.org/5.2/intro_release_notes/release_notes/index.html Release Notes]
-| Upgrade
+| Minor
 |-
 | 5.1.80
 | September 16, 2016
@@ -216,7 +216,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 5.0.0
 | June 15, 2016
 | [http://docs.opennebula.org/5.0/intro_release_notes/release_notes/index.html Release Notes]
-| Upgrade
+| Major
 |-
 | 4.90.0
 | May 18, 2016
@@ -231,7 +231,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 4.14.0
 | September 28, 2015
 | [http://docs.opennebula.org/4.14/release_notes/ Release Notes]
-| Update
+| Minor
 |-
 | 4.13.85
 | September 9, 2015
@@ -251,7 +251,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 4.12
 | March 11, 2015
 | [http://docs.opennebula.org/4.12/release_notes/ Release Notes]
-| Update
+| Minor
 |-
 | 4.11.80
 | March 2, 2015
@@ -271,7 +271,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 4.10.0
 | November 3, 2014
 | [http://docs.opennebula.org/4.10/release_notes/ Release Notes]
-| Update
+| Minor
 |-
 | 4.9.80
 | October 15, 2014
@@ -281,7 +281,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 4.8.0
 | August 12, 2014
 | [http://docs.opennebula.org/4.8/release_notes/ Release Notes]
-| Update
+| Minor
 |-
 | 4.7.80
 | July 21, 2014
@@ -301,7 +301,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 4.6.0
 | April 29, 2014
 | [http://docs.opennebula.org/4.6/release_notes/ Release Notes]
-| Update
+| Minor
 |-
 | 4.6 RC
 | April 11, 2014
@@ -321,7 +321,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 4.4.0
 | December 3, 2013
 | [http://docs.opennebula.org/4.4/release_notes44/index.html Release Notes]
-| Update
+| Minor
 |-
 | 4.3.90
 | November 22, 2013
@@ -346,7 +346,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 4.2
 | July 26, 2013
 | [http://opennebula.org/software:rnotes:rn-rel4.2 Release Notes]
-| Update
+| Minor
 |-
 | 4.2 Beta
 | July 19, 2013
@@ -366,7 +366,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 4.0
 | May 8, 2013
 | [http://opennebula.org/software:rnotes:rn-rel4.0 Release Notes]
-| Upgrade
+| Major
 |-
 | 4.0 RC
 | April 18, 2013
@@ -396,7 +396,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 3.8
 | October 22, 2012
 | [http://opennebula.org/software:rnotes:rn-rel3.8 Release Notes]
-| Update
+| Minor
 |-
 | 3.8 Beta
 | October 9, 2012
@@ -421,7 +421,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 3.6
 | July 10, 2012
 | [http://opennebula.org/software:rnotes:rn-rel3.6 Release Notes]
-| Update
+| Minor
 |-
 | 3.6 Beta
 | June 25, 2012
@@ -451,7 +451,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 3.4
 | April 11, 2012
 | [http://opennebula.org/software:rnotes:rn-rel3.4 Release Notes]
-| Update
+| Minor
 |-
 | 3.4 Beta
 | March 30, 2012
@@ -476,7 +476,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 3.2
 | January 17, 2012
 | [http://opennebula.org/software:rnotes:rn-rel3.2 Release Notes]
-| Update
+| Minor
 |-
 | 3.2 RC
 | December 23, 2011
@@ -496,7 +496,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 3.0 
 | October 3, 2011
 | [http://opennebula.org/software:rnotes:rn-rel3.0 Release Notes]
-| Upgrade
+| Major
 |-
 | 3.0 RC1
 | September 23, 2011
@@ -521,7 +521,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 2.2
 | March 29, 2011
 | [http://opennebula.org/software:rnotes:rn-rel2.2.0 Release Notes]
-| Update
+| Minor
 |-
 | 2.2 RC1
 | March 20, 2011
@@ -541,7 +541,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 2.0
 | October 25, 2010
 | [http://opennebula.org/software:rnotes:rn-rel2.0 Release Notes]
-| Upgrade
+| Major
 |-
 | 2.0 RC1
 | September 23, 2010
@@ -556,7 +556,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 1.4
 | December 16, 2009
 | [http://opennebula.org/software:rnotes:rn-rel1.4 Release Notes]
-| Update
+| Minor
 |-
 | 1.4 RC
 | November 18, 2009
@@ -581,7 +581,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 1.2
 | February 6, 2009
 | [http://opennebula.org/software:rnotes:rn-rel1.2 Release Notes]
-| Update
+| Minor
 |-
 | 1.2 Beta 2
 | January 12, 2009
@@ -596,7 +596,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 1.0
 | July 24, 2008
 | [http://opennebula.org/software:rnotes:rn-rel1.0 Release Notes]
-| Upgrade
+| Major
 |-
 | TP 2
 | June 17, 2008
