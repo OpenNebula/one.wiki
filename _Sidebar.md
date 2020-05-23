@@ -1,15 +1,15 @@
-[OpenNebula.org](http://opennebula.org)
+[OpenNebula.io](https://opennebula.io)
 
 **A. Use OpenNebula**
 
-* [Release Packages](http://opennebula.org/use)
+* [Release Packages](https://opennebula.io/use)
 * [Release Schedule](Release-Schedule)
 * [Release Policy](Release-Policy)
 * [Product Roadmap](Roadmap)
 * [QA & Testing](Quality-Assurance)
-* [Documentation](http://docs.opennebula.org)
+* [Documentation](http://docs.opennebula.io)
 * [Documentation Archives](Documentation)
-* [Forum](http://forum.opennebula.org)
+* [Forum](https://forum.opennebula.io)
 * [Report Bugs](How-to-Report-Bugs-and-Make-Feature-Requests)
 
 **B. Code OpenNebula**
@@ -27,6 +27,6 @@
 
 **D. Spread our Word**
 
-* [Champion Program](Champions-Program)
-* [TechDays](https://opennebula.org/techdays/)
-* [OpenNebulaConf](http://OpenNebulaConf.com)
+* [Champion Program](Champion-Program)
+* [TechDays & Webinars](https://opennebula.io/engage/#webinars)
+* [OpenNebulaConf](https://OpenNebulaConf.com)
