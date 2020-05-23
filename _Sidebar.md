@@ -14,9 +14,9 @@
 
 **B. Code OpenNebula**
 
+* [How to Contribute](How-to-Contribute-to-Development)
 * [Software Repo](https://github.com/OpenNebula/one/issues)
 * [Documentation Repo](https://github.com/OpenNebula/docs/tree/master/source)
-* [Contribute](How-to-Contribute-to-Development)
 * [Localization](https://www.transifex.com/opennebula/one/)
 * [Sign your Work](Sign-your-Work)
 
