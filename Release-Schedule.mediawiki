@@ -1,4 +1,4 @@
-The following table shows the release date of past and future versions of OpenNebula. You can download the software packets from our [http://downloads.opennebula.org/packages repository].
+The following table shows the release date of past and future versions of OpenNebula. You can download the software packets from our [https://downloads.opennebula.io/packages repository].
 
 You can also review the details of our [https://github.com/OpenNebula/one/wiki/Release-Policy/ Release Repository].
 
@@ -10,607 +10,607 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 |-
 | 5.11.85
 | May 20, 2020
-| [http://docs.opennebula.org/5.11/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.11/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Development
 |-
 | 5.11.80
 | May 7, 2020
-| [http://docs.opennebula.org/5.11/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.11/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Development
 |-
 | 5.10.5
 | May 6, 2020
-| [http://docs.opennebula.org/5.10/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.10/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.10.4
 | April 7, 2020
-| [http://docs.opennebula.org/5.10/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.10/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.10.3
 | March 9, 2020
-| [http://docs.opennebula.org/5.10/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.10/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.10.2
 | February 12, 2020
-| [http://docs.opennebula.org/5.10/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.10/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.10.1
 | December 11, 2019
-| [http://docs.opennebula.org/5.10/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.10/intro_release_notes/release_notes/index.html Release Notes]
 | Maintenance
 |-
 | 5.10.0
 | November 26, 2019
-| [http://docs.opennebula.org/5.10/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.10/intro_release_notes/release_notes/index.html Release Notes]
 | Minor
 |-
 | 5.9.90
 | November 11, 2019
-| [http://docs.opennebula.org/5.9/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.9/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
 | 5.9.80
 | October 15, 2019
-| [http://docs.opennebula.org/5.9/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.9/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
 | 5.8.5
 | September 25, 2019
-| [http://docs.opennebula.org/5.8/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.8/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Maintenance
 |-
 | 5.8.4
 | July 23, 2019
-| [http://docs.opennebula.org/5.8/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.8/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.8.3
 | June 19, 2019
-| [http://docs.opennebula.org/5.8/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.8/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.8.2
 | May 14, 2019
-| [http://docs.opennebula.org/5.8/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.8/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.8.1
 | April 8, 2019
-| [http://docs.opennebula.org/5.8/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.8/intro_release_notes/release_notes/index.html Release Notes]
 | Maintenance
 |-
 | 5.8.0
 | February 26, 2019
-| [http://docs.opennebula.org/5.8/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.8/intro_release_notes/release_notes/index.html Release Notes]
 | Minor
 |-
 | 5.7.85
 | February 6,2019
-| [http://docs.opennebula.org/5.7/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.7/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
 | 5.7.80
 | January 16, 2019
-| [http://docs.opennebula.org/5.7/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.7/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
 | 5.6.2
 | October 11, 2018
-| [http://docs.opennebula.org/5.6/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.6/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.6.1
 | September 20, 2018
-| [http://docs.opennebula.org/5.6/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.6/intro_release_notes/release_notes/index.html Release Notes]
 | Maintenance
 |-
 | 5.6.0
 | July 16, 2018
-| [http://docs.opennebula.org/5.6/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.6/intro_release_notes/release_notes/index.html Release Notes]
 | Minor
 |-
 | 5.5.90
 | June 28, 2018
-| [http://docs.opennebula.org/5.5/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.5/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Development
 |-
 | 5.4.15
 | June 19, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.14
 | June 13, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.13
 | June 7, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Maintenance
 |-
 | 5.5.80
 | June 6, 2018
-| [http://docs.opennebula.org/5.5/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.5/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Development
 |-
 | 5.4.12
 | April 25, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.11
 | April 18, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.10
 | April 4, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.9
 | March 7, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.8
 | February 26, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.7
 | February 15, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.6
 | January 26, 2018
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Maintenance
 |-
 | 5.4.5
 | December 12, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.4
 | December 4, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.3
 | November 6, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.2
 | October 10, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes_hotfix/index.html Release Notes]
 | Hotfix
 |-
 | 5.4.1
 | September 19, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Maintenance
 |-
 | 5.4.0
 | July 20, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Minor
 |-
 | 5.3.90
 | July 10, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
 | 5.3.85
 | June 27, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
 | 5.3.80
 | June 6, 2017
-| [http://docs.opennebula.org/5.4/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.4/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
 | 5.2.1
 | January 9, 2017
-| [http://docs.opennebula.org/5.2/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.2/intro_release_notes/release_notes/index.html Release Notes]
 | Maintenance
 |-
 | 5.2.0
 | October 18, 2016
-| [http://docs.opennebula.org/5.2/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.2/intro_release_notes/release_notes/index.html Release Notes]
 | Minor
 |-
 | 5.1.80
 | September 16, 2016
-| [http://docs.opennebula.org/5.2/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.2/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
 | 5.0.2
 | July 22, 2016
-| [http://docs.opennebula.org/5.0/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.0/intro_release_notes/release_notes/index.html Release Notes]
 | Maintenance
 |-
 | 5.0.1
 | June 27, 2016
-| [http://docs.opennebula.org/5.0/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.0/intro_release_notes/release_notes/index.html Release Notes]
 | Maintenance
 |-
 | 5.0.0
 | June 15, 2016
-| [http://docs.opennebula.org/5.0/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.0/intro_release_notes/release_notes/index.html Release Notes]
 | Major
 |-
 | 4.90.0
 | May 18, 2016
-| [http://docs.opennebula.org/5.0/intro_release_notes/release_notes/index.html Release Notes]
+| [http://docs.opennebula.io/5.0/intro_release_notes/release_notes/index.html Release Notes]
 | Development
 |-
 | 4.14.2
 | November 25, 2015
-| [http://docs.opennebula.org/4.14/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.14/release_notes/ Release Notes]
 | Maintenance
 |-
 | 4.14.0
 | September 28, 2015
-| [http://docs.opennebula.org/4.14/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.14/release_notes/ Release Notes]
 | Minor
 |-
 | 4.13.85
 | September 9, 2015
-| [http://docs.opennebula.org/4.14/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.14/release_notes/ Release Notes]
 | Development
 |-
 | 4.13.80
 | July 29, 2015
-| [http://docs.opennebula.org/4.14/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.14/release_notes/ Release Notes]
 | Development
 |-
 | 4.12.1
 | April 8, 2015
-| [http://docs.opennebula.org/4.12/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.12/release_notes/ Release Notes]
 | Maintenance
 |-
 | 4.12
 | March 11, 2015
-| [http://docs.opennebula.org/4.12/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.12/release_notes/ Release Notes]
 | Minor
 |-
 | 4.11.80
 | March 2, 2015
-| [http://docs.opennebula.org/4.12/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.12/release_notes/ Release Notes]
 | Development
 |-
 | 4.10.2
 | January 16, 2015
-| [http://docs.opennebula.org/4.10/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.10/release_notes/ Release Notes]
 | Maintenance
 |-
 | 4.10.1
 | November 20, 2014
-| [http://docs.opennebula.org/4.10/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.10/release_notes/ Release Notes]
 | Maintenance
 |-
 | 4.10.0
 | November 3, 2014
-| [http://docs.opennebula.org/4.10/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.10/release_notes/ Release Notes]
 | Minor
 |-
 | 4.9.80
 | October 15, 2014
-| [http://docs.opennebula.org/4.10/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.10/release_notes/ Release Notes]
 | Development
 |-
 | 4.8.0
 | August 12, 2014
-| [http://docs.opennebula.org/4.8/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.8/release_notes/ Release Notes]
 | Minor
 |-
 | 4.7.80
 | July 21, 2014
-| [http://docs.opennebula.org/4.8/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.8/release_notes/ Release Notes]
 | Development
 |-
 | 4.6.2
 | June 12, 2014
-| [http://docs.opennebula.org/4.6/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.6/release_notes/ Release Notes]
 | Maintenance
 |-
 | 4.6.1
 | May 21, 2014
-| [http://docs.opennebula.org/4.6/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.6/release_notes/ Release Notes]
 | Maintenance
 |-
 | 4.6.0
 | April 29, 2014
-| [http://docs.opennebula.org/4.6/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.6/release_notes/ Release Notes]
 | Minor
 |-
 | 4.6 RC
 | April 11, 2014
-| [http://docs.opennebula.org/4.6/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.6/release_notes/ Release Notes]
 | Development
 |-
 | 4.6 Beta
 | March 17, 2014
-| [http://docs.opennebula.org/4.6/release_notes/ Release Notes]
+| [http://docs.opennebula.io/4.6/release_notes/ Release Notes]
 | Development
 |-
 | 4.4.1
 | February 4, 2014
-| [http://docs.opennebula.org/4.4/release_notes44/index.html Release Notes]
+| [http://docs.opennebula.io/4.4/release_notes44/index.html Release Notes]
 | Maintenance
 |-
 | 4.4.0
 | December 3, 2013
-| [http://docs.opennebula.org/4.4/release_notes44/index.html Release Notes]
+| [http://docs.opennebula.io/4.4/release_notes44/index.html Release Notes]
 | Minor
 |-
 | 4.3.90
 | November 22, 2013
-| [https://archives.opennebula.org/software:rnotes:rn-rel4.4rc Incremental Release Notes]
+| [https://archives.opennebula.io/software:rnotes:rn-rel4.4rc Incremental Release Notes]
 | Development
 |-
 | 4.3.85
 | November 18, 2013
-| [https://archives.opennebula.org/software:rnotes:rn-rel4.4beta2 Incremental Release Notes]
+| [https://archives.opennebula.io/software:rnotes:rn-rel4.4beta2 Incremental Release Notes]
 | Development
 |-
 | 4.3.80
 | November 7, 2013
-| [https://archives.opennebula.org/software:rnotes:rn-rel4.4beta Release Notes]
+| [https://archives.opennebula.io/software:rnotes:rn-rel4.4beta Release Notes]
 | Development
 |-
 | 3 SP2 (3.8.5)
 | October 25, 2013
-| [http://opennebula.org/software:rnotes:rn-rel3.8.5 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.8.5 Incremental Release Notes]
 | Maintenance
 |-
 | 4.2
 | July 26, 2013
-| [http://opennebula.org/software:rnotes:rn-rel4.2 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel4.2 Release Notes]
 | Minor
 |-
 | 4.2 Beta
 | July 19, 2013
-| [http://opennebula.org/software:rnotes:rn-rel4.2beta Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel4.2beta Release Notes]
 | Development
 |-
 | 3 SP1 (3.8.4)
 | June 18, 2013
-| [http://opennebula.org/software:rnotes:rn-rel3.8.4 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.8.4 Incremental Release Notes]
 | Maintenance
 |-
 | 4.0.1
 | May 20, 2013
-| [http://opennebula.org/software:rnotes:rn-rel4.0.1 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel4.0.1 Release Notes]
 | Maintenance
 |-
 | 4.0
 | May 8, 2013
-| [http://opennebula.org/software:rnotes:rn-rel4.0 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel4.0 Release Notes]
 | Major
 |-
 | 4.0 RC
 | April 18, 2013
-| [http://opennebula.org/software:rnotes:rn-rel4.0rc Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel4.0rc Incremental Release Notes]
 | Development
 |-
 | 4.0 Beta
 | March 26, 2013
-| [http://opennebula.org/software:rnotes:rn-rel4.0beta Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel4.0beta Release Notes]
 | Development
 |-
 | 3.8.3
 | January 11, 2013
-| [http://opennebula.org/software:rnotes:rn-rel3.8.3 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.8.3 Incremental Release Notes]
 | Maintenance
 |-
 | 3.8.2
 | November 8, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.8.2 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.8.2 Incremental Release Notes]
 | Maintenance(*)
 |-
 | 3.8.1
 | October 26, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.8.1 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.8.1 Incremental Release Notes]
 | Maintenance
 |-
 | 3.8
 | October 22, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.8 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.8 Release Notes]
 | Minor
 |-
 | 3.8 Beta
 | October 9, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.8beta Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.8beta Release Notes]
 | Development
 |-
 | 3.6.3
 | September 30, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.6.3 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.6.3 Incremental Release Notes]
 | Maintenance(*)
 |-
 | 3.6.2
 | August 30, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.6.2 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.6.2 Incremental Release Notes]
 | Maintenance(*)
 |-
 | 3.6.1
 | August 3, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.6.1 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.6.1 Incremental Release Notes]
 | Maintenance(*)
 |-
 | 3.6
 | July 10, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.6 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.6 Release Notes]
 | Minor
 |-
 | 3.6 Beta
 | June 25, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.6beta Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.6beta Release Notes]
 | Development
 |-
 | 3.4.4
 | July 13, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.4.4 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.4.4 Incremental Release Notes]
 | Maintenance(*)
 |-
 | 3.4.3
 | June 11, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.4.3 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.4.3 Incremental Release Notes]
 | Maintenance(*)
 |-
 | 3.4.2
 | May 7, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.4.2 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.4.2 Incremental Release Notes]
 | Maintenance(*)
 |-
 | 3.4.1
 | May 3, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.4.1 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.4.1 Incremental Release Notes]
 | Maintenance
 |-
 | 3.4
 | April 11, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.4 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.4 Release Notes]
 | Minor
 |-
 | 3.4 Beta
 | March 30, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.4beta Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.4beta Release Notes]
 | Development
 |-
 | 3.4 - S0
 | February 21, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.4s0 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.4s0 Release Notes]
 | Development
 |-
 | 3.2.2
 | April 12, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.2.2 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.2.2 Incremental Release Notes]
 | Maintenance(*)
 |-
 | 3.2.1
 | January 30, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.2.1 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.2.1 Incremental Release Notes]
 | Maintenance
 |-
 | 3.2
 | January 17, 2012
-| [http://opennebula.org/software:rnotes:rn-rel3.2 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.2 Release Notes]
 | Minor
 |-
 | 3.2 RC
 | December 23, 2011
-| [http://opennebula.org/software:rnotes:rn-rel3.2rc1 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.2rc1 Release Notes]
 | Development
 |-
 | 3.2 Beta
 | December 16, 2011
-| [http://opennebula.org/software:rnotes:rn-rel3.2beta Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.2beta Incremental Release Notes]
 | Development
 |-
 | 3.2 - S0 + S1
 | November 18, 2011
-| [http://opennebula.org/software:rnotes:rn-rel3.2s1 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.2s1 Release Notes]
 | Development
 |-
 | 3.0 
 | October 3, 2011
-| [http://opennebula.org/software:rnotes:rn-rel3.0 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.0 Release Notes]
 | Major
 |-
 | 3.0 RC1
 | September 23, 2011
-| [http://opennebula.org/software:rnotes:rn-rel3.0rc1 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.0rc1 Incremental Release Notes]
 | Development
 |-
 | 3.0 Beta2
 | September 8, 2011
-| [http://opennebula.org/software:rnotes:rn-rel3.0b2 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.0b2 Incremental Release Notes]
 | Development
 |-
 | 3.0 Beta
 | July 20, 2011
-| [http://opennebula.org/software:rnotes:rn-rel3.0b1 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel3.0b1 Release Notes]
 | Development
 |-
 | 2.2.1
 | June 9, 2011
-| [http://opennebula.org/software:rnotes:rn-rel2.2.1 Incremenetal Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel2.2.1 Incremenetal Release Notes]
 | Maintenence
 |-
 | 2.2
 | March 29, 2011
-| [http://opennebula.org/software:rnotes:rn-rel2.2.0 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel2.2.0 Release Notes]
 | Minor
 |-
 | 2.2 RC1
 | March 20, 2011
-| [http://opennebula.org/software:rnotes:rn-rel2.2rc1 Incremenetal Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel2.2rc1 Incremenetal Release Notes]
 | Development
 |-
 | 2.2 Beta
 | March 2, 2011
-| [http://opennebula.org/software:rnotes:rn-rel2.2b1 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel2.2b1 Release Notes]
 | Development
 |-
 | 2.0.1
 | December 3, 2010
-| [http://opennebula.org/software:rnotes:rn-rel2.0.1 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel2.0.1 Incremental Release Notes]
 | Maintenance
 |-
 | 2.0
 | October 25, 2010
-| [http://opennebula.org/software:rnotes:rn-rel2.0 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel2.0 Release Notes]
 | Major
 |-
 | 2.0 RC1
 | September 23, 2010
-| [http://opennebula.org/software:rnotes:rn-rel2.0rc1 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel2.0rc1 Release Notes]
 | Development
 |-
 | 2.0 Beta
 | July 17, 2010
-| [http://opennebula.org/software:rnotes:rn-rel2.0b1 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel2.0b1 Release Notes]
 | Development
 |-
 | 1.4
 | December 16, 2009
-| [http://opennebula.org/software:rnotes:rn-rel1.4 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel1.4 Release Notes]
 | Minor
 |-
 | 1.4 RC
 | November 18, 2009
-| [http://opennebula.org/software:rnotes:rn-rel1.4c Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel1.4c Release Notes]
 | Development
 |-
 | 1.4 Beta2
 | October 30, 2009
-| [http://opennebula.org/software:rnotes:rn-rel1.4b Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel1.4b Release Notes]
 | Development
 |-
 | 1.2.1
 | July 29, 2009
-| [http://opennebula.org/software:rnotes:rn-rel1.2.1 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel1.2.1 Incremental Release Notes]
 | Maintenance
 |-
 | 1.4 Beta
 | July 23, 2009
-| [http://opennebula.org/software:rnotes:rn-rel1.4b Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel1.4b Release Notes]
 | Development
 |-
 | 1.2
 | February 6, 2009
-| [http://opennebula.org/software:rnotes:rn-rel1.2 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel1.2 Release Notes]
 | Minor
 |-
 | 1.2 Beta 2
@@ -625,16 +625,16 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 |-
 | 1.0
 | July 24, 2008
-| [http://opennebula.org/software:rnotes:rn-rel1.0 Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel1.0 Release Notes]
 | Major
 |-
 | TP 2
 | June 17, 2008
-| [http://opennebula.org/software:rnotes:irntp2 Incremental Release Notes]
+| [http://opennebula.io/software:rnotes:irntp2 Incremental Release Notes]
 | Development 
 |-
 | TP 1
 | March 26, 2008
-| [http://opennebula.org/software:rnotes:rntp1 Release Notes]
+| [http://opennebula.io/software:rnotes:rntp1 Release Notes]
 | Development
 |}
