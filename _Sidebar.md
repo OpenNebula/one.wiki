@@ -27,6 +27,6 @@
 
 **D. Spread the Word**
 
-* [TechDays & Webinars](https://opennebula.io/engage/#webinars)
+* [Webinars & TechDays](https://opennebula.io/engage/#webinars)
 * [OpenNebulaConf](https://OpenNebulaConf.com)
 * [Champion Program](Champion-Program)
