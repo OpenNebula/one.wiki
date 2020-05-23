@@ -1,10 +1,10 @@
-OpenNebula uses the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0) (as found in the LICENSE file in the project’s [GitHub repo](https://github.com/OpenNebula/one)) to strike a balance between open contribution and allowing you to use the software however you would like to. The Apache 2.0 license is a permisive open source license that allows you to freely use, modify, distribute and sell your own products that include Apache 2.0 licensed software.
+OpenNebula uses the [Apache License version 2.0](http://www.apache.org/licenses/LICENSE-2.0) (as found in the LICENSE file in the project’s [GitHub repo](https://github.com/OpenNebula/one)) to strike a balance between open contribution and allowing you to use the software however you would like to. The Apache License version 2.0 is a permissive open source license that allows you to freely use, modify, distribute and sell your own products that include software under the Apache License version 2.0.
 
 Before we can merge your contribution into OpenNebula, you need to give us permission to do so. Since you're an author of a creative work (a piece of code, or some documentation), you automatically own the copyright for that work. OpenNebula can't legally use that contribution unless you give us permission to do so.
 
 The OpenNebula project uses a mechanism known as a **Developer Certificate of Origin (DCO)** to manage this process. The DCO is a legally binding statement that asserts that you are the creator of your contribution, and that you wish to allow OpenNebula to use your work.
 
-The text of the DCO is fairly simple (from developercertificate.org):
+The text of the DCO (developercertificate.org) is fairly simple:
 
 ```
 Developer Certificate of Origin
@@ -51,6 +51,6 @@ If you set your `user.name` and `user.email` as part of your git configuration, 
 
 **Pull Requests with commits that do not contain a signed-off by the author won't be accepted**
 
-**You have to use your real name** (i.e., pseudonyms or anonymous contributions cannot be made). This is because the DCO is a legally binding document, granting the OpenNebula project to use your work.
+**You have to use your real name** (i.e. pseudonyms or anonymous contributions cannot be made). This is because the DCO is a legally binding document, granting the OpenNebula project the right to use your work.
 
-If you have more questions about Developer Certificates of Origin, why they are required, what they mean, and how to configure your system to use them, get in touch with the OpenNebula community manager at community-manager@opennebula.org.
+If you have more questions about Developer Certificates of Origin, why they are required, what they mean, and how to configure your system to use them, get in touch with the OpenNebula's Open Source Community Manager at community-manager@opennebula.io
