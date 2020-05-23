@@ -6,7 +6,7 @@
 
 <a name="FeaturePatches"></a>
 ### How Can I Contribute Bug and Feature Patches?
-You can use the [GitHub Pull Request model](https://github.com/OpenNebula/one/pulls) to submit a bug or feature patch.
+You can use the [GitHub Pull Request model](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests) to submit a [bug patch](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests#ReportBug) or a [feature request](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests#FeatureRequest).
 
 * Fork it
 * Create a branch (`git checkout -b my_markup`)
@@ -14,13 +14,13 @@ You can use the [GitHub Pull Request model](https://github.com/OpenNebula/one/pu
 * Push to the branch (`git push origin my_markup`)
 * Create a Pull Request to this repository from your new branch
 
-It is understood that your patch addresses an **open issue** in GitHub. Update the issue with a full description of what you have done, describe your tests, and include a link to the Pull Request. When your patch is reviewed, it may be accepted “as-is” or you may be asked to make changes. Code commits (after review) will be implemented as named commits.
+It is understood that your patch addresses an [open issue in GitHub](https://github.com/OpenNebula/one/pulls). Update the issue with a full description of what you have done, describe your tests, and include a link to the Pull Request. When your patch is reviewed, it may be accepted “as-is” or you may be asked to make changes. Code commits (after review) will be implemented as named commits.
 
 [Top](#top)
 
 <a name="Components"></a>
 ### How Can I Contribute New Functional Components?
-Before entering a new issue following the Feature Request process, first check if there is already an open issue addressing a similar feature. Describe your work plan and the resources you are planning to allocate in the issue. Then you should bring it up for discussion on the [Community Forum](https://forum.opennebula.org/). Other developers may have suggestions, and this ensures that the new feature is aligned with the roadmap and other features being developed. It is important to be sure that you’re not doing redundant work.
+Before entering a new issue following the [Feature Request](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests#FeatureRequest) process, first check if there is already an open issue addressing a similar feature. Describe your work plan and the resources you are planning to allocate in the issue. Then you should bring it up for discussion on the [Community Forum](https://forum.opennebula.io/). Other developers may have suggestions, and this ensures that the new feature is aligned with the roadmap and other features being developed. It is important to be sure that you’re not doing redundant work.
 
 New features can be:
 
