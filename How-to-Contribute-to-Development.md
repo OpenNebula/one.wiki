@@ -6,7 +6,7 @@
 
 <a name="FeaturePatches"></a>
 ### How Can I Contribute Bug and Feature Patches?
-You can use the [GitHub Pull Request model](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests) to submit a [bug patch](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests#ReportBug) or a [feature request](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests#FeatureRequest).
+You can use the [GitHub Pull Request model](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests) to submit a [bug patch or feature patch](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests#ReportBug).
 
 * Fork it
 * Create a branch (`git checkout -b my_markup`)
@@ -46,8 +46,8 @@ The OpenNebula technology is the result of many years of research and developmen
 
 <a name="Legal"></a>
 ### Important Notice about Licensing
-OpenNebula is **fully open-source software distributed and licensed for use under the terms of the Apache License**, [Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). You need to [sign your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before we can contribute it to OpenNebula.
+OpenNebula is an **open source** product, distributed and licensed under the terms of the [Apache License version 2.0](http://www.apache.org/licenses/LICENSE-2.0). For that reason, you need to [sign your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before you can contribute it to OpenNebula.
 
-**Pull Requests with commits that do not contain a signed-off by the author won't be accepted**
+**Pull Requests with commits that are not properly signed by the author won't be accepted**
 
 [Top](#top)
