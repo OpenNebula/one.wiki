@@ -1,4 +1,4 @@
-The Add-ons listed here have been created by developers from the OpenNebula community, ranging from individual developers and research centers to corporations. Check their compatibility with the versions of OpenNebula and their level of maturity. Some of them are experimental and have not been reviewed.
+The Add-ons listed here have been created by members of the OpenNebula Community, ranging from individual developers and research centers to technological partners and corporations. Before using them, please double check their compatibility with your specific version of OpenNebula and their level of maturity, as some of these Community contributions are experimental and have not been certified by the OpenNebula Team.
 
 [[https://opennebula.org/wp-content/uploads/2013/12/add-ons.png | height = 400px ]]
 
