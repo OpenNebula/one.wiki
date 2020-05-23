@@ -32,9 +32,9 @@ You can report a bug by opening a new issue [here](https://github.com/OpenNebula
 * How are you going to use this new feature? Why do you need it?
 * Describe any changes to current interfaces including Sunstone, CLI and/or API
 
-You should also specify if you are planning to allocate resources to implement the new feature. The issue id will be used to track future discussions about the new feature. Once the new issue has been created, you can bring it up for open discussion to the [Community Forum](https://forum.opennebula.org/).
+You should also specify if you are planning to allocate resources to implement the new feature. The issue id will be used to track future discussions about the new feature. Once the new issue has been created, you can bring it up for open discussion to the [Community Forum](https://forum.opennebula.io/).
 
-We will contact you as soon as possible to gather more information and to give you some initial feedback about your request. Incorporating a new feature may take some time and, if given green light, is usually not ready until the next release cycle, at the earliest. Please note that when we update the [roadmap of the project](./roadmap) and plan the features that next release will incorporate, we prioritize:
+We will contact you as soon as possible to gather more information and to give you some initial feedback about your request. Incorporating a new feature may take some time and, if given green light, is usually not ready until the next release cycle, at the earliest. Please note that when we update the [roadmap of the project](https://github.com/OpenNebula/one/wiki/Roadmap) and plan the features that next release will incorporate, we prioritize:
 
 * The features demanded by the projects and organizations supporting OpenNebula
 * The features that are most demanded by the Community
