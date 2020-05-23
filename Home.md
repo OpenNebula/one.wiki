@@ -25,11 +25,11 @@ There are several ways in which you can help with the development of OpenNebula:
 * [Reviewing the software documentation](https://github.com/OpenNebula/docs/tree/master/source)
 * [Helping us translate Sunstone, OpenNebula's graphical user interface (GUI)](https://www.transifex.com/opennebula/one/)
 
-OpenNebula is **fully open source and it is distributed and licensed for use under the terms of the Apache License**, [Version 2.0](http://www.apache.org/licenses/LICENSE-2.0). You need to [sign your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before we can incorporate it into OpenNebula.
+OpenNebula is an **open source** product and it is distributed and licensed under the terms of the [Apache License version 2.0](http://www.apache.org/licenses/LICENSE-2.0). Remember that you need to [sign your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before we can incorporate it into OpenNebula.
 
 **C. Create an Add-on**
 
-OpenNebula Add-ons are **third-party, community extensions (tools, interfaces or drivers) that broaden the capabilities and platform technologies and services with which OpenNebula can interact** (e.g. support for new hypervisors, monitoring tools, authentication services, networking devices or storage subsystems to access cloud commercial offerings for cloud bursting, etc.).
+OpenNebula Add-ons are third-party, **community extensions** (tools, interfaces or drivers) that broaden the capabilities, technologies and services OpenNebula interacts with (e.g. support for new hypervisors, monitoring tools, authentication services, networking devices, storage subsystems, drivers to access cloud commercial offerings for cloud bursting, etc.).
 * [Add-ons Catalog](https://github.com/OpenNebula/one/wiki/Add_ons-Catalog)
 * [Contribute to Add-ons](https://github.com/OpenNebula/one/wiki/How-to-participate-in-Add_on-Development)
 
