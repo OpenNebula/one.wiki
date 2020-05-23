@@ -6,17 +6,17 @@
 * [Release Schedule](Release-Schedule)
 * [Release Policy](Release-Policy)
 * [Product Roadmap](Roadmap)
-* [QA & Testing](Quality-Assurance)
+* [CommunityForum](https://forum.opennebula.io)
 * [Documentation](http://docs.opennebula.io)
 * [Documentation Archives](Documentation)
-* [Forum](https://forum.opennebula.io)
+* [QA & Testing](Quality-Assurance)
 * [Report Bugs](How-to-Report-Bugs-and-Make-Feature-Requests)
 
 **B. Code OpenNebula**
 
-* [How to Contribute](How-to-Contribute-to-Development)
 * [Software Repo](https://github.com/OpenNebula/one/issues)
 * [Documentation Repo](https://github.com/OpenNebula/docs/tree/master/source)
+* [How to Contribute](How-to-Contribute-to-Development)
 * [Localization](https://www.transifex.com/opennebula/one/)
 * [Sign your Work](Sign-your-Work)
 
@@ -25,8 +25,8 @@
 * [Add-ons Catalog](Add_ons-Catalog)
 * [How to Contribute](How-to-participate-in-Add_on-Development)
 
-**D. Spread our Word**
+**D. Spread the Word**
 
-* [Champion Program](Champion-Program)
 * [TechDays & Webinars](https://opennebula.io/engage/#webinars)
 * [OpenNebulaConf](https://OpenNebulaConf.com)
+* [Champion Program](Champion-Program)
