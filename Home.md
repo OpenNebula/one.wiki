@@ -10,7 +10,7 @@ We appreciate when our users not only download the [latest stable release of our
 * [QA & Testing](https://github.com/OpenNebula/one/wiki/Quality-Assurance)
 * [Documentation Archives](https://github.com/OpenNebula/one/wiki/Documentation) 
 
-**We look forward to your feedback!** - [reporting code and documentation bugs, or submitting new feature requests](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests) are all critical aspects of any open source project, and OpenNebula is no exception to the rule.
+**We look forward to your feedback!** [Reporting code and documentation bugs, or submitting new feature requests](https://github.com/OpenNebula/one/wiki/How-to-Report-Bugs-and-Make-Feature-Requests), are all critical aspects of any open source project, and OpenNebula is no exception to the rule.
 
 You can check our [Vulnerability Management Process](https://github.com/OpenNebula/one/wiki/Vulnerability-Management-Process) to know how to **report a vulnerability privately** to the OpenNebula developers and to learn more about the process we follow to 1) fix it, and 2) communicate security issues to our users and customers.
 
@@ -37,6 +37,6 @@ OpenNebula Add-ons are third-party, **community extensions** (tools, interfaces 
 
 You can always [help us spread the word about OpenNebula](https://opennebula.io/engage/), open source cloud and edge computing.
 
-* Become an [OpenNebula Community Champion](https://github.com/OpenNebula/one/wiki/Champion-Program)
 * Participate in our regular [Webinars & TechDays](https://opennebula.io/engage/#webinars)
 * Come and join us at our annual [OpenNebula Conference](https://OpenNebulaConf.com)
+* Become an [OpenNebula Community Champion](https://github.com/OpenNebula/one/wiki/Champion-Program)
