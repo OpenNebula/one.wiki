@@ -6,7 +6,7 @@
 * [Release Schedule](Release-Schedule)
 * [Release Policy](Release-Policy)
 * [Product Roadmap](Roadmap)
-* [CommunityForum](https://forum.opennebula.io)
+* [Community Forum](https://forum.opennebula.io)
 * [Documentation](http://docs.opennebula.io)
 * [Documentation Archives](Documentation)
 * [QA & Testing](Quality-Assurance)
