@@ -8,6 +8,11 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 ! Release Notes
 ! Type
 |-
+| 5.12.0
+| June 15, 2020
+| [http://docs.opennebula.io/5.12/intro_release_notes Release Notes]
+| Minor
+|-
 | 5.11.90
 | June 2, 2020
 | [http://docs.opennebula.io/5.11/intro_release_notes/release_notes_hotfix/index.html Release Notes]
