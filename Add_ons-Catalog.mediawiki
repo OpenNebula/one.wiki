@@ -1,8 +1,8 @@
-The Add-ons listed here have been created by members of the OpenNebula Community, ranging from individual developers and research centers to technological partners and corporations. Before using them, please double check their compatibility with your specific version of OpenNebula and their level of maturity, as some of these Community contributions are experimental and have not been certified by the OpenNebula Team.
+The Add-ons listed here have been created by members of the OpenNebula Community, ranging from individual developers and research centers to technological partners and corporations.
+
+Before using them, please double check their compatibility with your specific version of OpenNebula and their level of maturity, as some of these Community contributions are experimental and have not been certified by the OpenNebula Team.
 
 [[https://opennebula.org/wp-content/uploads/2013/12/add-ons.png | height = 400px ]]
-
-''The OpenNebula project does not endorse or recommend any products listed, and cannot vouch for the quality or reliability of any of them.''
 
 {| class="wikitable"
 ! Name
@@ -11,16 +11,10 @@ The Add-ons listed here have been created by members of the OpenNebula Community
 ! Guides
 ! Description
 |-
-| HPE 3PAR Provider
-| Storage Driver
-| [https://github.com/OpenNebula/addon-3par GitHub]
-| [https://github.com/OpenNebula/addon-3par/blob/master/README.md Doc]
-| Enable OpenNebula to use a HPE 3PAR storage system for storing disk images
-|-
 | Terraform Provider
 | Integration Plugin
-| [https://github.com/OpenNebula/addon-terraform GitHub]
-| [https://github.com/OpenNebula/addon-terraform/blob/master/README.md Doc]
+| [https://github.com/terraform-providers/terraform-provider-opennebula GitHub]
+| [https://github.com/terraform-providers/terraform-provider-opennebula/blob/master/README.md Doc]
 | OpenNebula provider for Terraform
 |-
 | Linstor
@@ -125,17 +119,11 @@ The Add-ons listed here have been created by members of the OpenNebula Community
 | [https://github.com/OpenNebula/addon-lxdone/blob/master/README.md Doc]
 | VMM Driver to manage LXD containers
 |-
-| nodejs			
+| Nodejs			
 | Library
-| [https://github.com/OpenNebula-unmaintained/addon-nodejs GitHub]
-| [https://github.com/OpenNebula-unmaintained/addon-nodejs/blob/master/README.md Doc]
+| [https://github.com/OpenNebula/addon-nodejs GitHub]
+| [https://github.com/OpenNebula/addon-nodejs/blob/master/README.md Doc]
 | OpenNebula XMLRPC Nodejs client
-|-
-| Image Backup			
-| Tool
-| [https://github.com/OpenNebula/addon-image-backup GitHub]
-| [https://github.com/OpenNebula/addon-image-backup/blob/master/README.md Doc]
-| OpenNebula backup script for QCOW2 datastores
 |-
 | Zabbix			
 | Tool
@@ -144,34 +132,4 @@ The Add-ons listed here have been created by members of the OpenNebula Community
 | Zabbix template for monitoring OpenNebula cloud
 |}
 
-The following repositories are no longer maintained:
-
-{| class="wikitable"
-! Name
-! Type
-! Description
-|-
-| Ganglia
-| Monitoring Driver
-| Information Manager drivers for Ganglia
-|-
-| jclouds4one
-| Cloudbursting Driver
-| Cloud bursting driver to access remote cloud providers using jclouds
-|-
-| storage-vdc
-| Storage Driver
-| Storage for virtual machines providing a shared platform with support for caching, replication, live migration, snapshots and compression.
-|-
-| iSCSI Equallogic
-| Storage Driver
-| iSCSI Storage Driver for Equallogic PS series SAN
-|-
-| Sheepdog
-| Storage Driver
-| Sheepdog Storage Driver
-|-
-| Saturnring SCSI
-| Storage Driver
-| Saturn SCSI storage backend for a persistent block device datastore
-|}
+''OpenNebula Systems does not endorse officially any of the products on this list, and cannot vouch for the quality or reliability of any of them.''
