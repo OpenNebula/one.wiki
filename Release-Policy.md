@@ -34,7 +34,7 @@ In major and minor releases, both editions share the same numbering—so, for ex
 The Community Edition of OpenNebula and its binary packages are distributed under the Apache License, Version 2.0. The Community Edition of OpenNebula is updated and released every 6 months and is maintained through the [Community Forum](https://forum.opennebula.io/). The OpenNebula Project does not produce maintenance releases of the Community Edition, only patch releases with critical bug fixes (i.e. OpenNebula 5.12.0.1). 
 
 <p align="center">
-<img src="https://github.com/OpenNebula/one/wiki/ONE_Release_Cycle.png" width="550">
+<img src="https://github.com/OpenNebula/one/wiki/CE_Release_Cycle.png" width="550">
 </p>
 
 ### OpenNebula Enterprise Edition
@@ -47,7 +47,7 @@ OpenNebula Systems releases regular maintenance versions with minor features and
 * An **STS versio**n is maintained until the next main version (LTS or STS) is available (usually every six months). These are production-quality releases and are technically supported for 7 months (mainstream support with bug fixing and minor enhancements until the next major version, at least during 6 months, and 1 additional month of extended support with critical bug fixing to allow users to update to the new main version). These releases serve as a proving ground for new capabilities by customers interested in adopting new major features and are able to perform upgrades multiple times a year.
 
 <p align="center">
-<img src="https://github.com/OpenNebula/one/wiki/ONE_Release_Cycle.png" width="550">
+<img src="https://github.com/OpenNebula/one/wiki/EE_Release_Cycle.png" width="550">
 </p>
 
 The lifetime of each main (major/minor) release includes two phases:
@@ -59,7 +59,7 @@ The lifetime of each main (major/minor) release includes two phases:
 For each new major or minor release, OpenNebula Systems contributes to the Community Edition all bug fixes and software patches with minor enhancements that have been developed and incorporated into an Enterprise Edition version during the previous maintenance cycle.
 
 <p align="center">
-<img src="https://github.com/OpenNebula/one/wiki/ONE_Release_Cycle.png" width="550">
+<img src="https://github.com/OpenNebula/one/wiki/CE_EE_Sync.png" width="550">
 </p>
 
 Our software is thoroughly tested through an internal [Quality Assurance](https://github.com/OpenNebula/one/wiki/Quality-Assurance) process before its release. Although our Community Edition is a full-featured version of OpenNebula, the Enterprise Edition provides a more tested, hardened, and production-ready version of OpenNebula that incorporates additional bug fixes developed by OpenNebula Systems and software patches with minor enhancements (except for LTS versions), along with a series of Enterprise Tools to simplify upgrades and the maintenance of OpenNebula clouds in production environments.
