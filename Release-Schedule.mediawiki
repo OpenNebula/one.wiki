@@ -11,17 +11,17 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 5.12.0.1
 | July 16, 2020
 | [http://docs.opennebula.io/5.12/intro_release_notes Release Notes]
-| Patch
+| CE - Patch
 |-
 | 5.12.1
 | July 8, 2020
 | [http://docs.opennebula.io/5.12/intro_release_notes Release Notes]
-| Maintenance
+| EE - Maintenance
 |-
 | 5.12.0
 | June 15, 2020
 | [http://docs.opennebula.io/5.12/intro_release_notes Release Notes]
-| Minor
+| CE/EE - Minor
 |-
 | 5.11.90
 | June 2, 2020
