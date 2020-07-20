@@ -1,8 +1,8 @@
 16 July 2020
 
-The OpenNebula project publishes this Release Cycle Policy in an effort to provide as much transparency as possible, but please be aware that we might have to make exceptions to these plans should circumstances so require.
+OpenNebula provides this Release Cycle Policy in order for customers and partners to effectively plan, deploy, and support their infrastructure. OpenNebula publishes this Policy in an effort to provide as much transparency as possible, but please be aware that we might have to make exceptions to these plans should circumstances so require.
 
-OpenNebula follows a rapid release cycle to improve user satisfaction by rapidly delivering new features and innovations based on their requirements and feedback. In other words, giving our users and customers what they need more quickly, in smaller increments, while regularly increasing the product’s overall technical quality.
+OpenNebula follows a rapid release cycle to improve user satisfaction by rapidly delivering new features and innovations based on their requirements and feedback. In other words, giving our users and customers what they need more quickly, in smaller increments, while regularly increasing the product’s overall technical quality. At the same time, for those looking for a slower, more steady pace of change, without intermittent minor enhancements, OpenNebula provides long-term support (LTS) releases.
 
 ### OpenNebula Releases
 
@@ -34,6 +34,7 @@ The Community Edition of OpenNebula and its binary packages are distributed unde
 
 <p align="center">
 <img src="https://github.com/OpenNebula/one/wiki/CE_Release_Cycle.png" width="1000">
+<figcaption>image caption</figcaption>
 </p>
 
 ### OpenNebula Enterprise Edition
