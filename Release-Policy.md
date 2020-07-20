@@ -1,4 +1,4 @@
-16 July 2020
+20 July 2020
 
 OpenNebula provides this Release Cycle Policy in order for customers and partners to effectively plan, deploy, and support their infrastructure. OpenNebula publishes this Policy in an effort to provide as much transparency as possible, but please be aware that we might have to make exceptions to these plans should circumstances so require.
 
@@ -34,25 +34,28 @@ The Community Edition of OpenNebula and its binary packages are distributed unde
 
 <p align="center">
 <img src="https://github.com/OpenNebula/one/wiki/CE_Release_Cycle.png" width="1000">
-<figcaption>image caption</figcaption>
+<figcaption>Figure 1. Community Edition Life Cycle</figcaption>
 </p>
 
 ### OpenNebula Enterprise Edition
 
-While the source code of the Enterprise Edition of OpenNebula is distributed under the Apache License, Version 2.0, the binary packages of the Enterprise Edition with the production-ready version of OpenNebula are distributed under a commercial license governed by the OpenNebula Subscription Agreement. The Enterprise Edition of OpenNebula is updated and released every 6 months and is maintained through the [Customer Portal](https://support.opennebula.pro/) for Corporate Users with an active [OpenNebula Subscription](https://opennebula.io/enterprise/). Customers also have access to exclusive Enterprise Tools to simplify upgrades and the maintenance of OpenNebula clouds in production environments.
+While the source code of the Enterprise Edition of OpenNebula is distributed under the Apache License, Version 2.0, the binary packages of the Enterprise Edition with the production-ready version of OpenNebula are distributed under a commercial license governed by the OpenNebula Subscription Agreement. The Enterprise Edition of OpenNebula is updated and released every 6 months and is maintained through the Customer Portal for Corporate Users with an active [OpenNebula Subscription](https://opennebula.io/enterprise/). Customers also have access to exclusive Enterprise Tools to simplify upgrades and the maintenance of OpenNebula clouds in production environments.
 
 OpenNebula Systems releases regular maintenance versions with minor features and bug fixes for the Enterprise Edition, as well as LTS versions to reduce the risk, expense, and disruption of software deployment. Approximately every 6 months, each OpenNebula major or minor version can be either LTS (Long Term Support) or STS (Short Term Support). In principle there will be an LTS release every three main releases, but this frequency may be lower.
 
-* An **LTS version** is maintained until the next LTS is available (at least for 18 months, but could be for longer). LTS releases are the ‘enterprise grade’ releases of OpenNebula and are technically supported for at least 21 months (maintenance support with bug fixing until the next LTS release, at least during 18 months, and 3 additional months of extended support with critical bug fixing to allow users to update to the new LTS version). LTS releases do not include minor enhancements. LTS releases are intended to be utilized primarily in production environments by customers interested in a release family with an extended support cycle. There is, also, a support add-on for Extended Life Support.
-* An **STS versio**n is maintained until the next main version (LTS or STS) is available (usually every six months). These are production-quality releases and are technically supported for 7 months (mainstream support with bug fixing and minor enhancements until the next major version, at least during 6 months, and 1 additional month of extended support with critical bug fixing to allow users to update to the new main version). These releases serve as a proving ground for new capabilities by customers interested in adopting new major features and are able to perform upgrades multiple times a year.
+* An **STS version** is maintained until the next main version (LTS or STS) is available (usually every six months). These are production-quality releases and are technically supported for 7 months (Mainstream Support with bug fixing and minor enhancements until the next main version, at least during 6 months, and 1 overlapping month of Extended Support with critical bug fixing to allow users to update to the new main version). These releases serve as a proving ground for new capabilities by customers interested in adopting new major features and are able to perform upgrades multiple times a year.
+* An **LTS version** is maintained until the next LTS is available (at least for 18 months, but could be for longer). LTS releases are the ‘enterprise grade’ releases of OpenNebula and are technically supported for at least 27 months (Mainstream Support with bug fixing and minor enhancements until the next main version, at least during 6 months, Maintenance Support with bug fixing until the next LTS release, at least during 12 months, and 9 overlapping months of Extended Support with critical bug fixing to allow users to update to the new LTS version) - (See Figure 2.) From its 7th month, LTS releases do not include minor enhancements and there is a 3 month overlapping period (the last of the 27 month cycle) to permit a customer to remain in the maintenance and extended support phases with no minor features across two LTS releases. LTS releases are intended to be utilized primarily in production environments by customers interested in a release family with an extended support cycle. There is also a support extension for Extended Life Support.
 
 <p align="center">
 <img src="https://github.com/OpenNebula/one/wiki/EE_Release_Cycle.png" width="1000">
+<figcaption>Figure 2. Enterprise Edition Life Cycle</figcaption>
 </p>
 
-The lifetime of each main (major/minor) release includes two phases:
-* **Mainstream Support** (STS), regular maintenance versions with bug fixing and minor enhancements, and technical support, or **Maintenance Support** (LTS), regular maintenance versions with bug fixing, and technical support
-* **Extended Life Support**: Only critical bug fixing, and technical support. During this phase, customers are expected to upgrade to the next release. 
+The lifetime of each main (major/minor) release may include the following phases:
+* **Mainstream Support** (STS/LTS), regular maintenance versions with bug fixing and minor enhancements, and technical support.
+* **Maintenance Support** (LTS only), regular maintenance versions with bug fixing, and technical support.
+* **Extended Support** (STS/LTS), critical bug fixing and technical support. During this phase, customers are expected to upgrade to the next release.
+
 
 ### Synchronization between Community and Enterprise
 
@@ -60,6 +63,7 @@ For each new major or minor release, OpenNebula Systems contributes to the Commu
 
 <p align="center">
 <img src="https://github.com/OpenNebula/one/wiki/CE_EE_Sync.png" width="1000">
+<figcaption>Figure 3. Synchronization between Community and Enterprise/figcaption>
 </p>
 
 Our software is thoroughly tested through an internal [Quality Assurance](https://github.com/OpenNebula/one/wiki/Quality-Assurance) process before its release. Although our Community Edition is a full-featured version of OpenNebula, the Enterprise Edition provides a more tested, hardened, and production-ready version of OpenNebula that incorporates additional bug fixes developed by OpenNebula Systems and software patches with minor enhancements (except for LTS versions), along with a series of Enterprise Tools to simplify upgrades and the maintenance of OpenNebula clouds in production environments.
