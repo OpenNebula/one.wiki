@@ -33,7 +33,7 @@ In major and minor releases, both editions share the same numbering—so, for ex
 The Community Edition of OpenNebula and its binary packages are distributed under the Apache License, Version 2.0. The Community Edition of OpenNebula is updated and released every 6 months and is maintained through the [Community Forum](https://forum.opennebula.io/). The OpenNebula Project does not produce maintenance releases of the Community Edition, only patch releases with critical bug fixes (i.e. OpenNebula 5.12.0.1). 
 
 <p align="center">
-<img src="https://github.com/OpenNebula/one/wiki/CE_Release_Cycle.png" width="1000">
+<img src="https://github.com/OpenNebula/one/wiki/CE_Release_Cycle.png" width="800">
 <figcaption>Figure 1. Community Edition Life Cycle</figcaption>
 </p>
 
