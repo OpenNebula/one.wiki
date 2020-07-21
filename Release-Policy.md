@@ -33,7 +33,7 @@ In major and minor releases, both editions share the same numbering—so, for ex
 The Community Edition of OpenNebula and its binary packages are distributed under the Apache License, Version 2.0. The Community Edition of OpenNebula is updated and released every 6 months and is maintained through the [Community Forum](https://forum.opennebula.io/). The OpenNebula Project does not produce maintenance releases of the Community Edition, only patch releases with critical bug fixes (i.e. OpenNebula 5.12.0.1). 
 
 <p align="center">
-<img src="https://github.com/OpenNebula/one/wiki/CE_Release_Cycle.png" width="800">
+<img src="https://github.com/OpenNebula/one/wiki/CE_Release_Cycle.png" width="700">
 <figcaption>Figure 1. Community Edition Life Cycle</figcaption>
 </p>
 
@@ -47,7 +47,7 @@ OpenNebula Systems releases regular maintenance versions with minor features and
 * An **LTS version** is maintained until the next LTS is available (at least for 18 months, but could be for longer). LTS releases are the ‘enterprise grade’ releases of OpenNebula and are technically supported for at least 27 months (Mainstream Support with bug fixing and minor enhancements until the next main version, at least during 6 months, Maintenance Support with bug fixing until the next LTS release, at least during 12 months, and 9 overlapping months of Extended Support with critical bug fixing to allow users to update to the new LTS version) - (See Figure 2.) From its 7th month, LTS releases do not include minor enhancements and there is a 3 month overlapping period (the last of the 27 month cycle) to permit a customer to remain in the maintenance and extended support phases with no minor features across two LTS releases. LTS releases are intended to be utilized primarily in production environments by customers interested in a release family with an extended support cycle. There is also a support extension for Extended Life Support.
 
 <p align="center">
-<img src="https://github.com/OpenNebula/one/wiki/EE_Release_Cycle.png" width="1500">
+<img src="https://github.com/OpenNebula/one/wiki/EE_Release_Cycle.png" width="1000">
 <figcaption>Figure 2. Enterprise Edition Life Cycle</figcaption>
 </p>
 
