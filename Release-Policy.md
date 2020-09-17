@@ -67,7 +67,7 @@ For each new major or minor release, OpenNebula Systems contributes to the Commu
 
 <p align="center">
 <img src="https://github.com/OpenNebula/one/wiki/CE_EE_Sync.png" width="1000">
-<br><figcaption>Figure 3. Synchronization between Community and Enterprise/figcaption>
+<br><figcaption>Figure 3. Synchronization between Community and Enterprise</figcaption>
 </p>
 
 Our software is thoroughly tested through an internal [Quality Assurance](https://github.com/OpenNebula/one/wiki/Quality-Assurance) process before its release. Although our Community Edition is a full-featured version of OpenNebula, the Enterprise Edition provides a more tested, hardened, and production-ready version of OpenNebula that incorporates additional bug fixes developed by OpenNebula Systems and software patches with minor enhancements (except for LTS versions), along with a series of Enterprise Tools to simplify upgrades and the maintenance of OpenNebula clouds in production environments.
