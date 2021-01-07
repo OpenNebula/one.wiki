@@ -10,7 +10,7 @@
 * [Documentation](http://docs.opennebula.io)
 * [Documentation Archives](Documentation)
 * [QA & Testing](Quality-Assurance)
-* [Report Bugs](How-to-Report-Bugs-and-Make-Feature-Requests)
+* [Bugs & Feature Requests](How-to-Report-Bugs-and-Make-Feature-Requests)
 
 **B. Code OpenNebula**
 
