@@ -12,7 +12,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | March 1, 2021
 | [http://docs.opennebula.io/5.13/intro_release_notes/release_notes/whats_new.html Release Notes]
 | Development
--
+|-
 | 5.12.8
 | February 18, 2021
 | [http://docs.opennebula.io/5.12/intro_release_notes Release Notes]
