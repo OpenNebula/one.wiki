@@ -2,7 +2,7 @@ The Add-ons listed here have been created by members of the OpenNebula Community
 
 Before using them, please double check their compatibility with your specific version of OpenNebula and their level of maturity, as some of these Community contributions are experimental and have not been certified by the OpenNebula Team.
 
-[[https://opennebula.org/wp-content/uploads/2013/12/add-ons.png | height = 400px ]]
+[[https://docs.opennebula.io/6.0/_images/overview_architecture.png | height = 400px ]]
 
 {| class="wikitable"
 ! Name
@@ -16,6 +16,12 @@ Before using them, please double check their compatibility with your specific ve
 | [https://github.com/terraform-providers/terraform-provider-opennebula GitHub]
 | [https://github.com/terraform-providers/terraform-provider-opennebula/blob/master/README.md Doc]
 | OpenNebula provider for Terraform
+|-
+| Oracle Cloud
+| Cloud Bursting
+| [https://github.com/OpenNebula/addon-oracle-cloud-infrastructure GitHub]
+| [https://github.com/OpenNebula/addon-oracle-cloud-infrastructure/blob/main/README.md Doc]
+| Cloud Bursting driver for Oracle Cloud Infrastructure (OCI)
 |-
 | Linstor
 | Storage Driver
