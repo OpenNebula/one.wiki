@@ -8,6 +8,16 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 ! Release Notes
 ! Type
 |-
+| 6.0.0.1
+| April 6, 2021
+| [http://docs.opennebula.io/6.0/intro_release_notes/release_notes/whats_new.html Release Notes]
+| Patch
+|-
+| 6.0.1
+| April 6, 2021
+| [http://docs.opennebula.io/6.0/intro_release_notes/release_notes/whats_new.html Release Notes]
+| Maintenance
+|-
 | 5.12.9
 | April 22, 2021
 | [http://docs.opennebula.io/5.12/intro_release_notes Release Notes]
