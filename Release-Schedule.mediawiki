@@ -10,12 +10,12 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 |-
 | 6.0.0.1
 | April 28, 2021
-| [http://docs.opennebula.io/6.0/intro_release_notes/release_notes/whats_new.html Release Notes]
+| [https://docs.opennebula.io/6.0/intro_release_notes/release_notes_community/index.html Release Notes]
 | Patch
 |-
 | 6.0.1
 | April 28, 2021
-| [http://docs.opennebula.io/6.0/intro_release_notes/release_notes/whats_new.html Release Notes]
+| [https://docs.opennebula.io/6.0/intro_release_notes/release_notes_enterprise/index.html Release Notes]
 | Maintenance
 |-
 | 5.12.9
