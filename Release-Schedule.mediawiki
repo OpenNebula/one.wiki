@@ -31,7 +31,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 6.0.0
 | April 6, 2021
 | [http://docs.opennebula.io/6.0/intro_release_notes/release_notes/whats_new.html Release Notes]
-| Development
+| Major
 |-
 | 5.13.90
 | March 25, 2021
