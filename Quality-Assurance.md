@@ -4,8 +4,8 @@
 * [Certification Policy](#CertPolicy)
 * [Certified Linux Distributions](#CertLinux)
 * [Certified Hypervisors](#CertHyper)
-* [Public Clouds](#CertLinux)
-* [Other Infrastructure Platform Components](#CertHyper)
+* [Compatibility of Workloads on Certified Edge Clusters](#EdgeClusters)
+* [Other Infrastructure Platform Components](#OtherInfra)
 
 <a name="QA"></a>
 ### What is OpenNebula QA?
