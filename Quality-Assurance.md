@@ -46,7 +46,7 @@ OpenNebula is supported in distributions widely adopted in production environmen
 
 * **RedHat Enterprise Linux**: Latest service packs of the two major releases
 * **Ubuntu**: Latest LTS release and Ubuntu Server release
-* **CentOS**: Corresponding version of the Redhat supported versions if available
+* **CentOS**: Corresponding version of the RedHat supported versions if available
 * **Debian**: Latest stable release
 
 [Top](#top)
@@ -58,15 +58,13 @@ OpenNebula supports different hypervisors:
 * **KVM**: Because the support for KVM is included in the Linux kernel, the operation will be supported with the default kernel provided by the Linux distribution used in the nodes. No other kernel packages or kernel compilations will be supported
 * **LXD**: Latest stable versions of Ubuntu Server
 * **VMware**: Latest stable versions of ESX and Server products
+* **KVM/Firecracker**: Support for KVM version included in the Linux distribution. Initially, Firecracker/Jailer version v0.21.1 is used and will be updated as needed.
 
 [Top](#top)
 
-<a name="PublicClouds"></a>
-### Public Clouds
-OpenNebula supports different public clouds:
-
-* **Amazon Web Service**
-* **Microsoft Azure**
+<a name="EdgeClusters"></a>
+### Compatibility of Workloads on Certified Edge Clusters
+Please review this [section](https://docs.opennebula.io/stable/intro_release_notes/release_notes/platform_notes.html#compatibility-of-workloads-on-certified-edge-clusters) to learn which combinations of hypervisors and public cloud providers can be used to dynamically generate Edge Clusters.
 
 [Top](#top)
 
