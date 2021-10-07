@@ -55,10 +55,10 @@ OpenNebula is supported in distributions widely adopted in production environmen
 ### Certified Hypervisors
 OpenNebula supports different hypervisors:
 
-* **KVM**: Because the support for KVM is included in the Linux kernel, the operation will be supported with the default kernel provided by the Linux distribution used in the nodes. No other kernel packages or kernel compilations will be supported
+* **Libvirt/KVM**: Because the support for KVM is included in the Linux kernel, the operation will be supported with the default kernel provided by the Linux distribution used in the nodes. No other kernel packages or kernel compilations will be supported
 * **LXC**: Support for LXC version included in the Linux distribution
 * **VMware**: 2 latest stable versions of vSphere
-* **KVM/Firecracker**: Support for KVM version included in the Linux distribution. Initially, Firecracker/Jailer version v0.21.1 is used and will be updated as needed.
+* **Firecracker/KVM**: Support for Firecracker and KVM versions included in the Linux distribution.
 
 [Top](#top)
 
