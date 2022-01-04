@@ -65,12 +65,6 @@ Before using them, please double check their compatibility with your specific ve
 | [https://github.com/OpenNebula/addon-oneinsight/blob/master/README.md Doc]
 | Visualization add-on that allows users to have at a glance, an insight on the load of managed hosts
 |-
-| Windows Contextualization	
-| Tool
-| [https://github.com/OpenNebula/addon-context-windows GitHub]
-| [http://docs.opennebula.org/4.6/user/virtual_machine_setup/windows_context.html Doc]
-| Contextualization Scripts for Windows VMs
-|-
 | Metadata	
 | Tool
 | [https://github.com/OpenNebula/addon-metadata GitHub]
