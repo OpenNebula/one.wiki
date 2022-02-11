@@ -576,7 +576,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 3.8.2
 | November 8, 2012
 | [http://opennebula.io/software:rnotes:rn-rel3.8.2 Incremental Release Notes]
-| Maintenance(*)
+| Maintenance
 |-
 | 3.8.1
 | October 26, 2012
@@ -596,17 +596,17 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 3.6.3
 | September 30, 2012
 | [http://opennebula.io/software:rnotes:rn-rel3.6.3 Incremental Release Notes]
-| Maintenance(*)
+| Maintenance
 |-
 | 3.6.2
 | August 30, 2012
 | [http://opennebula.io/software:rnotes:rn-rel3.6.2 Incremental Release Notes]
-| Maintenance(*)
+| Maintenance
 |-
 | 3.6.1
 | August 3, 2012
 | [http://opennebula.io/software:rnotes:rn-rel3.6.1 Incremental Release Notes]
-| Maintenance(*)
+| Maintenance
 |-
 | 3.6
 | July 10, 2012
@@ -621,17 +621,17 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 3.4.4
 | July 13, 2012
 | [http://opennebula.io/software:rnotes:rn-rel3.4.4 Incremental Release Notes]
-| Maintenance(*)
+| Maintenance
 |-
 | 3.4.3
 | June 11, 2012
 | [http://opennebula.io/software:rnotes:rn-rel3.4.3 Incremental Release Notes]
-| Maintenance(*)
+| Maintenance
 |-
 | 3.4.2
 | May 7, 2012
 | [http://opennebula.io/software:rnotes:rn-rel3.4.2 Incremental Release Notes]
-| Maintenance(*)
+| Maintenance
 |-
 | 3.4.1
 | May 3, 2012
@@ -656,7 +656,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 3.2.2
 | April 12, 2012
 | [http://opennebula.io/software:rnotes:rn-rel3.2.2 Incremental Release Notes]
-| Maintenance(*)
+| Maintenance
 |-
 | 3.2.1
 | January 30, 2012
@@ -705,8 +705,8 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 |-
 | 2.2.1
 | June 9, 2011
-| [http://opennebula.io/software:rnotes:rn-rel2.2.1 Incremenetal Release Notes]
-| Maintenence
+| [http://opennebula.io/software:rnotes:rn-rel2.2.1 Incremental Release Notes]
+| Maintenance
 |-
 | 2.2
 | March 29, 2011
@@ -715,7 +715,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 |-
 | 2.2 RC1
 | March 20, 2011
-| [http://opennebula.io/software:rnotes:rn-rel2.2rc1 Incremenetal Release Notes]
+| [http://opennebula.io/software:rnotes:rn-rel2.2rc1 Incremental Release Notes]
 | Development
 |-
 | 2.2 Beta
