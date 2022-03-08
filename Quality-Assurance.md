@@ -57,7 +57,7 @@ OpenNebula supports different hypervisors:
 
 * **Libvirt/KVM**: Because the support for KVM is included in the Linux kernel, the operation will be supported with the default kernel provided by the Linux distribution used in the nodes. No other kernel packages or kernel compilations will be supported
 * **LXC**: Support for LXC version included in the Linux distribution
-* **VMware**: 2 latest stable versions of vSphere
+* **VMware**: latest stable version of vSphere
 * **Firecracker/KVM**: Support for Firecracker and KVM versions included in the Linux distribution.
 
 [Top](#top)
