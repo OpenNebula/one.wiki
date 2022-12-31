@@ -11,7 +11,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 6.6.0
 | December 21, 2022
 | [http://docs.opennebula.io/6.6/intro_release_notes Release Notes]
-| Minor CE/EE
+| CE/EE Minor
 |-
 | 6.5.90
 | December 15, 2022
@@ -35,13 +35,13 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 |-
 | 6.2.0.1
 | May 30, 2022
-| [http://docs.opennebula.io/6.2/intro_release_notes/release_notes/whats_new.html Release Notes]
-| CE Patch
+| [https://docs.opennebula.io/6.2/intro_release_notes/release_notes_community/index.html Release Notes]
+| CE Patch (Migrators)
 |-
 | 6.4.0
 | May 10, 2022
 | [http://docs.opennebula.io/6.4/intro_release_notes/release_notes/whats_new.html Release Notes]
-| Minor CE/EE
+| CE/EE Minor
 |-
 | 6.3.90
 | April 28, 2022
@@ -81,12 +81,12 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 6.0.0.3
 | December 1, 2021
 | [https://docs.opennebula.io/6.0/intro_release_notes/release_notes_community/index.html Release Notes]
-| CE Patch
+| CE Patch (Migrators)
 |-
 | 6.2.0
 | November 3, 2021
 | [http://docs.opennebula.io/6.2/intro_release_notes/release_notes/whats_new.html Release Notes]
-| Minor CE/EE (LTS)
+| CE/EE (LTS) Minor
 |-
 | 6.1.90
 | October 21, 2021
@@ -140,13 +140,13 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 |-
 | 5.12.0.4
 | April 21, 2021
-| [http://docs.opennebula.io/5.12/intro_release_notes Release Notes]
-| CE Patch
+| [https://docs.opennebula.io/5.12/intro_release_notes/release_notes_community/index.html Release Notes]
+| CE Patch (Migrators)
 |-
 | 6.0.0
 | April 6, 2021
 | [http://docs.opennebula.io/6.0/intro_release_notes/release_notes/whats_new.html Release Notes]
-| Major CE/EE
+| CE/EE Major
 |-
 | 5.13.90
 | March 25, 2021
@@ -221,7 +221,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 5.12.0
 | June 15, 2020
 | [http://docs.opennebula.io/5.12/intro_release_notes Release Notes]
-| Minor CE/EE (LTS)
+| CE/EE (LTS) Minor
 |-
 | 5.11.90
 | June 2, 2020
