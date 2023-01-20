@@ -13,8 +13,8 @@ Before using them, please double check their compatibility with your specific ve
 |-
 | Terraform Provider
 | Integration Plugin
-| [https://github.com/terraform-providers/terraform-provider-opennebula GitHub]
-| [https://github.com/terraform-providers/terraform-provider-opennebula/blob/master/README.md Doc]
+| [https://github.com/OpenNebula/terraform-provider-opennebula GitHub]
+| [https://github.com/OpenNebula/terraform-provider-opennebula/blob/master/README.md Doc]
 | OpenNebula provider for Terraform
 |-
 | Oracle Cloud
