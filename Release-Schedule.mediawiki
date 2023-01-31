@@ -19,7 +19,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | EE Maintenance
 |-
 | 6.4.0.1
-| Jan 12, 2023
+| January 12, 2023
 | [https://docs.opennebula.io/6.4/intro_release_notes/release_notes_community/index.html Release Notes]
 | CE Patch (Migrators)
 |-
