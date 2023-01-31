@@ -8,6 +8,11 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 ! Release Notes
 ! Type
 |-
+| 6.4.3
+| January 31, 2022
+| [http://docs.opennebula.io/6.4/intro_release_notes/release_notes/whats_new.html Release Notes]
+| EE Maintenance
+|-
 | 5.12.13
 | January 18, 2023
 | [http://docs.opennebula.io/5.12/intro_release_notes Release Notes]
