@@ -24,21 +24,21 @@ Before using them, please double check their compatibility with your specific ve
 | [https://github.com/OpenNebula/addon-oracle-cloud-infrastructure GitHub]
 | [https://github.com/OpenNebula/addon-oracle-cloud-infrastructure/blob/main/README.md Doc]
 | Oracle
-| Cloud Bursting driver for Oracle Cloud Infrastructure (OCI)
+| Official cloud bursting driver for Oracle Cloud Infrastructure (OCI)
 |-
 | Linstor
 | Storage
 | [https://github.com/OpenNebula/addon-linstor GitHub]
 | [https://github.com/OpenNebula/addon-linstor/blob/master/README.md Doc]
 | LINBIT
-| Full-feature Linstor storage driver
+| Official Linstor storage driver
 |-
 | StorPool	
 | Storage
 | [https://github.com/OpenNebula/addon-storpool GitHub]
 | [https://github.com/OpenNebula/addon-storpool/blob/master/README.md Doc]
 | StorPool
-| StorPool storage driver
+| Official StorPool storage driver
 |-
 | Zabbix			
 | Monitoring
