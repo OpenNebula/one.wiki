@@ -2,7 +2,11 @@ The Add-ons listed here have been created by members of the OpenNebula Community
 
 Before using them, please double check their compatibility with your specific version of OpenNebula and their level of maturity, as some of these Community contributions are experimental and have not been certified by the OpenNebula Team.
 
+<br>
+<p align="center">
 [[https://docs.opennebula.io/6.0/_images/overview_architecture.png | height = 400px ]]
+</p>
+<br>
 
 {| class="wikitable"
 ! Name
