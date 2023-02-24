@@ -52,4 +52,5 @@ Before using them, please double check their compatibility with your specific ve
 | Zabbix template for monitoring OpenNebula clouds
 |}
 
-''OpenNebula Systems does not endorse officially any of the products on this list, and cannot vouch for the quality or reliability of any of them.''
+<br>
+''NOTE: OpenNebula Systems does not endorse officially any of the products on this list, and cannot vouch for the quality or reliability of any of them.''
