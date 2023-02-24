@@ -33,7 +33,7 @@ In major and minor releases, both editions share the same numbering—so, for ex
 The Community Edition of OpenNebula and its binary packages are distributed under the Apache License, Version 2.0. The Community Edition of OpenNebula is updated and released every 6 months and is maintained through the [Community Forum](https://forum.opennebula.io/). The OpenNebula Project does not produce maintenance releases of the Community Edition, only patch releases with critical bug fixes (i.e. OpenNebula 5.12.0.1). 
 
 <p align="center">
-<img src="https://github.com/OpenNebula/one/wiki/CE_Release_Cycle.png" width="1000">
+<img src="https://user-images.githubusercontent.com/5102/221188271-f68a491f-8905-454a-8632-bbb73a73c5a7.png" width="1000">
 <br><figcaption>Figure 1. Community Edition Life Cycle</figcaption>
 </p>
 
@@ -48,7 +48,7 @@ OpenNebula Systems releases regular maintenance versions with minor features and
 * An **LTS version** will be maintained and technically supported for a period of at least 27 months. This incorporates the time until the next LTS is available (which is at least for 18 months, but could be for longer), plus an additional 9 months thereafter. LTS releases are the “enterprise grade” releases of OpenNebula and are intended to be utilized primarily in production environments by customers interested in a release family with an extended support cycle. LTS releases are intended to be utilized primarily in production environments by customers interested in a release family with an extended support cycle. There is also a support extension for Extended Life Support.
 
 <p align="center">
-<img src="https://github.com/OpenNebula/one/wiki/EE_Release_Cycle.png" width="1000">
+<img src="https://user-images.githubusercontent.com/5102/221188398-49d3292d-284e-4b52-a5a0-d3a78069813d.png" width="1000">
 <br><figcaption>Figure 2. Enterprise Edition Life Cycle</figcaption>
 </p>
 
