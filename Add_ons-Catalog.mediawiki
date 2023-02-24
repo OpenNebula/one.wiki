@@ -17,7 +17,7 @@ Before using them, please double check their compatibility with your specific ve
 | [https://github.com/OpenNebula/terraform-provider-opennebula GitHub]
 | [https://github.com/OpenNebula/terraform-provider-opennebula/blob/master/README.md Doc]
 | Iguane Solutions, Proton Mail
-| OpenNebula provider for Terraform
+| OpenNebula Provider for Terraform
 |-
 | Oracle Cloud
 | Cloud Bursting
@@ -31,14 +31,14 @@ Before using them, please double check their compatibility with your specific ve
 | [https://github.com/OpenNebula/addon-linstor GitHub]
 | [https://github.com/OpenNebula/addon-linstor/blob/master/README.md Doc]
 | LINBIT
-| Full-feature Linstor storage driver for OpenNebula (Officially-supported by LINBIT)
+| Full-feature Linstor storage driver
 |-
 | StorPool	
 | Storage
 | [https://github.com/OpenNebula/addon-storpool GitHub]
 | [https://github.com/OpenNebula/addon-storpool/blob/master/README.md Doc]
 | StorPool
-| StorPool Storage Driver
+| StorPool storage driver
 |-
 | Zabbix			
 | Monitoring
