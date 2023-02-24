@@ -9,127 +9,43 @@ Before using them, please double check their compatibility with your specific ve
 ! Type
 ! Repository
 ! Guides
+! Maintainer(s)
 ! Description
 |-
 | Terraform Provider
-| Integration Plugin
+| Automation
 | [https://github.com/OpenNebula/terraform-provider-opennebula GitHub]
 | [https://github.com/OpenNebula/terraform-provider-opennebula/blob/master/README.md Doc]
+| Iguane Solutions, Proton Mail
 | OpenNebula provider for Terraform
 |-
 | Oracle Cloud
 | Cloud Bursting
 | [https://github.com/OpenNebula/addon-oracle-cloud-infrastructure GitHub]
 | [https://github.com/OpenNebula/addon-oracle-cloud-infrastructure/blob/main/README.md Doc]
+| Oracle
 | Cloud Bursting driver for Oracle Cloud Infrastructure (OCI)
 |-
 | Linstor
-| Storage Driver
+| Storage
 | [https://github.com/OpenNebula/addon-linstor GitHub]
 | [https://github.com/OpenNebula/addon-linstor/blob/master/README.md Doc]
+| LINBIT
 | Full-feature Linstor storage driver for OpenNebula (Officially-supported by LINBIT)
 |-
-| Pyone
-| Library
-| [https://github.com/OpenNebula/addon-pyone GitHub]
-| [https://github.com/OpenNebula/addon-pyone/blob/master/README.rst Doc]
-| Python binding for XMLRPC
-|-
-| Linstor_un
-| Storage Driver
-| [https://github.com/OpenNebula/addon-linstor_un GitHub]
-| [https://github.com/OpenNebula/addon-linstor_un/blob/master/README.md Doc]
-| Full-feature Linstor storage driver for OpenNebula (unofficial)
-|-
-| iSCSI
-| Storage Driver
-| [https://github.com/OpenNebula/Addon-iSCSI GitHub]
-| [https://github.com/OpenNebula/addon-iscsi/blob/master/README.md Doc]
-| Datastore driver for iSCSI
-|-
-| AppMarket
-| Tool
-| [https://github.com/OpenNebula/Addon-AppMarket GitHub]
-| [https://github.com/OpenNebula/addon-appmarket/blob/master/README.md Doc]
-| Build a marketplace to share appliances between OpenNebula instances
-|-
-| KVM SR-IOV	
-| Network Driver
-| [https://github.com/OpenNebula/addon-kvm-sr-iov GitHub]
-| [https://github.com/OpenNebula/addon-kvm-sr-iov/blob/master/README.md Doc]
-| Networking drivers to support SR-IOV devices, including Infiniband, in KVM virtual machines
-|-
-| oneInsight	
-| Tool
-| [https://github.com/OpenNebula/addon-oneinsight GitHub]
-| [https://github.com/OpenNebula/addon-oneinsight/blob/master/README.md Doc]
-| Visualization add-on that allows users to have at a glance, an insight on the load of managed hosts
-|-
-| Metadata	
-| Tool
-| [https://github.com/OpenNebula/addon-metadata GitHub]
-| [https://github.com/OpenNebula/addon-metadata/blob/master/README.md Doc]
-| Metadata server for OpenNebula
-|-
-| iSCSI V7000	
-| Storage Driver
-| [https://github.com/OpenNebula/addon-iscsi-v7000 GitHub]
-| [https://github.com/OpenNebula/addon-iscsi-v7000/blob/master/README.md Doc]
-| iSCSI Storage Driver for IBM Storwize V7000 SAN
-|-
 | StorPool	
-| Storage Driver
+| Storage
 | [https://github.com/OpenNebula/addon-storpool GitHub]
 | [https://github.com/OpenNebula/addon-storpool/blob/master/README.md Doc]
+| StorPool
 | StorPool Storage Driver
 |-
-| EYWA	
-| Network Driver
-| [https://github.com/OpenNebula/addon-eywa GitHub]
-| [https://github.com/OpenNebula/addon-eywa/blob/master/README.md Doc]
-| Virtual Network Driver for HA/LB
-|-
-| ZFS Storage Driver	
-| Storage Driver
-| [https://github.com/OpenNebula/addon-zfs GitHub]
-| [https://github.com/OpenNebula/addon-zfs/blob/master/README.md Doc]
-| The ZFS datastore driver provides OpenNebula with the possibility of using ZVOL volumes instead of plain files to hold the Virtual Images.
-|-
-| LXCoNe		
-| VMM Driver
-| [https://github.com/OpenNebula/addon-lxcone GitHub]
-| [https://github.com/OpenNebula/addon-lxcone/blob/master/README.md Doc]
-| VMM Driver to manage LXC containers
-|-
-| DRBD		
-| Storage Driver
-| [https://github.com/OpenNebula/addon-drbdmanage GitHub]
-| [https://github.com/OpenNebula/addon-drbdmanage/blob/master/README.md Doc]
-| DRBD Manage Storage Driver
-|-
-| vCloud Driver			
-| VMM Driver
-| [https://github.com/OpenNebula/addon-vcloud-driver GitHub]
-| [https://github.com/OpenNebula/addon-vcloud-driver/blob/master/README.md Doc]
-| Driver to manage resources in VMware vCloud infrastructures. It includes virtualization and monitoring drivers.
-|-
-| LXDoNe			
-| VMM Driver
-| [https://github.com/OpenNebula/addon-lxdone GitHub]
-| [https://github.com/OpenNebula/addon-lxdone/blob/master/README.md Doc]
-| VMM Driver to manage LXD containers
-|-
-| Nodejs			
-| Library
-| [https://github.com/OpenNebula/addon-nodejs GitHub]
-| [https://github.com/OpenNebula/addon-nodejs/blob/master/README.md Doc]
-| OpenNebula XMLRPC Nodejs client
-|-
 | Zabbix			
-| Tool
+| Monitoring
 | [https://github.com/OpenNebula/addon-zabbix GitHub]
 | [https://github.com/OpenNebula/addon-zabbix/blob/master/README.md Doc]
-| Zabbix template for monitoring OpenNebula cloud
+| 
+| Zabbix template for monitoring OpenNebula clouds
 |}
 
 ''OpenNebula Systems does not endorse officially any of the products on this list, and cannot vouch for the quality or reliability of any of them.''
