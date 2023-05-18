@@ -42,7 +42,7 @@ We applaud the following design and development principles in contributions:
 * Usage: How to use the Add-on
 * References: External references to project site, etc.
 * License: Apache License version 2.0
-* Other: You are free to add more sections. You can have a look at  one of the existing [README](https://github.com/OpenNebula/addon-iscsi/blob/master/README.md) files for inspiration.
+* Other: You are free to add more sections. You can have a look at  one of the existing [README](https://github.com/OpenNebula/addon-oracle-cloud-infrastructure/blob/main/README.md) files for inspiration.
 
 Regarding Development, it is highly recommendable to use GitHub issue tracking system and wiki to manage the project.
 
