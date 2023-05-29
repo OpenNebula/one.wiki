@@ -13,42 +13,49 @@ Before using them, please double check their compatibility with your specific ve
 ! Type
 ! Repository
 ! Guides
-! Maintainer(s)
+! Maintainer
 ! Description
 |-
-| Terraform Provider
-| Automation
-| [https://github.com/OpenNebula/terraform-provider-opennebula GitHub]
-| [https://github.com/OpenNebula/terraform-provider-opennebula/blob/master/README.md Doc]
-| Iguane Solutions, Proton Mail
-| OpenNebula Provider for Terraform
+| HPE 3PAR
+| Storage
+| [https://github.com/OpenNebula/addon-3par GitHub]
+| [https://github.com/OpenNebula/addon-3par/blob/master/README.md Doc]
+| <i>Community</i>
+| Driver to support HPE 3PAR storage systems
+|-
+| Linstor
+| SDS
+| [https://github.com/OpenNebula/addon-linstor GitHub]
+| [https://github.com/OpenNebula/addon-linstor/blob/master/README.md Doc]
+| LINBIT
+| Official Linstor storage driver
 |-
 | Oracle Cloud
 | Cloud Bursting
 | [https://github.com/OpenNebula/addon-oracle-cloud-infrastructure GitHub]
 | [https://github.com/OpenNebula/addon-oracle-cloud-infrastructure/blob/main/README.md Doc]
 | Oracle
-| Official cloud bursting driver for Oracle Cloud Infrastructure (OCI)
-|-
-| Linstor
-| Storage
-| [https://github.com/OpenNebula/addon-linstor GitHub]
-| [https://github.com/OpenNebula/addon-linstor/blob/master/README.md Doc]
-| LINBIT
-| Official Linstor storage driver
+| Official cloud bursting driver for Oracle Cloud Infrastructure
 |-
 | StorPool	
-| Storage
+| SDS
 | [https://github.com/OpenNebula/addon-storpool GitHub]
 | [https://github.com/OpenNebula/addon-storpool/blob/master/README.md Doc]
 | StorPool
 | Official StorPool storage driver
 |-
+| Terraform
+| Automation
+| [https://github.com/OpenNebula/terraform-provider-opennebula GitHub]
+| [https://github.com/OpenNebula/terraform-provider-opennebula/blob/master/README.md Doc]
+| Iguane Solutions
+| OpenNebula Provider for Terraform
+|-
 | Zabbix			
 | Monitoring
 | [https://github.com/OpenNebula/addon-zabbix GitHub]
 | [https://github.com/OpenNebula/addon-zabbix/blob/master/README.md Doc]
-| 
+| <i>Community</i>
 | Zabbix template for monitoring OpenNebula clouds
 |}
 
