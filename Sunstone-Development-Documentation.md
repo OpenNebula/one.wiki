@@ -1,3 +1,3 @@
-# Component Internals
-
-Configurable Steppers
+# Components
+## Component Internals
+[[Steppers]]
