@@ -1,3 +1,4 @@
 # Components
 ## Component Internals
-[[Steppers]]
+- [[Steppers]]
+- [[Charts]]
