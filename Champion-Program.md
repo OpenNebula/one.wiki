@@ -20,15 +20,14 @@ Champions are passionate volunteers who work to connect, teach and spread OpenNe
 ### How the Project Supports its Champions?
 The project provides the following support to its Champions:
 
-* Visibility in the [Community Champions](https://opennebula.org/community-champions/) section at OpenNebula.org
-* Participation in the exclusive Champions mailing list where you get the opportunity to provide feedback, ideas, and direction that will help grow OpenNebula
-* Free pass to OpenNebula Conferences and Events
-* Marketing and training material for your community events
-* Promotion of your community events and presentations
+* Visibility in the [Community Champions](https://opennebula.io/community-champions/) section at OpenNebula.io
+* Exclusive communication channel for Champions, where you get the opportunity to provide feedback, share ideas, and discuss about features and implementations
+* Marketing and training materials for your community events related to OpenNebula
 * Funding for all expenses incurred while representing the project
+* Special Badge on the Forum
+* Stay informed about new releases, roadmap, etc.
+
 
 Champions are selected through a peer review process based on their (1) exemplary contributions to, and outstanding engagement with, the OpenNebula community, and their (2) geographic location.
 
-You can check our [Community Champions](https://opennebula.org/community-champions/) page to see the select group of current OpenNebula Champions. 
-
-[Apply to become an OpenNebula Champion](https://docs.google.com/forms/d/e/1FAIpQLSdH6tjIYQKyHksz2Gdp3FKwBJb-3TX3vcEcoAp4kwNcP_BFeA/viewform)
+You can check our [Community Champions](https://opennebula.io/community-champions/) page to see the select group of current OpenNebula Champions. 
