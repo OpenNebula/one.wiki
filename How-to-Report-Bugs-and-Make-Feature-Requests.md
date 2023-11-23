@@ -26,7 +26,7 @@ You can check our [Vulnerability Management Process](https://github.com/OpenNebu
 
 <a name="FeatureRequest"></a>
 ### How Do I Submit a New Feature Request?
-You can report a bug by opening a new issue [here](https://github.com/OpenNebula/one/issues/new?template=enhancement-request.md). Please, make sure that you follow the template for new features and all sections have been completed:
+You can request a new feature by opening an issue [here](https://github.com/OpenNebula/one/issues/new?template=enhancement-request.md). Please, make sure that you follow the template for new features and all sections have been completed:
 
 * Brief description of the new functionality
 * How are you going to use this new feature? Why do you need it?
