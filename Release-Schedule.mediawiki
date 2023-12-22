@@ -9,7 +9,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 ! Type
 |-
 | 6.8.1
-| Dec 19, 2023
+| December 19, 2023
 | [http://docs.opennebula.io/6.8/intro_release_notes/release_notes/whats_new.html Release Notes]
 | EE Maintenance
 |-
