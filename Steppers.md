@@ -17,7 +17,33 @@ const RESET = {
   },
 }
 ```
-Here you can see the stepControl object, which in this case, controls the `datastore` step based on the following condition: `value === true`. This means that when the controller, in this case a simple switch controller returns `true`, that condition will trigger and disable the `datastore` step and also enable it when it returns `false`. This functionality has been enabled for the following types of controllers:
+
+Here you can see the stepControl object, which in this case, controls the `datastore` step based on the following condition: `value === true`. This means that when the controller, in this case a simple switch controller returns `true`, that condition will trigger and disable the `datastore` step and also enable it when it returns `false`. 
+
+Also, you can define stepControl as an array, so many steps could be disabled under different conditions:
+
+```
+const NETWORK_MODE = {
+  name: 'NETWORK_MODE',
+  label: T.AutomaticNetworkMode,
+  tooltip: T.NetworkMoeConcept,
+  type: INPUT_TYPES.SWITCH,
+  validation: boolean()
+  grid: { sm: 6 },
+  stepControl: [
+    {
+      condition: (value) => value === true,
+      steps: ['network'],
+    },
+    {
+      condition: (value) => value === false,
+      steps: ['network-auto'],
+    },
+  ],
+}
+```
+
+This functionality has been enabled for the following types of controllers:
 * AutocompleteController
 * CheckboxController
 * DockerfileController
