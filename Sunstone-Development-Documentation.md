@@ -2,3 +2,4 @@
 ## Component Internals
 - [[Steppers]]
 - [[Charts]]
+- [[Translation]]
