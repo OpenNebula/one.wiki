@@ -2,4 +2,4 @@
 ## Component Internals
 - [[Steppers]]
 - [[Charts]]
-- [[Translation]]
+- [Translations](https://github.com/OpenNebula/one/wiki/FireEdge-Sunstone-Translations)
