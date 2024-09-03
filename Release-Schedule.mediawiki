@@ -11,7 +11,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 | 6.10.0
 | September 2, 2024
 | [http://docs.opennebula.io/6.10/intro_release_notes/release_notes/whats_new.html Release Notes]
-| CE/EE Minor
+| CE/EE (LTS) Minor
 |-
 | 6.9.80
 | July 29, 2024
