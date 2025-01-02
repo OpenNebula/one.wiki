@@ -15,7 +15,7 @@ The **requirements of our users and customers are the driving force behind all o
 ### How Do We Prioritize Features in our Short-term Roadmap?
 When we create the short-term roadmap and plan the features for the next release, we prioritize:
 
-* The features demanded by those [projects and institutions sponsoring OpenNebula](https://opennebula.org/about/acknowledgements/)
+* The features demanded by those [projects and institutions sponsoring OpenNebula](https://opennebula.io/acknowledgements/)
 * The features demanded by [customers with an active OpenNebula Subscription](https://opennebula.io/enterprise/)
 * The most [demanded features by our users and partners](How-to-Contribute-to-Development)
 
