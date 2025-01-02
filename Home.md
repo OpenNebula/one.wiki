@@ -38,5 +38,5 @@ OpenNebula Add-ons are third-party, **community extensions** (tools, interfaces 
 You can always [help us spread the word about OpenNebula](https://opennebula.io/engage/), open source cloud and edge computing.
 
 * Participate in our regular [Webinars & TechDays](https://opennebula.io/engage/#webinars)
-* Come and join us at our annual [OpenNebula Conference](https://OpenNebulaConf.com)
+* Come and join us at our annual [OpenNebula Conference](https://opennebula.io/opennebula-conferences/)
 * Become an [OpenNebula Community Champion](https://github.com/OpenNebula/one/wiki/Champion-Program)
