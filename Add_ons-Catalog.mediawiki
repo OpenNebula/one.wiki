@@ -23,6 +23,13 @@ Before using them, please double check their compatibility with your specific ve
 | <i>Community</i>
 | Driver to support HPE 3PAR storage systems
 |-
+| Kubermatic			
+| Kubernetes
+| [https://github.com/kubermatic/machine-controller/blob/main/examples/opennebula-machinedeployment.yaml GitHub]
+| [https://docs.kubermatic.com/machine-controller/main/cloud-providers/#opennebula Doc]
+| <i>Community</i>
+| OpenNebula Provider for Kubermatic
+|-
 | Linstor
 | SDS
 | [https://github.com/OpenNebula/addon-linstor GitHub]
