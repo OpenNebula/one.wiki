@@ -47,6 +47,7 @@ By making a contribution to this project, I certify that:
 **Acknowledgement of this permission is done using a sign-off process in Git**. The sign-off is a simple line at the end of the explanation for the patch. If you are willing to agree to these terms, you just add a line to every git commit message:
 
 `Signed-off-by: Joe Smith <joe.smith@email.com>`
+
 If you set your `user.name` and `user.email` as part of your git configuration, you can sign your commit automatically with `git commit -s`.
 
 **Pull Requests with commits that do not contain a signed-off by the author won't be accepted**
