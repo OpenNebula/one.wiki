@@ -3,6 +3,7 @@
 * [How Can I Contribute New Functional Components?](#Components)
 * [What Are Our Design Principles?](#Design)
 * [Important Notice about Licensing](#Legal)
+* [Code formatting](#Formatting)
 
 <a name="FeaturePatches"></a>
 ### How Can I Contribute Bug and Feature Patches?
@@ -49,5 +50,12 @@ The OpenNebula technology is the result of many years of research and developmen
 OpenNebula is an **open source** product, distributed and licensed under the terms of the [Apache License version 2.0](http://www.apache.org/licenses/LICENSE-2.0). For that reason, you need to [sign your work](https://github.com/OpenNebula/one/wiki/Sign-your-Work) before you can contribute it to OpenNebula.
 
 **Pull Requests with commits that are not properly signed by the author won't be accepted**
+
+[Top](#top)
+
+<a name="Formatting"></a>
+### Code formatting
+
+In order to homogeneize style and make it easier for everyone to understand each other's code, OpenNebula defines some code formatting directives which are checked and enforced with every PR. It is recommended that you configure your editor with a linter loading the [rule file](https://github.com/OpenNebula/one/tree/master/share/linters) for the corresponding programming language, if there's one present.
 
 [Top](#top)
