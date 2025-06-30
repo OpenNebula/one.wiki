@@ -10,7 +10,7 @@ You can use the [GitHub Pull Request model](https://help.github.com/en/github/co
 
 * Fork it
 * Create a branch (`git checkout -b my_markup`)
-* Commit your changes (`git commit -am “My changes”`)
+* Commit your changes (`git commit -asm “My changes”`)
 * Push to the branch (`git push origin my_markup`)
 * Create a Pull Request to this repository from your new branch
 
