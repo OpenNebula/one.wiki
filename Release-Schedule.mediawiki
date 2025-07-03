@@ -8,6 +8,11 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 ! Release Notes
 ! Type
 |-
+| 7.0.0
+| July 3, 2025
+| [https://docs.opennebula.io/7.0/software/release_information/release_notes_70/whats_new Release Notes]
+| CE/EE Major
+|-
 | 6.99.90
 | Jun 24, 2025
 | [https://docs.opennebula.io/7.0/software/release_information/release_notes_70/whats_new Release Notes]
