@@ -68,6 +68,6 @@ Please review this [section](https://docs.opennebula.io/stable/intro_release_not
 
 <a name="OtherInfra"></a>
 ### Other Infrastructure Platform Components
-Please review the [Platform Notes](http://docs.opennebula.io/stable/intro_release_notes/release_notes/platform_notes.html) for details on support of Other Infrastructure Platform Components.
+Please review the [Platform Notes](https://docs.opennebula.io/7.0/software/release_information/release_notes_70/platform_notes) for details on support of Other Infrastructure Platform Components.
 
 [Top](#top)
