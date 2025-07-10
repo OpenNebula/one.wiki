@@ -25,7 +25,7 @@ As part of OpenNebula QA we perform the following activities:
 ### Test Cases
 OpenNebula QA uses Jenkins as a tool for continuous integration with automated test execution. The following test cases are considered:
 
-* **Unit Tests** for the daemon core component (C++) using [CPPunit](http://cpunit.sourceforge.net/), and the OpenNebula Cloud API with [RSpec](http://rspec.info/) and [JUnit](http://www.junit.org/). For the Open Control Architecture (OCA) bindings, unit tests are carried out for Ruby, Java, and GO.  Unit tests for Python will be included starting in the upcoming v.5.8.
+* **Unit Tests** for the daemon core component (C++) using [CPPunit](http://cpunit.sourceforge.net/), and the OpenNebula Cloud API with [RSpec](http://rspec.info/) and [JUnit](http://www.junit.org/). For the Open Control Architecture (OCA) bindings, unit tests are carried out for Ruby, Java, Python and GO.  
 * **System Tests** that check the integration of the OpenNebula core, driver subsystem and OpenNebula APIs.
 * **System Integration Tests** exercise complex use-cases on a complete cloud stack that includes contextualization, networking and image management. These tests combine multiple hypervisors (KVM and VMware), storage configurations (shared and non-shared FS), and network configurations (VLAN, VXLAN, OVS).
 * **Scalability Tests** to assess the robustness and scalability of the core components when dealing with tens of thousands of VMs and hosts.
@@ -46,7 +46,7 @@ OpenNebula is supported in distributions widely adopted in production environmen
 
 * **RedHat Enterprise Linux**: Latest service packs of the two major releases
 * **Ubuntu**: Two latest LTS releases
-* **CentOS**: Corresponding version of the RedHat supported versions if available
+* **Alma**: Corresponding version of the RedHat supported versions if available
 * **Debian**: Two latest LTS releases
 
 [Top](#top)
@@ -57,8 +57,6 @@ OpenNebula supports different hypervisors:
 
 * **Libvirt/KVM**: Because the support for KVM is included in the Linux kernel, the operation will be supported with the default kernel provided by the Linux distribution used in the nodes. No other kernel packages or kernel compilations will be supported
 * **LXC**: Support for LXC version included in the Linux distribution
-* **VMware**: latest stable version of vSphere
-* **Firecracker/KVM**: Support for Firecracker and KVM versions included in the Linux distribution.
 
 [Top](#top)
 
