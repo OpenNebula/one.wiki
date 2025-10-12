@@ -72,14 +72,14 @@ The lifetime of each main (major/minor) release may include the following phases
 
 ### Synchronization between Community and Enterprise
 
-For each new major or minor release, OpenNebula Systems contributes to the Community Edition all bug fixes and software patches with minor enhancements that have been developed and incorporated into an Enterprise Edition version during the previous maintenance cycle.
+Each OpenNebula major or minor version is initially released as a Community Edition, and after approximately three months, a corresponding maintenance release is issued exclusively for Enterprise deployments. Community users typically need to wait until the next major or minor release (approximately every six months) to receive the accumulated bug fixes, patches, and minor enhancements that were developed and incorporated into the Enterprise Edition during the previous maintenance cycle.
 
 <p align="center">
 <img src="https://github.com/OpenNebula/one/wiki/CE_EE_Sync.png" width="1000">
 <br><figcaption>Figure 3. Synchronization between Community and Enterprise</figcaption>
 </p>
 
-Our software is thoroughly tested through an internal [Quality Assurance](https://github.com/OpenNebula/one/wiki/Quality-Assurance) process before its release. Although our Community Edition is a full-featured version of OpenNebula, the Enterprise Edition provides a more tested, hardened, and production-ready version of OpenNebula that incorporates additional bug fixes developed by OpenNebula Systems and software patches with minor enhancements (except for LTS versions), along with a series of Enterprise Tools to simplify upgrades and the maintenance of OpenNebula clouds in production environments.
+Our software is thoroughly tested through an internal [Quality Assurance](https://github.com/OpenNebula/one/wiki/Quality-Assurance) process before its release. Although our Community Edition is a full-featured version of OpenNebula, the Enterprise Edition provides a more tested, hardened, and production-ready version of OpenNebula that incorporates additional bug fixes developed by OpenNebula Systems and software patches with minor enhancements (except for LTS versions), along with a series of Enterprise Tools and Drivers to simplify upgrades and the maintenance of OpenNebula clouds in production environments.
 
 <p align="center">
 <img align="center" src="https://github.com/OpenNebula/one/wiki/ONE_Dev_Cycle.png" width="400" >
