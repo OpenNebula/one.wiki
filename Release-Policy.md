@@ -23,8 +23,13 @@ We aim to produce:
 
 OpenNebula releases two software editions:
 
-* **Community Edition** (CE): A fully-featured version of OpenNebula that is publicly released.
-* **Enterprise Edition** (EE): A more tested, hardened, and production-ready version of OpenNebula for enterprise use that incorporates additional bug fixes and software patches with minor features developed by OpenNebula Systems.
+* **Community Edition** (CE): A fully featured, publicly available version of OpenNebula. It provides all core functionalities of the platform, making it suitable for development, testing, and community-driven environments.
+* **Enterprise Edition** (EE): The Enterprise Edition is a more thoroughly tested, hardened, and production-ready release of OpenNebula, designed specifically for enterprise use. It includes:
+  * Additional bug fixes and software patches beyond the Community Edition.
+  * Minor new features and optimizations developed by OpenNebula Systems.
+  * Specialized, enterprise-grade drivers and integrations for key infrastructure platforms — for example, backup solutions such as Veeam, and storage systems like NetApp.
+
+This version ensures higher stability, performance, and support for mission-critical production environments.
 
 In major and minor releases, both editions share the same numbering—so, for example, OpenNebula 5.12.0 is distributed in both editions.
 
