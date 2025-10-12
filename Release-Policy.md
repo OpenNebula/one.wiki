@@ -1,4 +1,4 @@
-20 July 2020
+1 July 2025
 
 OpenNebula provides this Release Cycle Policy in order for customers and partners to effectively plan, deploy, and support their infrastructure. OpenNebula publishes this Policy in an effort to provide as much transparency as possible, but please be aware that we might have to make exceptions to these plans should circumstances so require.
 
@@ -21,10 +21,13 @@ We aim to produce:
 
 ### OpenNebula Editions
 
+While there is a single OpenNebula software distribution, some releases—primarily major and minor versions—are made available as **Community Editions**, while others—mainly maintenance releases—are distributed exclusively to organizations with an active Enterprise Subscription (referred to as **Enterprise Editions**). For example, while version 6.10 was released publicly as a Community Edition, all subsequent maintenance releases in the 6.10.x series (from 6.10.1 to 6.10.4) were made available exclusively to customers with an active Enterprise Subscription.
+
+
 OpenNebula releases two software editions:
 
 * **Community Edition** (CE): A fully featured, publicly available version of OpenNebula. It provides all core functionalities of the platform, making it suitable for development, testing, and community-driven environments.
-* **Enterprise Edition** (EE): The Enterprise Edition is a more thoroughly tested, hardened, and production-ready release of OpenNebula, designed specifically for enterprise use. It includes:
+* **Enterprise Edition** (EE): A more thoroughly tested, hardened, and production-ready release of OpenNebula, designed specifically for enterprise use. It includes:
   * Additional bug fixes and software patches beyond the Community Edition.
   * Minor new features and optimizations developed by OpenNebula Systems.
   * Specialized, enterprise-grade drivers and integrations for key infrastructure platforms — for example, backup solutions such as Veeam, and storage systems like NetApp.
