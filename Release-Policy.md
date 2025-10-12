@@ -74,6 +74,8 @@ The lifetime of each main (major/minor) release may include the following phases
 
 Each OpenNebula major or minor version is initially released as a Community Edition, and after approximately three months, a corresponding maintenance release is issued exclusively for Enterprise deployments. Community users typically need to wait until the next major or minor release (approximately every six months) to receive the accumulated bug fixes, patches, and minor enhancements that were developed and incorporated into the Enterprise Edition during the previous maintenance cycle.
 
+OpenNebula Community serves as a proving ground for new capabilities. Many companies run these releases because they provide newer features, and they are often used inside rapid devops processes like CI/CD pipelines where the lifespan of an artifact is likely to be less than the support period of each release. 
+
 <p align="center">
 <img src="https://github.com/OpenNebula/one/wiki/CE_EE_Sync.png" width="1000">
 <br><figcaption>Figure 3. Synchronization between Community and Enterprise</figcaption>
