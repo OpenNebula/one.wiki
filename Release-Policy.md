@@ -16,8 +16,9 @@ Major and minor releases are defined as “main releases”. Exceptionally, the 
 Four weeks before an official major or minor release date, there is a **beta release** series. This beta series marks the feature-freeze for the release. Development efforts are then mainly devoted to bug fixing and polishing. A **release candidate** version is usually published one week before an official major or minor release date.
 
 We aim to produce:
-* A new major release of OpenNebula approximately every 3-5 years.
-* 6-10 minor releases for each major version, approximately one every 6 months.
+* A new major release approximately every 3 to 5 years.
+* Between 6 and 10 minor releases for each major version, issued approximately every 6 months.
+* At least one maintenance release every 3 months, providing bug fixes, security updates, and incremental improvements.
 
 ### OpenNebula Editions
 
