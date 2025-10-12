@@ -45,7 +45,7 @@ The Community Editions of OpenNebula and their associated binary packages are di
 
 ### OpenNebula Enterprise Edition
 
-One of the key benefits of the [OpenNebula Enterprise Subscription](https://opennebula.io/enterprise/) is access to **Expanded Maintenance**, which provides several enterprise-grade advantages—including access to maintenance versions of OpenNebula and the **implementation of an STS/LTS release model **designed to deliver long-term software maintenance and stability for production environments.
+One of the key benefits of the [OpenNebula Enterprise Subscription](https://opennebula.io/enterprise/) is access to **Expanded Maintenance**, which provides several enterprise-grade advantages—including access to maintenance versions of OpenNebula and the **implementation of an STS/LTS release model** designed to deliver long-term software maintenance and stability for production environments.
 
 The OpenNebula versions released under the Enterprise Edition, representing the production-ready builds of OpenNebula, are distributed under a commercial license governed by the OpenNebula Subscription Agreement. The maintenance versions of OpenNebula are updated and released every three months and are maintained through the Customer Portal for Corporate Users with an active [OpenNebula Subscription](https://opennebula.io/enterprise/). Customers also gain access to exclusive Enterprise Tools that simplify upgrades, lifecycle management, and the maintenance of OpenNebula clouds in production environments, as well as Enterprise Drivers that provide enhanced integration with commercial infrastructure technologies.
 
