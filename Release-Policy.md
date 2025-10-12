@@ -23,7 +23,6 @@ We aim to produce:
 
 While there is a single OpenNebula software distribution, some releases—primarily major and minor versions—are made available as **Community Editions**, while others—mainly maintenance releases—are distributed exclusively to organizations with an active Enterprise Subscription (referred to as **Enterprise Editions**). For example, while version 6.10 was released publicly as a Community Edition, all subsequent maintenance releases in the 6.10.x series (from 6.10.1 to 6.10.4) were made available exclusively to customers with an active Enterprise Subscription.
 
-
 OpenNebula releases two software editions:
 
 * **Community Edition** (CE): A fully featured, publicly available version of OpenNebula. It provides all core functionalities of the platform, making it suitable for development, testing, and community-driven environments.
