@@ -23,7 +23,7 @@ We aim to produce:
 
 While there is a single OpenNebula software distribution, some releases—primarily major and minor versions—are made available as **Community Editions**, while others—mainly maintenance releases—are distributed exclusively to organizations with an active Enterprise Subscription (referred to as **Enterprise Editions**). For example, while version 6.10 was released publicly as a Community Edition, all subsequent maintenance releases in the 6.10.x series (from 6.10.1 to 6.10.4) were made available exclusively to customers with an active Enterprise Subscription.
 
-OpenNebula releases two software editions:
+Therefore, OpenNebula releases can belong to either of the following two software editions:
 
 * **Community Edition** (CE): A fully featured, publicly available version of OpenNebula. It provides all core functionalities of the platform, making it suitable for development, testing, and community-driven environments.
 * **Enterprise Edition** (EE): A more thoroughly tested, hardened, and production-ready release of OpenNebula, designed specifically for enterprise use. It includes:
@@ -31,13 +31,11 @@ OpenNebula releases two software editions:
   * Minor new features and optimizations developed by OpenNebula Systems.
   * Specialized, enterprise-grade drivers and integrations for key infrastructure platforms — for example, backup solutions such as Veeam, and storage systems like NetApp.
 
-This version ensures higher stability, performance, and support for mission-critical production environments.
-
-In major and minor releases, both editions share the same numbering—so, for example, OpenNebula 5.12.0 is distributed in both editions.
+The Enterprise Edition ensures higher stability, performance, and support for mission-critical production environments.
 
 ### OpenNebula Community Edition
 
-The Community Edition of OpenNebula and its binary packages are distributed under the Apache License, Version 2.0. The Community Edition of OpenNebula is updated and released every 6 months and is maintained through the [Community Forum](https://forum.opennebula.io/). The OpenNebula Project does not produce maintenance releases of the Community Edition, only patch releases with critical bug fixes (i.e. OpenNebula 5.12.0.1). 
+The Community Editions of OpenNebula and their associated binary packages are distributed under the Apache License, Version 2.0. These correspond to the major and minor releases of OpenNebula, which are updated and published every six months and maintained through the  [OpenNebula Community Forum](https://forum.opennebula.io/). As a general rule, the OpenNebula Project does not publish public maintenance releases; only patch releases addressing critical bug fixes are issued—for example, OpenNebula 5.12.0.1.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/5102/221188271-f68a491f-8905-454a-8632-bbb73a73c5a7.png" width="1000">
