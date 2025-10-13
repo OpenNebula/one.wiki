@@ -39,7 +39,7 @@ The Enterprise Edition ensures higher stability, performance, and support for mi
 The Community Editions of OpenNebula and their associated binary packages are distributed under the Apache License, Version 2.0. These correspond to the major and minor releases of OpenNebula, which are updated and published every six months and maintained through the  [OpenNebula Community Forum](https://forum.opennebula.io/). As a general rule, the OpenNebula Project does not publish public maintenance releases; only patch releases addressing critical bug fixes are issued—for example, OpenNebula 5.12.0.1.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/5102/221188271-f68a491f-8905-454a-8632-bbb73a73c5a7.png" width="1000">
+<img src="https://github.com/user-attachments/assets/c7f13729-9ebc-43e0-919e-e02c72baed7e" width="1000">
 <br><figcaption>Figure 1. Community Edition Life Cycle</figcaption>
 </p>
 
@@ -58,7 +58,7 @@ Between LTS releases, OpenNebula provides STS (Short-Term Support) versions, whi
 * An **LTS version** are maintained and technically supported for a period of at least 36 months. This incorporates the time until the next LTS is available (which is at least for 24 months, but could be for longer), plus an additional 12 months thereafter. LTS releases are the “enterprise grade” releases of OpenNebula and are intended to be utilized primarily in production environments by customers interested in a release family with an extended support cycle. There is also a support extension for Extended Life Support.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/5102/221188398-49d3292d-284e-4b52-a5a0-d3a78069813d.png" width="1000">
+<img src="https://github.com/user-attachments/assets/60495e16-34a7-473e-9fc1-e69db7bd2751" width="1000">
 <br><figcaption>Figure 2. Enterprise Edition Life Cycle</figcaption>
 </p>
 
@@ -78,7 +78,7 @@ Each OpenNebula major or minor version is initially released as a Community Edit
 OpenNebula Community serves as a proving ground for new capabilities. Many companies run these releases because they provide newer features, and they are often used inside rapid devops processes like CI/CD pipelines where the lifespan of an artifact is likely to be less than the support period of each release. 
 
 <p align="center">
-<img src="https://github.com/OpenNebula/one/wiki/CE_EE_Sync.png" width="1000">
+<img src="https://github.com/user-attachments/assets/ca51979d-6396-46a4-8b9e-71b03c7bf262" width="1000">
 <br><figcaption>Figure 3. Synchronization between Community and Enterprise</figcaption>
 </p>
 
