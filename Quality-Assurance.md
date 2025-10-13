@@ -46,7 +46,7 @@ OpenNebula is supported in distributions widely adopted in production environmen
 
 * **RedHat Enterprise Linux**: Latest service packs of the two major releases
 * **Ubuntu**: Two latest LTS releases
-* **Alma**: Corresponding version of the RedHat supported versions if available
+* **AlmaLinux**: Corresponding version of the RedHat supported versions if available
 * **Debian**: Two latest LTS releases
 
 [Top](#top)
