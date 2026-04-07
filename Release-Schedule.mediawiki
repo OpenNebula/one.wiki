@@ -15,7 +15,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 |-
 | 7.1.80
 | Feb 25, 2026
-| [https://docs.opennebula.io/devel/software/release_information/release_notes/whats_new/ Release Notes]
+| [https://docs.opennebula.io/7.2/software/release_information/release_notes/whats_new/ Release Notes]
 | Development
 |-
 | 7.0.2
