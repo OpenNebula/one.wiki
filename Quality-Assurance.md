@@ -62,12 +62,12 @@ OpenNebula supports different hypervisors:
 
 <a name="EdgeClusters"></a>
 ### Compatibility of Workloads on Certified Edge Clusters
-Please review this [section](https://docs.opennebula.io/stable/intro_release_notes/release_notes/platform_notes.html#compatibility-of-workloads-on-certified-edge-clusters) to learn which combinations of hypervisors and public cloud providers can be used to dynamically generate Edge Clusters.
+Please review this [section](https://docs.opennebula.io/stable/software/release_information/release_notes/platform_notes/) to learn which combinations of hypervisors and public cloud providers can be used to dynamically generate Edge Clusters.
 
 [Top](#top)
 
 <a name="OtherInfra"></a>
 ### Other Infrastructure Platform Components
-Please review the [Platform Notes](https://docs.opennebula.io/stable/software/release_information/release_notes_70/platform_notes) for details on support of Other Infrastructure Platform Components.
+Please review the [Platform Notes](https://docs.opennebula.io/stable/software/release_information/release_notes/platform_notes/) for details on support of Other Infrastructure Platform Components.
 
 [Top](#top)
