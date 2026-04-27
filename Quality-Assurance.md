@@ -62,7 +62,7 @@ OpenNebula supports different hypervisors:
 
 <a name="EdgeClusters"></a>
 ### Compatibility of Workloads on Certified Edge Clusters
-The OneForm Registry repository contains OpenNebula OneForm Provider drivers for public cloud and bare-metal service providers. The Provider drivers found in the [master branch](https://github.com/OpenNebula/oneform-registry) of this repository have been tested amd validated with OpenNebula, enabling the relevant provider to be used for dynamic Edge Cluster provisioning. 
+The OneForm Registry repository contains OpenNebula OneForm Provider drivers for public cloud and bare-metal service providers. The Provider drivers found in the [master branch](https://github.com/OpenNebula/oneform-registry) of this repository have been tested and validated with OpenNebula, meaning OpenNebula can dynamically provision Edge Clusters with the relevant provider through OneForm. 
 
 [Top](#top)
 
