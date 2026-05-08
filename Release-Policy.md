@@ -78,7 +78,7 @@ Each OpenNebula major or minor version is initially released as a Community Edit
 OpenNebula Community serves as a proving ground for new capabilities. Many companies run these releases because they provide newer features, and they are often used inside rapid devops processes like CI/CD pipelines where the lifespan of an artifact is likely to be less than the support period of each release. 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/ca51979d-6396-46a4-8b9e-71b03c7bf262" width="1000">
+<img src="https://github.com/user-attachments/assets/f60796b3-0c63-43e6-b6ae-7926d4d0ef47" width="1000">
 <br><figcaption>Figure 3. Synchronization between Community and Enterprise</figcaption>
 </p>
 
