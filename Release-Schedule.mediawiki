@@ -8,6 +8,11 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 ! Release Notes
 ! Type
 |-
+| 7.2.1
+| May 21, 2026
+| [https://docs.opennebula.io/7.2/software/release_information/release_notes/whats_new/ Release Notes]
+| EE Maintenance
+|-
 | 7.2.0
 | Apr 07, 2026
 | [https://docs.opennebula.io/7.2/software/release_information/release_notes/whats_new/ Release Notes]
