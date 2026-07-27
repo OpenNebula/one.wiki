@@ -10,7 +10,7 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 |-
 | 7.4.0
 | July 27, 2025
-| [http://docs.opennebula.io/7.4/intro_release_notes/release_notes/whats_new.html Release Notes]
+| [http://docs.opennebula.io/7.4/software/release_information/release_notes/whats_new/ Release Notes]
 | CE/EE (LTS) Minor
 |-
 | 7.3.80
