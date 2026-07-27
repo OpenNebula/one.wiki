@@ -8,10 +8,10 @@ You can also review the details of our [https://github.com/OpenNebula/one/wiki/R
 ! Release Notes
 ! Type
 |-
-| 7.3.85
-| Jul 16, 2026
-| [https://docs.opennebula.io/devel/software/release_information/release_notes/whats_new/ Release Notes]
-| Development
+| 7.4.0
+| July 27, 2025
+| [http://docs.opennebula.io/7.4/intro_release_notes/release_notes/whats_new.html Release Notes]
+| CE/EE (LTS) Minor
 |-
 | 7.3.80
 | Jul 13, 2026
