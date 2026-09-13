@@ -55,15 +55,16 @@ Between LTS releases, OpenNebula provides STS (Short-Term Support) versions, whi
 
 * An **STS version** is maintained and technically supported for a period of 9 months. This typically includes approximately 6 months until the next main release (LTS or STS) becomes available, plus an additional 3 months thereafter. STS releases are production-quality releases intended for customers interested in adopting new capabilities earlier and able to perform upgrades more frequently.
 
-* An **LTS version** is maintained and technically supported for a period of at least 36 months. This includes the period until the next LTS release becomes available, which is expected to be at least 18 months, plus an additional 18 months thereafter. LTS releases are the enterprise-grade releases of OpenNebula and are intended primarily for production environments and customers requiring a stable release family with an extended support lifecycle. After the standard LTS support period, customers may further extend the lifecycle through Extended Life Support.
+* An **LTS version** is maintained and technically supported for a period of at least 36 months. The next LTS release is typically made available approximately 18 months later, followed by an additional 18 months during which the previous LTS remains supported. This provides a substantial overlap between consecutive LTS releases and gives customers sufficient time to plan and execute upgrades. After the standard LTS support period, customers may further extend the lifecycle through Extended Life Support.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/620543ae-de47-4188-81db-fd6785c0cef6" width="1000">
 <br><figcaption>Figure 2. Enterprise Edition Life Cycle</figcaption>
 </p>
 
-From its 7th month, the releases enter into “Maintenance Support” in which they will receive only critical and compatible fixes throughout their lifecycle, (no additional minor enhancements). And the last 6 months of an LTS release support overlaps with the beginning of “Maintenance Support” for the subsequent LTS release. This provides a simple way for customers who are averse to too many changes to remain in the maintenance and extended support phases with no minor features across two LTS releases.
+After the first 6 months, an LTS release transitions from Mainstream Support to Maintenance Support. During Maintenance Support, regular maintenance releases continue to provide compatible bug fixes, security updates, and enterprise technical support, but no additional minor features are introduced.
 
+An LTS release remains under standard support for at least 36 months, while the next LTS release is typically made available approximately 18 months later. This provides an overlap of approximately 18 months between consecutive LTS generations, giving customers a substantial and predictable migration window during which both LTS releases remain supported.
 
 The lifetime of each main (major/minor) release may include the following phases:
 * **Mainstream Support** (STS/LTS), regular maintenance versions with bug fixing and minor enhancements, and enterprise support.
