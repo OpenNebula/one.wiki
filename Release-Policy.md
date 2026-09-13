@@ -62,6 +62,7 @@ Between LTS releases, OpenNebula provides STS (Short-Term Support) versions, whi
 <br><figcaption>Figure 2. Enterprise Edition Life Cycle</figcaption>
 </p>
 
+
 After the first 6 months, both STS and LTS releases transition from Mainstream Support to Maintenance Support. During Maintenance Support, regular maintenance releases continue to provide compatible bug fixes, security updates, and enterprise technical support, but no additional minor features are introduced. For STS releases, this phase normally lasts 3 months. For LTS releases, it continues throughout the remainder of the standard 36-month lifecycle.
 
 Because the next LTS release is typically made available approximately 18 months after the previous LTS, consecutive LTS generations have an overlap of approximately 18 months. This provides customers with a substantial and predictable migration window during which both LTS releases remain under standard support.
@@ -81,6 +82,7 @@ Community Edition provides public access to each new main release and enables br
 <img src="https://github.com/user-attachments/assets/f60796b3-0c63-43e6-b6ae-7926d4d0ef47" width="1000">
 <br><figcaption>Figure 3. Synchronization between Community and Enterprise</figcaption>
 </p>
+
 
 Although Community Edition is a full-featured version of OpenNebula that undergoes the standard OpenNebula QA process, Enterprise Edition provides the continuous maintenance and enterprise lifecycle required for production environments. It incorporates additional bug fixes, security updates and, during the applicable Mainstream Support phase, compatible minor enhancements, together with Enterprise Tools and Drivers that simplify upgrades, lifecycle management, and integration with enterprise infrastructure technologies.
 
