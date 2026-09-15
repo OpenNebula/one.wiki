@@ -79,7 +79,7 @@ Each OpenNebula major or minor version is initially released as a Community Edit
 Community Edition provides public access to each new main release and enables broad adoption, validation, and feedback on new OpenNebula capabilities. Many organizations use these releases to access the latest functionality, particularly in development, testing, and fast-moving DevOps environments where infrastructure and application lifecycles are shorter and upgrades can be performed more frequently.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f60796b3-0c63-43e6-b6ae-7926d4d0ef47" width="1000">
+<img src="https://github.com/user-attachments/assets/5d40baa4-f3cb-4234-b264-6d044569a007" width="1000">
 <br><figcaption>Figure 3. Synchronization between Community and Enterprise</figcaption>
 </p>
 
