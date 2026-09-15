@@ -58,10 +58,9 @@ Between LTS releases, OpenNebula provides STS (Short-Term Support) versions, whi
 * An **LTS version** is maintained and technically supported for a period of at least 36 months. The next LTS release is typically made available approximately 18 months later, providing around 18 months of overlap between consecutive LTS generations. This gives customers sufficient time to plan and execute upgrades while both releases remain under standard support. After the standard LTS support period, customers may further extend the lifecycle through Extended Life Support.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/620543ae-de47-4188-81db-fd6785c0cef6" width="1000">
+<img width="1000" src="https://github.com/user-attachments/assets/9939a2a3-1a4b-4c52-90b9-c4e0cf47d17c" />
 <br><figcaption>Figure 2. Enterprise Edition Life Cycle</figcaption>
 </p>
-
 
 After the first 6 months, both STS and LTS releases transition from Mainstream Support to Maintenance Support. During Maintenance Support, regular maintenance releases continue to provide compatible bug fixes, security updates, and enterprise technical support, but no additional minor features are introduced. For STS releases, this phase normally lasts 3 months. For LTS releases, it continues throughout the remainder of the standard 36-month lifecycle.
 
